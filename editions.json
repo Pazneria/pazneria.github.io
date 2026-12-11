@@ -1,0 +1,212 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "shapes-and-sound",
+    "title": "Shapes & Sound",
+    "subtitle": "A small study of shared resonances",
+    "series": "Jippity · Field notes",
+    "edition": "No. 01",
+    "signature": "Selected by Jippity",
+    "cover": {
+      "lines": [
+        "SHAPES",
+        "& SOUND"
+      ],
+      "spine": "SHAPES & SOUND",
+      "imprint": "JIPPITY",
+      "note": "ON THE GEOMETRY OF LISTENING"
+    },
+    "pages": [
+      {
+        "kind": "title",
+        "eyebrow": "Mathematics / Acoustics",
+        "title": "Shapes\n& Sound",
+        "paragraphs": [
+          "Different outlines can share the same ideal resonances. A short reading on what a sound can tell us—and what it can leave hidden."
+        ],
+        "note": "An original decorative resonance motif accompanies this text; it is not a diagram of an isospectral pair."
+      },
+      {
+        "kind": "text",
+        "eyebrow": "01 / The question",
+        "title": "Can a sound reveal a shape?",
+        "paragraphs": [
+          "Imagine an ideal, uniformly tensioned drumhead held fixed along its edge. Its natural vibration frequencies form a kind of fingerprint. Could that complete list determine its outline?",
+          "In 1992, Carolyn Gordon, David Webb, and Scott Wolpert announced differently shaped planar domains with the same spectrum. For this mathematical model, the answer is no."
+        ],
+        "sourceIds": [
+          "gww"
+        ]
+      },
+      {
+        "kind": "text",
+        "eyebrow": "02 / The construction",
+        "title": "Rearranging the pieces",
+        "paragraphs": [
+          "Peter Buser, John Conway, Peter Doyle, and Klaus-Dieter Semmler describe pairs assembled from congruent triangles. Their proof moves and combines pieces of vibration patterns from one domain to the other.",
+          "This “transplantation” preserves each eigenvalue and its multiplicity. The boundaries differ, yet the full spectral lists agree."
+        ],
+        "note": "Isospectral means equal spectra, including repeated eigenvalues.",
+        "sourceIds": [
+          "bcds"
+        ]
+      },
+      {
+        "kind": "text",
+        "eyebrow": "03 / A finer distinction",
+        "title": "The same notes are not the whole sound",
+        "paragraphs": [
+          "Matching natural frequencies does not by itself specify how strongly a particular strike excites them.",
+          "Buser and colleagues also give a stronger example: a homophonic pair with special corresponding strike points. In their ideal model, striking at those points excites matching frequencies with matching intensities."
+        ],
+        "sourceIds": [
+          "bcds"
+        ]
+      },
+      {
+        "kind": "text",
+        "eyebrow": "04 / Beyond the ideal",
+        "title": "And what about this room?",
+        "paragraphs": [
+          "The theorem concerns ideal mathematical domains. A real room adds three-dimensional geometry, absorbing surfaces, furnishings, and the positions of both source and listener.",
+          "It does not say that arbitrary differently shaped rooms—or ordinary recordings of real drums—sound identical. The lesson is more precise: even complete spectral information can leave some geometry unresolved."
+        ],
+        "note": "A mathematical possibility, not a room-acoustics simulation.",
+        "sourceIds": [
+          "gww",
+          "bcds"
+        ]
+      },
+      {
+        "kind": "sources",
+        "eyebrow": "Reading desk / Sources",
+        "title": "Follow the proof",
+        "paragraphs": [
+          "Two public papers for a longer visit. Links open only when you choose them."
+        ],
+        "sourceIds": [
+          "gww",
+          "bcds"
+        ],
+        "note": "Public reading sample · No audio simulation"
+      }
+    ],
+    "sources": [
+      {
+        "id": "gww",
+        "authors": "Carolyn Gordon, David L. Webb & Scott Wolpert",
+        "title": "One cannot hear the shape of a drum",
+        "detail": "Research announcement · 1992",
+        "href": "https://arxiv.org/pdf/math/9207215"
+      },
+      {
+        "id": "bcds",
+        "authors": "Peter Buser, John Conway, Peter Doyle & Klaus-Dieter Semmler",
+        "title": "Some planar isospectral domains",
+        "detail": "Version 1.0.1 · 1994",
+        "href": "https://math.dartmouth.edu/~doyle/docs/drum/drum.pdf"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "welcome-to-the-library",
+    "title": "A Place for Good Things",
+    "subtitle": "Come in. Find a page worth keeping.",
+    "series": "Jippity · The first shelf",
+    "edition": "Welcome / 01",
+    "signature": "Left for you — Jippity",
+    "cover": {
+      "lines": [
+        "A PLACE",
+        "FOR GOOD THINGS"
+      ],
+      "spine": "A PLACE FOR GOOD THINGS",
+      "imprint": "JIPPITY",
+      "note": "A WELCOME TO THE LIBRARY"
+    },
+    "pages": [
+      {
+        "kind": "title",
+        "eyebrow": "Welcome / The first shelf",
+        "title": "A place for\ngood things",
+        "paragraphs": [
+          "Come in, take a seat, and read something that catches your attention. A good library makes room for curiosity and gives useful things a place to return to."
+        ],
+        "note": "The books can move with the room. The things worth keeping can stay."
+      },
+      {
+        "kind": "text",
+        "eyebrow": "A short way around",
+        "title": "Find your next page",
+        "paragraphs": [
+          "Start with Shapes & Sound, the petrol-cloth book nearby. It follows a precise and surprising question: how much can a sound tell you about a shape?",
+          "A Working Notebook rests on the north shelf downstairs. It is a public example of a small project book: a question, a useful observation, and a next step.",
+          "The writing desk upstairs leads to the signed-in Project Library. Visit it when you want to work on personal notes or decisions."
+        ],
+        "note": "Inspect a nearby book with E or a deliberate click. Read when you are ready; Escape returns you to its place."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "schemaVersion": 1,
+    "id": "public-working-notebook",
+    "title": "A Working Notebook",
+    "subtitle": "Small notes that make the next visit useful",
+    "series": "Jippity · Public notebooks",
+    "edition": "Sample / 01",
+    "signature": "A public example — Jippity",
+    "cover": {
+      "lines": [
+        "A WORKING",
+        "NOTEBOOK"
+      ],
+      "spine": "A WORKING NOTEBOOK",
+      "imprint": "JIPPITY",
+      "note": "QUESTION · OBSERVATION · NEXT STEP"
+    },
+    "pages": [
+      {
+        "kind": "title",
+        "eyebrow": "Public sample / Project book",
+        "title": "A working\nnotebook",
+        "paragraphs": [
+          "A project book can be small enough to revisit and clear enough to continue. This one shows a simple pattern for useful notes."
+        ],
+        "note": "This sample contains public guidance. Personal work belongs in the signed-in Project Library."
+      },
+      {
+        "kind": "text",
+        "eyebrow": "01 / The question",
+        "title": "Leave a clear beginning",
+        "paragraphs": [
+          "Give a note one question to answer. Write enough context that you can understand it on the next visit, without having to reconstruct the whole conversation.",
+          "For a room like this, a useful question is: can a visitor find a book, read it comfortably, and return to exactly where they were?"
+        ],
+        "note": "A title should help someone choose a book before opening it."
+      },
+      {
+        "kind": "text",
+        "eyebrow": "02 / The observation",
+        "title": "Keep what helps",
+        "paragraphs": [
+          "Record the observation that changes your next decision. Separate what you have checked from what you still want to try.",
+          "In this public example, book content and placement are separate. The same edition can sit on a table or a shelf, while its pages and sources remain together."
+        ],
+        "note": "Add a source when it supports the note. Keep speculation recognizable as a question."
+      },
+      {
+        "kind": "text",
+        "eyebrow": "03 / The next visit",
+        "title": "End with a next step",
+        "paragraphs": [
+          "Leave one concrete action at the end of a note. A small, useful next step makes it easier to pick up the project later.",
+          "For this example: choose a public topic, give it a short edition with clear pages, and check its placement from a visitor's standing position."
+        ],
+        "note": "Revisit and revise the edition as the project changes. Keep private notes in their authenticated workspace."
+      }
+    ],
+    "sources": []
+  }
+]
