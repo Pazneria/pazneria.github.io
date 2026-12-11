@@ -1,15 +1,21 @@
-import {projects, categories, features, thumb} from '/projects.js';
+import {projects, categories, features, thumb} from '/projects.js?v=rain-post';
 import books from './books.js';
 import {icon} from '/icons.js';
 
 const $ = s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
-const project=id=>projects.find(p=>p.id===id);
+const project=id=>projects.find(p=>p.id===(id==='sword'?'rain-post':id));
 const savedPage=document.body.dataset.page==='saved';
 const storageKey='pazneria.discover.v1';
 function load(){
   try{
     const data=JSON.parse(localStorage.getItem(storageKey)||'{}');
-    return {saved:new Set(data.saved.filter(project)),opened:data.opened||{},layout:data.layout==='list'?'list':'grid',sort:['curated','name','recent'].includes(data.sort)?data.sort:'curated'};
+    const saved=Array.isArray(data.saved)?data.saved.map(id=>id==='sword'?'rain-post':id):[];
+    const opened={...data.opened};
+    if(opened.sword){
+      opened['rain-post']=Math.max(opened['rain-post']||0,opened.sword);
+      delete opened.sword;
+    }
+    return {saved:new Set(saved.filter(project)),opened,layout:data.layout==='list'?'list':'grid',sort:['curated','name','recent'].includes(data.sort)?data.sort:'curated'};
   }catch{return {saved:new Set(),opened:{},layout:'grid',sort:'curated'}}
 }
 let state=load();

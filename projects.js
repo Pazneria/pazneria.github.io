@@ -22,8 +22,9 @@ export const projects = [
     hint:'Move with WASD or the touch controls. Click a cabinet to inspect it.', related:['All games','/games/'],action:'Enter arcade'
   },
   {
-    id:'sword', title:'Sword Guys', group:'games', type:'Action RPG', href:'/sword-guys/',guide:'/sword-guys/wiki/',
-    description:'Take the Five Roads, fight through each encounter, and build up your character between checkpoints.',action:'Play Sword Guys'
+    id:'rain-post', title:'The Rain Post', group:'games', type:'Turn-based RPG', href:'/the-rain-post/', guide:'/the-rain-post/wiki/',
+    description:'Pip’s first delivery should bring rain to an orchard. When the envelope coughs up dust, a four-person party sets out to find the missing weather.',
+    hint:'Move with WASD or the arrows. Press Enter to interact, J for your journal and Tab for the menu. Save on this device or export a backup.', action:'Play The Rain Post'
   },
   {
     id:'station', title:'Walkable Worlds', group:'worlds', type:'SceneBench', href:'/scenes/',

@@ -23,3 +23,7 @@ The hub serves /games/, /worlds/, /experiments/, /reading/, /saved/, and /scenes
 The scenes page loads the public Lab manifest and reuses the Lab's integrity-checking isolated viewer at /lab/walkable-3d/astra-6-3/. The Lab project must be served at that path to test the complete viewer. No scene starts until a visitor selects it. Search also reads that manifest on demand. No grading data or votes are written by the hub.
 
 Only project IDs, most recent opening times, the selected sort, and the grid/list preference are stored locally under pazneria.discover.v1. No tracking or account is required. Browser storage restrictions may prevent persistence.
+
+## The Rain Post
+
+The standalone game is served from /the-rain-post/ with no separate runtime or remote assets. Its spoiler-free guide is at /the-rain-post/wiki/. The illustration in assets/art/rain-post.webp was generated for this game using its title screen and party art as references. The guide uses direct game captures. The game saves under rainpost.1.*, separate from older games. Saved catalog bookmarks follow the replacement. The arcade's cabinet and legacy links live in the arcade and sword-guys repositories.

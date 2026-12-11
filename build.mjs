@@ -102,7 +102,7 @@ function emit(route,page,title,body){
 <link rel="icon" href="/assets/images/pazneria.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/discover.css"><link rel="stylesheet" href="/assets/css/views.css">
-<script type="module" src="/assets/js/discover.js"></script>
+<script type="module" src="/assets/js/discover.js${['home','games','saved'].includes(page)?'?v=rain-post':''}"></script>
 ${page==='scenes'?'<script type="module" src="/assets/js/scenes.js"></script>':''}
 <noscript><style>.display,.more,.save,.find,.rail,.saved,#notice{display:none!important}</style></noscript>
 </head><body data-page="${page}">${sprite}${header(page)}
