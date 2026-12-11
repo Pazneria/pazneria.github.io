@@ -117,12 +117,15 @@ dialog::backdrop{background:#04060bbd;backdrop-filter:blur(6px)}
 }
 @media(max-width:680px){
  :root{--wrap:90%}
- .showcase{--stage:clamp(28.5rem,105vw,33rem)}
- .slide{align-items:end;padding:10rem 0 4.35rem}
- .slide:before{background:linear-gradient(0deg,#101114 0%,#101114d9 29%,#1011147a 55%,transparent 81%)}
- .slide:after{background:linear-gradient(65deg,#10111491,transparent 67%)}
- .slide picture{height:89%}
- .landscape{object-position:center 38%}
+ .showcase{--stage:clamp(28.5rem,105vw,33rem);--art-space:clamp(12rem,52vw,16.5rem);background:var(--bg)}
+ .slide{align-items:start;padding:var(--art-space) 0 4.35rem}
+ .slide:before{height:calc(var(--art-space) + 5.5rem);background:linear-gradient(0deg,var(--bg) 0%,#101114e6 20%,#10111480 36%,transparent 55%)}
+ .slide:after{background:linear-gradient(58deg,#101114a6,transparent 59%)}
+ .slide picture{height:calc(var(--art-space) + 5.5rem)}
+ .landscape{object-position:center 63%}
+ .race .landscape{object-position:59% 70%}
+ .slide .caption{padding-top:0}
+ .slide .eyebrow{color:#ff9468;text-shadow:0 1px 5px #08090c}
  .caption h1{font-size:clamp(2.15rem,9.65vw,3.5rem);margin:.63rem 0 .7rem;letter-spacing:-.057em}
  .eyebrow{font-size:.74rem;gap:.52rem}
  .eyebrow .icon{width:.9rem;height:.9rem}
