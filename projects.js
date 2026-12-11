@@ -1,9 +1,9 @@
 // Single source of truth for publicly reachable work. Put the most useful projects first.
 export const projects = [
   {
-    id:'race', title:'RaceGPT', group:'games', type:'Time trial', href:'/racegpt/', guide:'/racegpt/wiki/',
-    description:'Race against AI ghosts, find a quicker line through each turn, and try to beat the best lap on the board.',
-    hint:'Use WASD, the arrow keys, or a gamepad. R resets the car to the last checkpoint.', action:'Play RaceGPT'
+    id:'race', title:'RaceGPT Riviera', group:'games', type:'Racing', href:'/racegpt/', guide:'/racegpt/wiki/',
+    description:'Race from sunset to midnight on three coastal courses. Chase a ghost, beat your best time, or invite up to three friends.',
+    hint:'Drive with WASD, arrows, a gamepad, or touch. T restarts a run. R returns to the last split for practice.', action:'Play RaceGPT Riviera'
   },
   {
     id:'library', title:'Hillside Library', group:'worlds', type:'Exploration', href:'/library/',
@@ -18,8 +18,8 @@ export const projects = [
   },
   {
     id:'arcade', title:'Starlite Arcade', group:'worlds', type:'Exploration', href:'/arcade/',
-    description:'Walk the aisles of a neon arcade and pick a cabinet to start a game.',
-    hint:'Move with WASD or the touch controls. Click a cabinet to inspect it.', related:['All games','/games/'],action:'Enter arcade'
+    description:'Pick a cabinet and drop a free coin into the slot to play.',
+    hint:'Move with WASD or the touch controls. Click a cabinet, then choose Insert coin or press I.', related:['All games','/games/'],action:'Enter arcade'
   },
   {
     id:'rain-post', title:'The Rain Post', group:'games', type:'Turn-based RPG', href:'/the-rain-post/', guide:'/the-rain-post/wiki/',
