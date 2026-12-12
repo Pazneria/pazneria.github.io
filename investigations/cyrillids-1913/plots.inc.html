@@ -1,0 +1,38 @@
+<figure class="cy-plots">
+  <div class="cy-paper">
+    <h3>Follow the purple curve</h3>
+    <p>Both figures show the same test body entering at 12.33°. The horizontal axis starts at 1,000 km in Figure 2 and at zero in Figure 3.</p>
+    <div class="cy-switch" role="group" aria-label="Compare two points along the trajectory" hidden>
+      <button type="button" data-point="low" aria-pressed="false">At 8.6 km/s</button>
+      <button type="button" data-point="high" aria-pressed="true">At 100 km up</button>
+    </div>
+    <div class="cy-reading" role="status" aria-atomic="true">
+      <span>Ground range <strong data-range>4,743 km</strong></span>
+      <span>Height <strong data-height>100 km</strong></span>
+      <span>Speed <strong data-speed>8.03 km/s</strong></span>
+    </div>
+    <div class="cy-pair">
+      <div>
+        <div class="cy-graph">
+          <img loading="lazy" width="361" height="481" src="./height.jpg" alt="Height against ground range. The purple trajectory descends, turns upward and crosses 100 km again near 4,743 km.">
+          <svg aria-hidden="true" viewBox="0 0 361 481">
+            <path d="M26 23H267.05V456"/>
+            <circle cx="267.05" cy="23" r="6"/>
+          </svg>
+        </div>
+        <a data-inspect href="./height.jpg">Inspect Fig. 2 · Height ↗</a>
+      </div>
+      <div>
+        <div class="cy-graph">
+          <img loading="lazy" width="463" height="616" src="./speed.jpg" alt="Speed against ground range. The purple trajectory slows through 8.6 km/s and flattens near 8 km/s.">
+          <svg aria-hidden="true" viewBox="0 0 463 616">
+            <path d="M28 335.85H358.82V584"/>
+            <circle cx="358.82" cy="335.85" r="7.5"/>
+          </svg>
+        </div>
+        <a data-inspect href="./speed.jpg">Inspect Fig. 3 · Speed ↗</a>
+      </div>
+    </div>
+  </div>
+  <figcaption>Beech &amp; Comte (2018), pp. 35–36, Figs. 2 and 3. The dashed guides and rings are ours. Each pair of rings shares a ground range. Use the inspection links to see the unmarked figures. Values are approximate readings of a simulation.</figcaption>
+</figure>

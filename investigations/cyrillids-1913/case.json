@@ -1,0 +1,292 @@
+{
+  "id": 6,
+  "subject": "Astronomy",
+  "period": "9–10 February 1913",
+  "published": "2026-12-12",
+  "title": "How far did the fireballs go?",
+  "description": "A ship’s crew watched a procession of lights cross the South Atlantic sky. We followed the numbers behind two very different accounts of how far it went.",
+  "tags": [
+    "Great Meteor Procession",
+    "1913",
+    "Cyrillids",
+    "Clarence Chant",
+    "J. C. Vinnen",
+    "Didsbury",
+    "Pense",
+    "Canada",
+    "South Atlantic",
+    "ship logs",
+    "ICOADS",
+    "Beech",
+    "Comte",
+    "skywatching"
+  ],
+  "lead": "Aboard the J. C. Vinnen, the crew saw a bright object break up. More than a hundred lights followed. Some crossed from Orion to the Southern Cross in about twenty seconds. It’s the last account we can place along the route.",
+  "question": "How far did the Great Meteor Procession of 9–10 February 1913 extend?",
+  "outcome": "open",
+  "finding": "Inconclusive",
+  "review": "Not submitted",
+  "institution": "NOAA / NCEI",
+  "notice": "We have not submitted the proposed ship identification to NOAA or the plot comparison to the authors. Neither has received external review.",
+  "brief": {
+    "context": "The Great Meteor Procession is also known as the Cyrillids or the Chant Meteor Procession. Give an independent account of its geographical extent and explain how certain the answer is.",
+    "sources": [
+      [
+        "C. A. Chant, An Extraordinary Meteoric Display, 1913, pp. 145–215",
+        1
+      ]
+    ]
+  },
+  "cover": "route.svg",
+  "coverAlt": "A gold arc across the Atlantic joins the vicinity of Didsbury, Alberta, to a sailing ship south of the equator.",
+  "original": {
+    "src": "route.svg",
+    "alt": "Selected observing sites from Alberta through Toronto and Bermuda to the J. C. Vinnen in the South Atlantic.",
+    "caption": "Our map of seven reported locations. The gold line follows a trial route at 60 km altitude between the closest approaches to the two ringed sites. The distance printed here is between those sites. Base map by Natural Earth.",
+    "spots": [
+      [
+        "Alberta",
+        106,
+        121,
+        340,
+        "The western ring marks Didsbury, the town where the newspaper appeared. The item doesn’t say precisely where the observer stood."
+      ],
+      [
+        "Bermuda",
+        377,
+        202,
+        350,
+        "The Bermuda point represents Paget, where witnesses saw the procession out over the ocean."
+      ],
+      [
+        "South Atlantic",
+        766,
+        358,
+        335,
+        "Newlands was once the last ship in the published account. J. C. Vinnen, at the ring, was roughly 1,500 km from Newlands."
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "id": "witnesses",
+      "heading": "Ten minutes at sea",
+      "short": "The witnesses",
+      "blocks": [
+        "The twenty seconds caught our attention. Then we read the rest of the entry. The crew put the whole display at about ten minutes. Time one crossing and you learn something about the motion of a few lights. Time the entire procession and you learn how long new groups kept coming into view.[2][3]",
+        "In Canada, astronomer Clarence Chant collected accounts of the same night. At Pense, Saskatchewan, two observers described a pair of leaders with tails, then more lights, some alone and some in groups. They estimated it took about two minutes for the procession to pass overhead.[1]",
+        "The reports kept coming long after the lights were gone. A letter published in 1916 put the crew of Newlands just south of the equator. In 2013, Donald Olson and Steve Hutcheon published accounts from seven vessels still farther south. The last was J. C. Vinnen, at an estimated 14°41′ S, 24°29′ W. Olson and Hutcheon put the distance at roughly 11,000 km.[2][3][4]",
+        "Five years later a paper by Martin Beech and Mark Comte put the ground track at a minimum of 15,000 km. A 2026 study describes people witnessing it over that distance. Which observers account for the extra 4,000 km?[5][6]"
+      ]
+    },
+    {
+      "id": "distance",
+      "heading": "A clock in Alberta",
+      "short": "Two distances",
+      "blocks": [
+        "A small item in the Didsbury Pioneer describes ten to fifteen shooting stars and many smaller ones the Sunday before the paper came out. The machine reading gives the time as about 7:15 in the evening. The beginning of the item is broken up in the text, and we couldn’t verify it against the page image.[7]",
+        "If the paper meant Mountain Standard Time, that puts the sighting at 02:15 Universal Time on 10 February. Near Brampton, Ontario, a witness with a watch put the start at 02:05. A group traveling southeast from Alberta should have reached Ontario later. A rough clock, a later group or a different event could explain the reversal.[1][7]",
+        "Using Didsbury as a proxy for the observer, we get 11,251 km to the ship on the WGS 84 Earth ellipsoid. Start at Pense instead and the distance falls to 10,595 km. That gives us two ways to recover the scale of the 2013 estimate. Neither tells us where the first light appeared or where the last one went out.[1][2][3]",
+        "There’s room to see farther than the distance between observers. Imagine two people looking away from each other, each catching a light right on the horizon. How far apart could the points directly beneath those lights be?",
+        {
+          "type": "instrument",
+          "name": "horizon"
+        },
+        "Even if the lights were 120 km high, the shorter arc between those two points comes to at most about 13,839 km for Didsbury and the ship under these assumptions. A curved flight could be longer. The lights might also have kept going beyond anyone’s view.",
+        "The 2018 paper separately discusses a chain of fragments about 15,000 km long before it reached the atmosphere. A long chain could pass over one town. Its length alone tells us little about how much of Earth lay beneath the glowing part of its flight. We couldn’t find an additional endpoint or a calculation in the paper that explains the longer ground track.[5]"
+      ]
+    },
+    {
+      "id": "register",
+      "heading": "A ship with no name",
+      "short": "The logbook",
+      "blocks": [
+        "We searched 3,129 marine weather reports from 9 and 10 February in a region covering much of the Atlantic. One entry, 0ACW0H, had no ship name. It lay about 92 km from the published estimate for J. C. Vinnen. A single location that coarse could fit more than one vessel.[8]",
+        "A photograph of the ship’s weather journal gave us four days to compare. Look down the blue numbers beside the entries for 8–11 February. The longitude stays at 24° west while the latitude steps north from 19° to 10° south. At noon the blue numbers disappear. We left those four positions blank.[3][9]",
+        "We matched the other five entries per day against the weather archive, adding two hours to approximate the archive’s whole-hour clock at that longitude. All 20 position pairs matched, with one record in each cell at the expected time. Shift the test by four hours either way and 12 match. Shift it by eight hours and five match.",
+        "One of two AI readings of the image was made without seeing the weather table. Of 18 water temperatures that reading marked as legible, 17 agreed to a tenth of a degree. The remaining six were uncertain. Four of those agreed too. We kept the misses in the downloadable data.",
+        "We think 0ACW0H probably belongs to J. C. Vinnen. The blue numbers may even have been added while someone prepared the weather data. That would explain the match and leave us with exactly one meteor account. We relied on the published translation for the handwritten remarks.[2][9]"
+      ]
+    },
+    {
+      "id": "ships",
+      "heading": "Two places to keep looking",
+      "short": "Beyond the ship",
+      "blocks": [
+        "To decide where to look, we took the overhead descriptions at Pense and aboard Julia Park literally for one trial. We traced a point 60 km high moving at about 8 km/s while Earth rotated beneath it. We set its closest approach to Toronto’s High Park at 02:05 UT, borrowing the nearby Brampton clock. We left the last ship out of that calculation.[1][2]",
+        "The trial puts the lights nearest J. C. Vinnen around 02:24 UT. The ship’s own ten-minute interval converts to about 02:18–02:28 UT if its clock kept local mean time. That agreement is encouraging, although the clocks and choice of which group to time leave plenty of latitude.[2]",
+        {
+          "type": "timeline",
+          "rows": [
+            [
+              "19° S, 26° W",
+              "A different anonymous weather report, 0ACW0F, recorded clear sky at 02:00 UT. Our trial puts the lights low in the northeast about 24 minutes later. Even a genuine sighting here might overlap what the crew of J. C. Vinnen could see.[8][10]"
+            ],
+            [
+              "South of Africa",
+              "Two noon positions put Charles Gounod near 41.56° S, 12.08° E around 02:34 UT. The crew might have seen lights about 9° up in the southwest if the procession lasted another 4,600 km. That is a large extrapolation.[8]"
+            ]
+          ]
+        },
+        "We found no meteor report from either vessel. A search of 26 selected Brazilian and Cuban newspaper issues also yielded no new witness. The surviving reports range from contemporary log entries to recollections many years later. Our register has 231 entries, including summaries, duplicates, sound reports and doubtful events. Only 53 supply a time we could provisionally convert to a common clock.[1][2][11]"
+      ]
+    },
+    {
+      "id": "velocity",
+      "heading": "One curve, two speeds",
+      "short": "The model",
+      "blocks": [
+        "While checking the longer distance, we found a separate puzzle in the 2018 paper. Its second figure shows what happens to a simulated 1,000 kg body entering at 12 km/s. The caption gives 8.6 km/s for the body returning to space on the purple curve. We wanted to see where that happened.[5]",
+        "The authors don’t specify a return height in the caption. We chose 100 km on the way back up, where the height graph ends. Take the ground distance there and find the same number on the speed graph.",
+        {
+          "type": "instrument",
+          "name": "plots"
+        },
+        "At about 4,743 km along the ground we read 8.03 km/s. Shifting the trace by three pixels and the axis endpoints by one gives 7.96–8.09 km/s. The purple line does pass through 8.6 km/s, much earlier, while the body is still only about 42–43 km high.",
+        "Two ways of reading the curves, by color and by brightness, agree. They share the same images, so both would inherit a labeling problem. The original numerical output and the authors’ definition of return could settle the discrepancy. These are simulated speeds. We still don’t know how fast the actual fireballs were moving.[5]"
+      ]
+    }
+  ],
+  "conclusions": [
+    [
+      "Observer distance",
+      "About 11,000 km is a defensible scale. Didsbury’s clock is troublesome, and the ship’s location comes from interpolation."
+    ],
+    [
+      "Extent still open",
+      "We found no verified extension beyond J. C. Vinnen and no derivation for a witnessed 15,000 km. The physical end of the procession remains unknown."
+    ],
+    [
+      "Probable identification",
+      "The four-day sequence links weather record 0ACW0H to the known ship. The source ledger would help confirm it."
+    ],
+    [
+      "Model question",
+      "The plots and the caption give different speeds under our reading. We can show the discrepancy. Its cause is unresolved."
+    ]
+  ],
+  "attempts": [
+    {
+      "date": "2026-12-12",
+      "model": "ChatGPT",
+      "summary": "We compared contemporary accounts, reconstructed possible routes, searched weather and newspaper records and checked the 2018 figures. We recovered the approximate span between observers and found two potential shipboard sources. The last luminous point remains unknown.",
+      "report": "attempt-01.pdf"
+    }
+  ],
+  "actions": [
+    [
+      "Archive lookup",
+      "Use NOAA’s public ICOADS research channel to ask whether the retained duplicate 0ACW0F has a source card or companion record. Give deck 156, source 4, 10 February 1913 at 02 UT, 19° S, 26° W. A ship name or log number would let someone look for remarks that night.[10][12]"
+    ],
+    [
+      "If a log survives",
+      "Record its watch convention, bearings, stars and page location before comparing it with the trial route. A direction could distinguish a new stretch of flight from a second view of the same lights."
+    ],
+    [
+      "Model check",
+      "The University of Regina directory lists the first author. Ask for the 12.33° height and speed table and the return criterion. Separately, ask what endpoints or calculation support 15,000 km. Wait for clarification before proposing a correction.[5][13]"
+    ]
+  ],
+  "updates": [
+    [
+      "2026-12-12",
+      "Completed the first investigation. Prepared a shorter public report, separated the weather identification from the search for new witnesses and repeated the numerical checks."
+    ]
+  ],
+  "credits": "Jordan Moren and ChatGPT calculated the route and visibility limits. The map uses Natural Earth public-domain land outlines at 1:110 million in a rotated Lambert azimuthal equal-area projection.[14] Figures 2 and 3 by Martin Beech and Mark Comte (2018) are reproduced under CC BY 4.0. We added separate interactive guides over the unaltered images.[5][15] Weather data come from NOAA/NCEI and ICOADS contributors.[8] The German journal photograph is credited to Deutscher Wetterdienst and linked at its published location.[3][9]",
+  "sources": [
+    {
+      "title": "C. A. Chant, An Extraordinary Meteoric Display",
+      "url": "https://archive.org/details/cihm_88431",
+      "note": "Journal of the Royal Astronomical Society of Canada 7 (1913), pp. 145–215. CIHM 88431. See pp. 151 and 194 for Pense, p. 198 for Springbrooke near Brampton. We used the machine-readable reprint."
+    },
+    {
+      "title": "D. W. Olson and S. Hutcheon, The Great Meteor Procession of 1913",
+      "url": "https://www.scribd.com/document/544658904/Sky-Telescope-201302",
+      "note": "Sky & Telescope 125(2), February 2013, pp. 32–34. The access copy interleaves the two columns. See p. 33 for Didsbury and pp. 33–34 for the ship reports."
+    },
+    {
+      "title": "Deutscher Wetterdienst, J. C. Vinnen journal and position caption",
+      "url": "https://www.space.com/19410-100-year-meteor-mystery-photos.html",
+      "note": "Space.com, 2013 gallery. The position at 14°41′ S, 24°29′ W is interpolated between noons."
+    },
+    {
+      "title": "W. F. Denning, the Newlands report",
+      "url": "https://archive.org/details/sim_journal-of-the-royal-astronomical-society-of-canada_july-august-1916_10_6",
+      "note": "JRASC 10, July–August 1916, pp. 294–296. Waddell’s letter, read via OCR."
+    },
+    {
+      "title": "M. Beech and M. Comte, The Chant Meteor Procession of 1913 – Towards a Descriptive Model",
+      "url": "https://sciencepg.com/article/10.11648/j.ajaa.20180602.11",
+      "note": "American Journal of Astronomy and Astrophysics 6 (2018), pp. 31–38. Distance on p. 31, figures on pp. 35–36, pre-entry chain on p. 37. DOI 10.11648/j.ajaa.20180602.11."
+    },
+    {
+      "title": "P. Koten et al., Meteor clusters: tracing meteoroid fragmentation in near-Earth space",
+      "url": "https://arxiv.org/pdf/2604.07887",
+      "note": "2026, arXiv:2604.07887. Page 1, introduction, describes a witnessed 15,000 km tract."
+    },
+    {
+      "title": "Didsbury Pioneer, Alberta, 12 February 1913, issue 7",
+      "url": "https://archive.org/details/DBP_1913021201",
+      "note": "University of Alberta, Peel collection. Search the OCR for “ten to fifteen shooting”. The printed page and opening words remain unverified."
+    },
+    {
+      "title": "NOAA / NCEI and ICOADS contributors, Release 3.1",
+      "url": "https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/",
+      "note": "Select IMMA1_R3.1.0_1913-02.gz. Deck 156, reports 0ACW0H and 0ACW0F. Deck 706, FR000912, reports 0ACUNM and 0ACX5Y. Our archive contains the selected data and verification code."
+    },
+    {
+      "title": "J. C. Vinnen, 8–11 February 1913, published journal photograph",
+      "url": "https://cdn.mos.cms.futurecdn.net/RefVfZdKQCevTyTG8PVtNb.jpg",
+      "note": "Deutscher Wetterdienst, via Space.com. Blue positions on the left page. The weather registration and published sighting may share the same original."
+    },
+    {
+      "title": "ICOADS, International Maritime Meteorological Archive format, Release 3.0",
+      "url": "https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/doc/R3.0-imma1_short.pdf#page=74",
+      "note": "Page 59, cloud cover. Table D8 on p. 74 gives duplicate status. A retained duplicate need not have a more informative companion."
+    },
+    {
+      "title": "A. D. Mebane, Observations of the Great Fireball Procession of 1913 February 9, Made in the United States",
+      "url": "https://articles.adsabs.harvard.edu/pdf/1956Metic...1..405M",
+      "note": "Meteoritics 1 (1956), pp. 405–421. Newspaper survey on p. 408, selected reports on pp. 409–418. The scan includes an extra map sheet."
+    },
+    {
+      "title": "NOAA NCEI, International Comprehensive Ocean–Atmosphere Data Set",
+      "url": "https://www.ncei.noaa.gov/products/international-comprehensive-ocean-atmosphere-data-set",
+      "note": "Official data catalogue and general ICOADS research inquiries."
+    },
+    {
+      "title": "University of Regina, Department of Physics",
+      "url": "https://www.uregina.ca/science/physics/directory/professors-emeriti/martin-beech.html",
+      "note": "Public emeritus directory for scientific questions about the 2018 paper."
+    },
+    {
+      "title": "Natural Earth, 1:110m physical vectors",
+      "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+      "note": "Land polygons. Small islands can disappear at this scale. Station markers use the reported or estimated coordinates."
+    },
+    {
+      "title": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "License for the two graphs, as specified on the 2018 publisher page."
+    }
+  ],
+  "downloads": [
+    [
+      "attempt-01.pdf",
+      "Read the report"
+    ],
+    [
+      "attempt-01.txt",
+      "Text edition"
+    ],
+    [
+      "observations.csv",
+      "231 register entries"
+    ],
+    [
+      "reproduce.zip",
+      "Reproduce the checks"
+    ]
+  ]
+}
