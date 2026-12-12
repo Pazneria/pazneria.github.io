@@ -53,7 +53,7 @@ function frontispiece(){
  <span class="plate-label">Rampart Range &nbsp; / &nbsp; c. 1913 ${arrow}</span></a>
  <div class="foreword"><div class="rubric"><i></i>Independent research</div>
  <h1>Investigations</h1>
- <p>We follow the clues in old photographs, maps and weather records. Here’s what we found and how you can check our work.</p>
+ <p>We follow clues in old photographs, maps, weather records and astronomical tables. Here’s what we found and how you can check our work.</p>
  <div class="authors">By ${esc(by)}</div></div></div></section>`;
 }
 function card(c,i){

@@ -13,15 +13,15 @@ Flamsteed, 1712, second part, p. 64. The 9 January group is just below the middl
 
 THE MISSING MINUTE
 
-The Sun has a line to itself on the ninth in the 1725 register. The Moon gets none. The separate list of lunar positions also skips that date. Go back to the earlier edition of 1712 and there are two lunar readings, a little over a minute apart.[1][3][4][20]
+Turn to page 246 of Flamsteed’s 1725 register. There are seven clock readings for the Sun on 9 January and none for the Moon. In the separate list of lunar positions, the dates jump from the 8th to the 11th. Now open the earlier edition of 1712. There on the ninth are two lunar readings, a little over a minute apart.[1][3][4][20]
 
 On the first lunar line the clock reads 3:49:39½. One column over, the corrected time is 3:44:49 after noon. That’s the figure we found again in the table Flamsteed sent Newton that February, right down to the last second.[1][5]
 
-We came to that page by way of a question that Nicholas Kollerstrom and Bernard Yallop left readers in 1995. They had checked a small group of Greenwich observations against a modern calculation of the Moon’s orbit. How would the rest hold up?[5][24]
+We came to that page by way of a question that Nicholas Kollerstrom and Bernard Yallop left readers in 1995. They had checked a small group of Greenwich observations against a modern calculation of the Moon’s orbit. How would the rest hold up?[5][24][24]
 
 The stakes for Newton were a few minutes of arc. He was trying to tease apart small, repeating effects on the Moon’s motion. A whole season of readings at the wrong point in the cycle might tell him less than a few well-timed nights. In December 1694 he asked for observations near a particular angle between the Sun and Moon. By 29 June 1695 he was asking Flamsteed to send observations before he finished the lengthy calculations.[7][9]
 
-Flamsteed wanted to see what Newton had done with the numbers he had already supplied. The letters document cooperation, impatience and real delays. We can test the quality of the data without deciding who was to blame.[23]
+Flamsteed wanted to see what Newton had done with the numbers he had already supplied. The letters document cooperation, impatience and real delays. We can test the quality of the data without deciding who was to blame.[23][23]
 
 Our closest look at what reached Newton comes through a published transcription of sixteen entries in an enclosure kept at Cambridge. We haven’t examined the original. Only six dates coincide with the 167 early longitudes we tested from 1712. The January page shows precisely why it matters which book you open.[5]
 
@@ -154,7 +154,7 @@ The main register and the list of reduced positions have separate pagination. Th
 https://books.google.co.uk/books?id=BbBFAAAAcAAJ
 
 [4] Flamsteed · 1725, reduced positions, p. 62
-January 1695 in the appendix. A direct comparison with the main volume requires turning back to its other p. 246.
+The list goes from 8 to 11 January 1695. Compare the main register on p. 246, linked in source 20.
 https://books.google.co.uk/books?id=BbBFAAAAcAAJ&pg=RA1-PA62
 
 [5] N. Kollerstrom and B. D. Yallop · Flamsteed’s Lunar Data, 1692–95, Sent to Newton, 1995
