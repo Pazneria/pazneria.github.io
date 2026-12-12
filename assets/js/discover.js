@@ -1,5 +1,6 @@
 import {projects, categories, features, thumb} from '/projects.js?v=rain-post';
 import books from './books.js';
+import investigations from './investigations.js';
 import {icon} from '/icons.js';
 
 const $ = s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
@@ -132,6 +133,7 @@ stage?.addEventListener('touchend',e=>{
 const lookup=$('#lookup'),input=$('#lookup input'),results=$('.results');
 const catalog=projects.map(p=>({...p,image:thumb(p.id),kind:categories[p.group][0]}))
  .concat(books.map(b=>({...b,kind:'Book',image:thumb('books')})))
+ .concat(investigations)
  .concat(projects.filter(p=>p.guide).map(p=>({title:p.title+' guide',href:p.guide,image:thumb(p.id),kind:'Guide',description:'wiki controls'})));
 let extra=[],request;
 function getScenes(){

@@ -1,0 +1,157 @@
+{
+  "id": 1,
+  "subject": "Weather",
+  "period": "5 August 1908",
+  "title": "The ship inside the circle",
+  "description": "A lone ship reported a gale in the North Atlantic. The search for a second witness led us to an Arctic expedition a year earlier.",
+  "tags": [
+    "Belgica",
+    "1908 storm",
+    "tropical storm",
+    "NOAA",
+    "ICOADS",
+    "pressure",
+    "hurricane",
+    "Atlantic Ocean"
+  ],
+  "lead": "A single wind report reached tropical storm strength. The ship sits inside a loop of ink on the weather map, and that loop may owe its shape to the report itself.",
+  "finding": "Inconclusive",
+  "review": "Submitted for review",
+  "institution": "NOAA · pressure data",
+  "notice": "We sent NOAA’s ICOADS team the evidence for repeated pressures on December 12, 2026. We have no reply to report as of that date. We made no request to change the Atlantic storm count.",
+  "coverAlt": "The concentric pressure contours drawn around the ship on the August 5 weather chart.",
+  "original": {
+    "src": "chart-05.webp",
+    "alt": "North Atlantic sea-level chart for August 5, 1908",
+    "caption": "U.S. Weather Bureau, August 5, 1908, 13 GMT. Rotated detail of the retrospective chart held by NOAA. The L marks the analysts’ estimate of the low center.",
+    "spots": [
+      [
+        "Ship",
+        530,
+        488,
+        182,
+        "The station mark southeast of the L is the crucial observation. Some of its strokes run into the pressure line."
+      ],
+      [
+        "Low center",
+        505,
+        470,
+        354,
+        "The center was drawn near 28.5° N, 52° W. The innermost line is labeled 1000 millibars."
+      ],
+      [
+        "Bermuda",
+        183,
+        371,
+        490,
+        "Bermuda lies well to the west. The red grid helps locate the ship in open water."
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "id": "gale",
+      "heading": "One ship and two kinds of evidence",
+      "short": "The gale",
+      "blocks": [
+        "Somewhere around noon on August 5, a ship near 28° N, 51° W reported a wind from the south. In their reconstruction of the 1908 season, José Fernández-Partagás and Henry Diaz read the little wind symbol as Beaufort force 8. That’s a gale, about 34 to 40 knots on today’s scale. A tropical storm begins at 34.[1][6][7]",
+        "At first glance the map seems to settle it. The ship is just east of a low. Its wind is blowing the way it should around a Northern Hemisphere cyclone. And there’s a loop marked 1000, as if someone had taken a second instrument out on deck and read the barometer.",
+        "That last step is where we got stuck. The Weather Bureau made these maps after the fact. In stretches of ocean with few observations, the analysts used winds to help draw lines of equal pressure. We can’t read a separate pressure measurement at the ship. Counting the contour as corroboration risks counting the same observation twice.[3][4][5]",
+        "The historical study kept the storm as a possibility. NOAA’s reanalysis also considered the lone gale insufficient. The Atlantic record we checked contains no entry for August 5. A short squall or a front could have produced a strong wind, and the mark tells us little about duration, a closed circulation or the thunderstorms around its center.[1][2][7][8]"
+      ]
+    },
+    {
+      "id": "passage",
+      "heading": "Which way was the ship going?",
+      "short": "Five days of charts",
+      "blocks": [
+        "The earlier study followed weak weather features from near 60° W on the 3rd to 52° W on the 5th. By the 6th the trail faded. We tried following something that might keep a steadier course. If the ship had been reporting every day, where would we expect to find it on the next map?",
+        {
+          "type": "weather",
+          "name": "charts"
+        },
+        "The five marks we picked run southwest, the opposite direction from the proposed movement of the weather system. Treating the marks as daily positions of one vessel gives an average speed of 10.48 knots. Leave out August 5 and fit a straight line through the other four positions. It passes within 32 nautical miles of the mark we set aside.",
+        "That’s a lead for a logbook search. We knew where to look when we picked the other four marks, and we don’t have the vessel’s name. Several ships could be doing the work of one in our reconstruction."
+      ]
+    },
+    {
+      "id": "search",
+      "heading": "How empty was the ocean?",
+      "short": "Marine reports",
+      "blocks": [
+        "What we wanted most was a ship on the other side of the low, where a wind from the north could help establish that the air was turning around a center. We searched the International Comprehensive Ocean–Atmosphere Data Set, or ICOADS. The August file contains 58,325 reports from around the world. We found 28 in our smaller search area from August 3 through 6.[9][10][11]",
+        {
+          "type": "weather",
+          "name": "stations"
+        },
+        "On the 5th, seven reports there include a wind speed. The closest was 501 km away and came at 23 UTC, roughly eleven hours after the likely time of the gale. The charted report itself eluded us. The absence of a gale in those seven readings tells us very little about the weather at the ship.",
+        "Two whalers looked promising. The crew of Canton II lowered boats after sighting whales in a light breeze. A position associated with the catch appeared to give us a fix for the 5th. In the handwritten log it belongs to the 3rd. The next fix comes on the 8th. Bertha reported fine weather, but our best reading of a faint longitude puts her about 404 nautical miles away.[20][21]"
+      ]
+    },
+    {
+      "id": "arctic",
+      "heading": "One pressure, two oceans",
+      "short": "The Arctic connection",
+      "blocks": [
+        "In the wider search, report CZXAOF gave a pressure of 1000.4 hPa on August 4. It was a day early and about 896 km from the proposed center. Then we tried to find out where that number came from.[10]",
+        "The World Ocean Database groups readings into sets called casts. For surface observations, a cast can cover much of a voyage. This one had no air pressure field at all. We walked backward through the file until we reached a cast that did. It was from the Belgian vessel Belgica in the Arctic in 1907.[12][13][14][15][16]",
+        "The Atlantic report was sample 194 within its cast. Sample 194 aboard Belgica, at 74.62° N, 53.53° E, also read 1000.4. The next sample in both series read 1000.8. If a pressure series had carried over from one cast to the next, we could predict where it would fail. The Arctic series has two blank rows and ends at row 222.",
+        {
+          "type": "weather",
+          "name": "pressure"
+        },
+        "We matched 5,438 reports from 1908 to their source samples by cast, day, location and, where needed, time. We kept pressure out of the matching procedure. All 4,765 pressures that were present agreed with the Arctic series. All 673 blanks fell on a missing row or beyond the end of that series.",
+        "Only 220 rows of the original series contain pressures. Many later voyages appear to reuse them. That explains why thousands of matches can arise from a short run of observations. Shift the reference by one row and only 112 of 4,729 comparable pairs still agree.",
+        "The single pressure we had found in the smaller search area, 1016.3 hPa on August 3, matches row 11 of the same series. We set it aside too."
+      ]
+    },
+    {
+      "id": "next",
+      "heading": "The observation we still need",
+      "short": "Where to look next",
+      "blocks": [
+        "The closest pressure we found in the separate pressure databank was already 1,046 km from the ship before we excluded suspect values. Historical weather reconstructions can fill gaps on a map, but they share some observations. Agreement between them cannot supply the missing barometer reading.[17][18][19]",
+        "Both reconstructions favor weak winds. Near noon the NOAA ensemble gave about 3 knots at the ship, and the European reconstruction about 5 knots. A small system can disappear between observations or blur when winds from different model runs are averaged. Neither result settles what the crew experienced.[18][19]",
+        "The best leads now are two Weather Bureau series at the National Archives. They contain abstract storm logs and gale reports for this period. We have checked the catalog descriptions. We haven’t seen the August 1908 folders. A named ship with a timed sequence of wind directions, pressure and weather could still change the answer.[22][23][24]"
+      ]
+    }
+  ],
+  "conclusions": [
+    [
+      "Tropical storm · inconclusive",
+      "A southerly gale is plausible. Its duration, the circulation and the tropical structure remain unverified. We would leave the storm record as it stands."
+    ],
+    [
+      "Single ship route · low confidence",
+      "The spacing works for a ship on passage. The positions were selected by eye, and we have no identifying log."
+    ],
+    [
+      "Repeated pressure data · high confidence",
+      "The 1908 values in the tested block are unsuitable as independent pressure observations. The cause, full extent and effect on later climate products remain open."
+    ]
+  ],
+  "updates": [
+    [
+      "2026-12-12",
+      "Sent NOAA the pressure comparison. Rechecked the annual match against the source files and clarified the whaler’s missing position and the distance to the closest pressure. Published the first edition."
+    ]
+  ],
+  "credits": "Chart details are cropped and rotated from U.S. Weather Bureau maps held by NOAA Central Library.[3][4] The weather plots are our reconstructions from NOAA data. The two logbooks are linked at their holding collections.[20][21] The replication package includes source identifiers, selected data extracts and code.",
+  "published": "2026-12-12",
+  "cover": "cover.webp",
+  "sources": "sources.json",
+  "downloads": [
+    [
+      "report.pdf",
+      "Print report"
+    ],
+    [
+      "report.txt",
+      "Text edition"
+    ],
+    [
+      "evidence.zip",
+      "Replication files"
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": 4,
+  "title": "Replace with the investigation title",
+  "subject": "Photography",
+  "period": "c. 1900",
+  "published": "2026-12-12",
+  "description": "Write one or two sentences to invite someone who has never seen the record.",
+  "tags": [
+    "subject",
+    "place",
+    "collection"
+  ],
+  "lead": "Start with a detail the reader can see and the question it raises.",
+  "finding": "Open",
+  "review": "Not submitted",
+  "institution": "Holding institution",
+  "notice": "Describe what, if anything, was sent or received and give a date.",
+  "cover": "cover.webp",
+  "coverAlt": "Describe this specific crop.",
+  "original": {
+    "src": "original.jpg",
+    "alt": "Describe the original record.",
+    "caption": "Name the object, author, date, collection, identifier and any modifications.",
+    "spots": []
+  },
+  "chapters": [
+    {
+      "id": "question",
+      "heading": "What does the record show?",
+      "short": "The record",
+      "blocks": [
+        "Tell the story and cite the primary record.[1]"
+      ]
+    },
+    {
+      "id": "method",
+      "heading": "How we checked",
+      "blocks": [
+        "Describe the test, relevant measurements, alternatives and limitations."
+      ]
+    }
+  ],
+  "conclusions": [
+    [
+      "Claim · confidence",
+      "Summarize the evidence for this claim and what would change the result."
+    ]
+  ],
+  "updates": [
+    [
+      "2026-12-12",
+      "First publication."
+    ]
+  ],
+  "credits": "Give source-specific rights, credits, licenses, and the provenance of each graphic.",
+  "sources": [
+    {
+      "title": "Creator, work, date, page or item ID",
+      "url": "https://example.org/",
+      "note": "Identify the claim this source can establish."
+    }
+  ],
+  "downloads": []
+}

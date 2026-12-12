@@ -1,6 +1,7 @@
 import {mkdirSync,writeFileSync,readFileSync} from 'node:fs';
 import {projects,categories,features,thumb} from './projects.js';
 import {sprite,icon} from './icons.js';
+import {buildInvestigations} from './assets/investigations/build.mjs';
 const books=JSON.parse(readFileSync('editions.json','utf8'));
 const pages = [...Object.keys(categories), 'scenes'];
 const url = id => categories[id][1];
@@ -15,7 +16,7 @@ function header(page){
  return `<a class="skip" href="#content">Skip to content</a>
  <header class="mast"><div class="wrap top">
  ${logo}
- <nav aria-label="Sections">${pages.slice(0,5).map(id=>`<a href="${url(id)}"${active(id)}>${label(id)}</a>`).join('')}</nav>
+ <nav aria-label="Sections">${pages.slice(0,5).map(id=>`<a href="${url(id)}"${active(id)}>${label(id)}</a>`).join('')}<a href="/investigations/"${active('investigations')}>Investigations</a></nav>
  <div class="actions">
  <button class="find" type="button" aria-label="Search projects" aria-keyshortcuts="/" aria-haspopup="dialog">${icon('search')}<span>Search projects</span><kbd>/</kbd></button>
  <a href="/saved/" class="saved tool" aria-label="Saved projects" title="Saved projects"${active('saved')}>${icon('saved')}<span>Saved</span></a>
@@ -66,7 +67,7 @@ function directory(page){
  </section>`
 }
 const dialogs=`<dialog id="lookup" class="panel" aria-label="Search projects">
- <div class="searchbar">${icon('search')}<input type="search" autocomplete="off" placeholder="Search projects, books and scenes" aria-label="Search projects, books and scenes" autofocus><button class="tool" data-close aria-label="Close search">${icon('close')}</button></div>
+ <div class="searchbar">${icon('search')}<input type="search" autocomplete="off" placeholder="Search projects, books, scenes and investigations" aria-label="Search projects, books, scenes and investigations" autofocus><button class="tool" data-close aria-label="Close search">${icon('close')}</button></div>
  <div class="found" role="status"></div><div class="results"></div></dialog>
  <dialog id="about" class="panel" aria-labelledby="about-title"><button data-close class="tool" aria-label="Close details">${icon('close')}</button><div id="details"></div></dialog>
  <div role="status" class="toast" hidden></div>`;
@@ -87,10 +88,10 @@ function reader(b){
  ${b.sources.map(s=>`<p><a href="${s.href}">${escape(s.title)}</a><small>${escape(s.authors)} · ${escape(s.detail)}</small></p>`).join('')}
  <div class="signature">${escape(b.signature)}</div><a href="/reading/" class="btn soft">All books</a></article>`
 }
-function emit(route,page,title,body){
+function emit(route,page,title,body,meta={}){
  const folder='.'+route;
  mkdirSync(folder,{recursive:true});
- const desc='Play browser games, walk through AI-generated worlds, and compare models in the lab.';
+ const desc=escape(meta.description||'Play browser games, walk through AI-generated worlds, and compare models in the lab.');
  const fullTitle=page==='home'?'Pazneria':title+' · Pazneria';
  writeFileSync(folder+'index.html',`<!doctype html>
 <html lang="en"><head>
@@ -98,21 +99,22 @@ function emit(route,page,title,body){
 <title>${escape(fullTitle)}</title><meta name="description" content="${desc}">
 <meta name="theme-color" content="#101114"><meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://pazneria.github.io${route}">
-<meta property="og:title" content="${escape(fullTitle)}"><meta property="og:description" content="${desc}"><meta property="og:image" content="https://pazneria.github.io/assets/art/station.webp">
+<meta property="og:title" content="${escape(fullTitle)}"><meta property="og:description" content="${desc}"><meta property="og:image" content="https://pazneria.github.io${meta.image||'/assets/art/station.webp'}">
 <link rel="icon" href="/assets/images/pazneria.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/discover.css"><link rel="stylesheet" href="/assets/css/views.css">
-<script type="module" src="/assets/js/discover.js${['home','games','saved'].includes(page)?'?v=rain-post':''}"></script>
+<script type="module" src="/assets/js/discover.js?v=archive"></script>${meta.head||''}
 ${page==='scenes'?'<script type="module" src="/assets/js/scenes.js"></script>':''}
 <noscript><style>.display,.more,.save,.find,.rail,.saved,#notice{display:none!important}</style></noscript>
 </head><body data-page="${page}">${sprite}${header(page)}
-<!-- Navigation overview: this hub publishes /games/, /worlds/, /experiments/, /reading/, /scenes/ and /saved/. Independent project repos retain their original URLs. See projects.js. -->
+<!-- Hub navigation includes /games/, /worlds/, /experiments/, /reading/, /investigations/, /scenes/ and /saved/. Independent projects retain their original URLs. -->
 <main id="content" tabindex="-1">${body}</main>
 <footer><div class="wrap">${logo}<a href="https://github.com/Pazneria">${icon('github')}GitHub</a></div></footer>
 ${dialogs}</body></html>`);
 }
 for(const page of pages) emit(page==='scenes'?'/scenes/':url(page),page,page==='scenes'?'Walkable Worlds':label(page),page==='scenes'?scenes():page==='reading'?shelf():(page==='home'?showcase():'')+directory(page));
 for(const b of books)emit('/reading/'+b.id+'/','reading',b.title,reader(b));
+buildInvestigations(emit);
 writeFileSync('assets/js/books.js','export default '+JSON.stringify(books.map(b=>({id:b.id,title:b.title,description:b.subtitle,href:'/reading/'+b.id+'/'})))+';\n');
 
 

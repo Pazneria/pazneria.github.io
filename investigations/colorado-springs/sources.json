@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Rampart Range · Library of Congress",
+    "url": "https://www.loc.gov/item/2007661983/",
+    "note": "Stewart Brothers, copyright claimant, circa 1913. Record 2007661983, digital ID pan 6a02736. The town is unnamed in the summary. A note already suggests the Colorado Springs area."
+  },
+  {
+    "title": "Library of Congress · Master scan",
+    "url": "https://tile.loc.gov/storage-services/master/pnp/pan/6a02000/6a02700/6a02736u.tif",
+    "note": "TIFF, 4,189 × 696 pixels, 8.75 MB. Measured on the copy from intermediary roll film. The item states “No known restrictions on publication.”"
+  },
+  {
+    "title": "Colorado Springs folio · Plate I",
+    "url": "https://pubs.usgs.gov/gf/203/illustration.pdf#page=3",
+    "note": "U.S. Geological Survey, illustrations, PDF page 3. Rotate counterclockwise if needed. Compare the top panorama and the caption immediately below it."
+  },
+  {
+    "title": "George Irving Finlay · Colorado Springs folio, Colorado",
+    "url": "https://pubs.usgs.gov/publication/gf203",
+    "note": "U.S. Geological Survey, Geologic Atlas 203, 1916. DOI 10.3133/gf203. Publication record and links to the full atlas."
+  },
+  {
+    "title": "Folio 203 · Original cover",
+    "url": "https://pubs.usgs.gov/gf/203/cover.pdf#page=1",
+    "note": "The printed cover gives 1916. The date of an individual map sheet can differ from the date of the bound folio."
+  },
+  {
+    "title": "Colorado Springs quadrangle · Topographic sheet",
+    "url": "https://pubs.usgs.gov/gf/203/quad-1_topography.pdf",
+    "note": "USGS. Surveyed 1906–07, July 1909 edition reprinted December 1914. Shows the street grid, Colorado City and Manitou."
+  },
+  {
+    "title": "Companion topographic sheet",
+    "url": "https://pubs.usgs.gov/gf/203/quad-2_topography.pdf",
+    "note": "USGS. The second sheet extends across the mountains and shows the city and the foothill communities on one map."
+  },
+  {
+    "title": "Catalogue of Copyright Entries · 1913",
+    "url": "https://archive.org/details/catalogofcopyrig84libr/page/548/mode/1up",
+    "note": "U.S. Copyright Office, part 4, new series, vol. 8, p. 548. Read the Stewart Bros. group in the left column. Its numbers differ from the Library’s item record."
+  },
+  {
+    "title": "Colorado Springs, Colorado · A separate Stewart view",
+    "url": "https://www.loc.gov/resource/pan.6a02847/",
+    "note": "Library of Congress, pan 6a02847. Same claimant and deposit date, recorded as J185936."
+  },
+  {
+    "title": "NOAA · GLOBE elevation data",
+    "url": "https://www.ngdc.noaa.gov/mgg/topo/report/s11/s11C.html",
+    "note": "Table of 30-arc-second tiles. The statewide comparison uses E10G, covering the western United States."
+  },
+  {
+    "title": "USGS · 3DEP elevation data",
+    "url": "https://gaftp.epa.gov/aqmg/3dep/08-2024/1_arcsecond/",
+    "note": "EPA mirror of the one-arc-second data. The four tiles used here are n39w105, n39w106, n40w105 and n40w106."
+  },
+  {
+    "title": "OpenStreetMap · Estimated camera neighborhood",
+    "url": "https://www.openstreetmap.org/?mlat=38.85033&mlon=-104.79233#map=17/38.85033/-104.79233",
+    "note": "Modern street reference near East San Miguel Street and Bonfoy Avenue. Base maps and street readings © OpenStreetMap contributors, ODbL."
+  },
+  {
+    "title": "Colorado Springs Pioneers Museum · Courthouse",
+    "url": "https://www.cspm.org/visit/",
+    "note": "The museum occupies the 1903 El Paso County Courthouse on South Tejon Street."
+  },
+  {
+    "title": "City of Colorado Springs · Downtown architectural tour",
+    "url": "https://mayor.coloradosprings.gov/system/files/planning/cenwalkingtour.pdf",
+    "note": "Downtown landmarks, including the Exchange National Bank building and St. Mary’s."
+  },
+  {
+    "title": "St. Mary’s Cathedral · Parish history",
+    "url": "https://www.stmaryscathedral.org/parish-history",
+    "note": "The Kiowa Street church and its construction history."
+  },
+  {
+    "title": "Colorado Springs Pioneers Museum · Beth-El Hospital",
+    "url": "https://www.cspm.org/cos-150-story/beth-el-hospital/",
+    "note": "Historical context for a tentative identification on the left. It cannot establish the date of the photograph."
+  }
+]

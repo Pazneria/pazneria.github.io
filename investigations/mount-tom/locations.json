@@ -1,0 +1,191 @@
+{
+  "image": "aerial.webp",
+  "width": 2000,
+  "height": 2200,
+  "orientation": "grid north up",
+  "metresPerPixel": 0.15,
+  "grid": "NAD83(2011) / UTM 18N",
+  "topLeftOuterCorner": [
+    693900,
+    4679475
+  ],
+  "plan": [
+    [
+      1014.81,
+      1351.31
+    ],
+    [
+      883.84,
+      1269.47
+    ],
+    [
+      771.86,
+      1448.69
+    ],
+    [
+      902.82,
+      1530.53
+    ]
+  ],
+  "planCenter": [
+    893.33,
+    1400
+  ],
+  "siteRadiusApprox": 66.67,
+  "camera": [
+    1110.7,
+    476
+  ],
+  "mark": [
+    923.24,
+    1122.12
+  ],
+  "ridgeA": [
+    1066,
+    562
+  ],
+  "ridgeB": [
+    1126,
+    491.33
+  ],
+  "viewToCenter": [
+    [
+      1110.7,
+      476
+    ],
+    [
+      893.33,
+      1400
+    ]
+  ],
+  "surveyTie": [
+    [
+      923.24,
+      1122.12
+    ],
+    [
+      1014.81,
+      1351.31
+    ]
+  ],
+  "scenarioRays": {
+    "description": "Illustrative 120–180 m, 9–17° grid sector. A range of alternative camera positions, not a confidence region.",
+    "gridAzimuthDegrees": [
+      9,
+      17
+    ],
+    "rangeMetres": [
+      120,
+      180
+    ],
+    "points": [
+      [
+        1018.5,
+        609.8
+      ],
+      [
+        1032.3,
+        612.2
+      ],
+      [
+        1046,
+        614.7
+      ],
+      [
+        1059.7,
+        617.5
+      ],
+      [
+        1073.3,
+        620.5
+      ],
+      [
+        1086.9,
+        623.8
+      ],
+      [
+        1100.4,
+        627.3
+      ],
+      [
+        1113.8,
+        631
+      ],
+      [
+        1127.2,
+        635
+      ],
+      [
+        1244.2,
+        252.4
+      ],
+      [
+        1224.1,
+        246.5
+      ],
+      [
+        1203.9,
+        240.9
+      ],
+      [
+        1183.6,
+        235.6
+      ],
+      [
+        1163.3,
+        230.8
+      ],
+      [
+        1142.8,
+        226.2
+      ],
+      [
+        1122.3,
+        222
+      ],
+      [
+        1101.7,
+        218.2
+      ],
+      [
+        1081.1,
+        214.8
+      ]
+    ]
+  },
+  "scale30mPixels": 200,
+  "markers": [
+    {
+      "name": "Second Summit House",
+      "xy": [
+        893.33,
+        1400
+      ],
+      "caption": "Estimated center within roughly 10 m. The outline uses dimensions from the railway’s guide."
+    },
+    {
+      "name": "Camera scenario",
+      "xy": [
+        1110.7,
+        476
+      ],
+      "caption": "Looking 194.8° true toward the house. Other positions fit almost as well."
+    },
+    {
+      "name": "Survey mark MZ1808",
+      "xy": [
+        923.24,
+        1122.12
+      ],
+      "caption": "Historical control point. The distance to the model’s east corner is 37.02 m. The 1942 survey records 38.44 m to the actual foundation."
+    },
+    {
+      "name": "Possible station roof",
+      "xy": [
+        1066,
+        562
+      ],
+      "caption": "Two projected points on the roof ridge. Their proximity to the modeled camera depends on several assumptions."
+    }
+  ]
+}

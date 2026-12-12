@@ -1,0 +1,114 @@
+# The town below Pikes Peak
+
+**Jordan Moren and ChatGPT · 12 December 2026 · Research report 1.0**  
+Stewart Brothers, *Rampart Range*, circa 1913. Library of Congress, Prints & Photographs Division, [2007661983](https://www.loc.gov/item/2007661983/), digital ID pan 6a02736.
+
+## Finding
+
+We identify the principal settlement as **Colorado Springs, Colorado**, with very high confidence. The best evidence is in a federal geology atlas. The atlas reproduces the central part of the panorama, carries a caption locating the view east of Colorado Springs and describes a terrace behind the city. The early street grid and the angular spacing of downtown landmarks support that reading.
+
+We estimate the camera stood near the modern intersection of East San Miguel Street and Bonfoy Avenue. Our best fit is **38.85033° N, 104.79233° W**, with a practical search radius of **50–100 metres**. The digits let another researcher rerun the model. They do not tell us which side of the street to stand on. The camera location is less certain than the name of the town.
+
+On 12 December 2026 Jordan submitted the proposed identification to the Library of Congress. The Library’s system acknowledged receipt. We have no substantive determination to report. The submission concerned the town and its description. The location estimate and registration-number question below are separate research findings.
+
+## What the catalog already knew
+
+The Library describes a gelatin silver print measuring 7½ by 47½ inches. Its scan, made from an intermediary roll film copy, measures 4,189 by 696 pixels. The [catalog record](https://www.loc.gov/item/2007661983/) describes an unidentified town and already suggests a location near Colorado Springs. The claimant was Stewart Brothers. The lower right of the photograph bears the studio name and the city.
+
+A studio could photograph a neighboring community. The title names a range of mountains. Neither clue settles which town is in the picture. And a claim of discovery needs some care here. A published identification predates us by more than a century. Our contribution is linking two records and testing the resulting geography.
+
+## How to compare the prints
+
+Open the [Library TIFF](https://tile.loc.gov/storage-services/master/pnp/pan/6a02000/6a02700/6a02736u.tif) and [page 3 of the USGS illustrations](https://pubs.usgs.gov/gf/203/illustration.pdf#page=3). Rotate the page counterclockwise if necessary. In the upright page, Plate I is the long image at the top. Its heading reads “Front Range from the plains east of Colorado Springs.” The caption identifies Pikes Peak and places a terrace behind Colorado Springs.
+
+Use zero-based pixels from the upper left of the TIFF. The common window is approximately x = 1,010–3,409 and y = 102–577. In the center of this window, start at the snow and work down to the roofs. Just below the roofs, in the open field, two dark tracks make an uneven bend. Follow their shape in both prints. Farther right, separate clumps of vegetation have the same shapes and gaps. These small details carry more weight than a matching skyline. Someone could return years later and photograph the same mountains.
+
+| Detail | Library x | Library y | What to check |
+| --- | ---: | ---: | --- |
+| High ground near Pikes Peak | 2,130–2,400 | 155–275 | Snow margins against darker slopes |
+| Wheel tracks and roofs | 1,980–2,489 | 370–539 | Bend at about (2,235, 475) and roofs behind it |
+| Plants in open ground | 2,875–3,399 | 415–577 | Irregular spacing below the right-hand ridge |
+| White joins | About 1,386 and 2,805 | Across the copy | The atlas bridges both breaks |
+
+The comparison display resamples the atlas onto the Library scan. The linked USGS plate is the reference for checking the unaligned view. We find very strong evidence of common photographic content. We cannot establish which physical print or negative the USGS used, whether there was intervening retouching, or whether the photographer made successive exposures from one position.
+
+### Two tests of the match
+
+The original registration used a quadratic coordinate transform with a separate translation for each outside panel. Local correlations of 76 × 64 pixel patches guided the fit. In the last pass, 130 retained windows centered at rows 266 through 546 had a median normalized correlation of 0.893 at the predicted positions. The windows helped establish the registration. Treat this as a description of the fit.
+
+For publication we tested a harder prediction. We started again from the two unwarped sources and fit a simpler affine mapping separately for each panel, using only the upper portion, through row 430 of the Library scan. We then froze those mappings and inspected 38 rectangles of 96 × 48 pixels in the field, centered at rows 488 and 544. Each rectangle was compared at the predicted position and again 40 pixels to either side. To reduce differences in paper tone and halftone printing we compared local gray-level detail after filtering at two scales.
+
+**All 38 foreground rectangles matched better at the predicted position than at either offset.** Median correlation was 0.872 at the prediction, 0.244 to the left and 0.241 to the right. Nearby image patches share texture and lighting. The test is a consistency check on familiar material. It gives no probability of identification. The comparison widget uses the original registration. The separate check is in `foreground.py` and `foreground.csv`.
+
+## Which town lies between the camera and the mountains?
+
+The [USGS Colorado Springs quadrangle](https://pubs.usgs.gov/gf/203/quad-1_topography.pdf) shows the large Colorado Springs street grid, Colorado City to the west and Manitou farther into the foothills. The survey dates to 1906–07. The sheet is a December 1914 reprint of the July 1909 edition. Its eastern edge of development makes sense of a view across open ground. Some outlying structures could have been outside the municipal limits. Our identification concerns the principal concentration of buildings.
+
+We checked whether the mountain profile could plausibly belong elsewhere. We already knew the caption when we ran the geographic test. A guided trace followed the light-to-dark transition at the skyline, avoiding the borders and two joins. We searched a rectangular grid covering Colorado at two-minute intervals with NOAA GLOBE elevations, testing **25,531** positions at 360 headings and 12 angular scales. The best grid point, 38.833333° N, 104.783333° W, lies about 2.0 km from the later camera estimate. The seven best grid points were all within 7 km. This screen tests a sampled region. It cannot rule out every other location.
+
+A finer regional search used USGS 3DEP elevations, with 1,435 grid positions and 16 named comparison sites. The leading grid location scored 4.23 pixels under the regional scoring rule. The sampled locations in downtown Colorado Springs, Manitou Springs and Monument scored 10.66, 30.37 and 19.97 respectively. Lower scores indicate closer fits. The statewide and regional scores use different sampling and penalties. Compare sites only within a single run.
+
+## Reconstructing the view
+
+For a rotating camera, a constant change of bearing gives approximately a constant horizontal distance on the print. We used a cylindrical model and allowed for the copy joins, small tilt, vertical framing and different effective horizontal and vertical scales. This is a model of the surviving copy. It does not identify a camera brand, lens or individual operator.
+
+### Projection
+
+Let x be the scan column. Add 7.52 pixels left of column 1,386 and subtract 9.80 right of column 2,805. Denote this corrected column by X. In radians, with u measured from west,
+
+```text
+u = (X − 2353.58158) / 1868.88309
+true bearing in degrees = 270 + u × 180 / π
+baseline = 381.19258 + 17.52595 sin(u) + 0.25696 (1 − cos(u)) + panel shift
+predicted row = baseline − 1847.07734 × maximum apparent slope
+```
+
+The panel shift is −0.90, 0 or +2.36 rows from left to right. The image center at column 2,094 points approximately 262.04° true. The approximate usable view spans 199.21°–325.26°, about 126°. The high skyline near Pikes Peak at column 2,263 lies at 267.22° true and about 21.76 km. The modeled point where ground touches sky can differ from the surveyed summit.
+
+The modern grid gives a ground elevation of about 1,900 m. We assume a lens 1.8 m above that surface. For each ray, bilinearly interpolate the one-arc-second elevation grid. With horizontal range d, ground height h, camera height H and Earth radius R = 6,371,000 m, compute
+
+```text
+apparent slope = (h − H) / [d × (1 + h/R)] − 0.87 d / (2R).
+```
+
+The factor 0.87 assumes a refraction fraction of 0.13. The original final pass sampled from 400 m out to just under 47 km in 12 m increments. The model combines the skyline with eight candidate building bearings and two street traces. The angular projection, terrain, street position and landmark identifications all have uncertainty. Adjacent skyline columns are correlated, so the fit downweights them. Building heights are a separate visual check. Only the horizontal building positions entered the optimization.
+
+### Where the competing solutions disagree
+
+A fit to mountains alone actually follows the skyline a little better. It puts the camera about 192 m west and slightly north at 38.850626° N, 104.794514° W. That small movement has a much greater effect on nearby buildings. Look for a clock tower, a broad bank building and a spire in the left portion of the panorama.
+
+| Candidate feature | Scan (x, y) | Combined predicted x | Mountains-only x | Combined range |
+| --- | ---: | ---: | ---: | ---: |
+| El Paso County Courthouse | 1,048, 385 | 1,046.43 | 982.16 | 3,448 m |
+| Exchange National Bank | 1,238, 393 | 1,234.97 | 1,172.51 | 3,311 m |
+| St. Mary’s spire | 1,442, 386 | 1,441.00 | 1,386.19 | 3,361 m |
+
+The combined model uses these features, so the close agreement is partly by construction. The bank is broad enough for another plausible choice near column 1,232. Five weaker building matches also contributed with lower weights. Dropping those five while retaining the streets moved the fit by less than a metre. Dropping the streets as well moved it about 31 m. Three bearings alone cannot solve for two ground coordinates, an angular offset and a horizontal scale.
+
+The paired road candidates are East Uintah and East San Miguel. Translating the road pair and the camera one nominal block south, about 152 m, improves the street residual from 3.57 to 2.36 pixels. It also shifts the projected courthouse and spire about 63 and 75 pixels too far right. The experiment uses a translated grid, so it measures ambiguity without assuming exact historical centerlines.
+
+### Rechecking the measurements
+
+Over the 4,063 valid columns the combined model gives a root mean square vertical error of 3.121 pixels and a median absolute error of 1.857. The largest miss is about 11.8 pixels at column 1,463. The terrain-only error is about 3.04 pixels. For publication we recalculated the two projected skylines from the four original elevation tiles using an ellipsoidal path and 10 m samples to 31 km. Results rounded to 3.12 and 3.04 pixels. A separate ellipsoidal bearing check also reproduced the three building columns in the table. These checks use the adopted inputs and camera solutions. They test the arithmetic and projection, leaving the candidate identities open to challenge.
+
+Ten different starting positions converged within 1.7 m when given the same controls. This measures numerical stability. In 6,000 linearized perturbations of the measurements and model assumptions, the median displacement was 20.5 m and the 95th percentile was 47.6 m. Those numbers depend on assumed error distributions. A wrong landmark, altered street or century of grading can move the answer farther. Hence the wider 50–100 m search radius, without a formal confidence level.
+
+## The date and a number that does not agree
+
+The Library records a 9 September 1913 copyright deposit. The [printed copyright register, p. 548](https://archive.org/details/catalogofcopyrig84libr/page/548/mode/1up), groups *Rampart Range* with five other Stewart views dated 1 June 1913, with two copies of each received on 9 September. The group numbers are J185932–J185936 and J185938. The Library record for *Rampart Range* gives **J185831**, outside that group. A [different Stewart view of Colorado Springs](https://www.loc.gov/resource/pan.6a02847/) carries J185936. The register does not justify assigning each title a number merely by its place in the list. We leave the mismatch open.
+
+The possible bank and Beth-El Hospital identifications make an early 1910s date plausible. The hospital identification is tentative. Snow, shadows, copyright and deposit dates cannot give us the shutter date. We retain **circa 1913**. A studio ledger, dated negative or original survey of the foreground might narrow that interval or the camera location.
+
+## Sources, credits and reproducibility
+
+1. Stewart Brothers (copyright claimant), [*Rampart Range*](https://www.loc.gov/item/2007661983/), Library of Congress, Prints & Photographs Division, PAN US GEOG – Colorado, no. 32 (E size), pan 6a02736. The item advises “No known restrictions on publication.” [Collection rights information](https://www.loc.gov/collections/panoramic-photographs/about-this-collection/rights-and-access/).
+2. George Irving Finlay, [*Colorado Springs folio, Colorado*](https://pubs.usgs.gov/publication/gf203), USGS Geologic Atlas 203, DOI [10.3133/gf203](https://doi.org/10.3133/gf203). [Cover](https://pubs.usgs.gov/gf/203/cover.pdf#page=1), [Plate I](https://pubs.usgs.gov/gf/203/illustration.pdf#page=3), [first](https://pubs.usgs.gov/gf/203/quad-1_topography.pdf) and [second](https://pubs.usgs.gov/gf/203/quad-2_topography.pdf) topographic sheets. The cover and USGS publication record give 1916. A [map index](https://ngmdb.usgs.gov/Prodesc/proddesc_2407.htm) lists 1914. We follow the cover. Credit U.S. Geological Survey. [Credits policy](https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits).
+3. U.S. Copyright Office, *Catalogue of Copyright Entries*, 1913, part 4, new series, vol. 8, p. 548, entries 30576–30582. [Page facsimile](https://archive.org/details/catalogofcopyrig84libr/page/548/mode/1up) and [PDF, image 592](https://upload.wikimedia.org/wikipedia/commons/e/e9/Catalog_of_Copyright_Entries%2C_1913_Photographs_Prints_Motion_Pictures_For_the_Year_1913_New_Series_Vol_8_Part_4_%28IA_catalogofcopyrig84libr%29.pdf#page=592).
+4. NOAA, [GLOBE elevations, tile E10G](https://www.ngdc.noaa.gov/mgg/topo/DATATILES/elev/e10g.zip) and [tile documentation](https://www.ngdc.noaa.gov/mgg/topo/report/s11/s11C.html). U.S. Geological Survey, [3DEP one-arc-second elevation tiles via EPA, August 2024 collection](https://gaftp.epa.gov/aqmg/3dep/08-2024/1_arcsecond/). The relief and panorama renderings use computed elevation and illustrative light.
+5. Modern street positions and base maps © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License. [Estimated location](https://www.openstreetmap.org/?mlat=38.85033&mlon=-104.79233#map=17/38.85033/-104.79233).
+6. Colorado Springs Pioneers Museum, [1903 courthouse](https://www.cspm.org/visit/) and [Beth-El Hospital](https://www.cspm.org/cos-150-story/beth-el-hospital/). City of Colorado Springs, [downtown architectural tour](https://mayor.coloradosprings.gov/system/files/planning/cenwalkingtour.pdf). St. Mary’s Cathedral, [parish history](https://www.stmaryscathedral.org/parish-history). Thomas J. Noel, [St. Mary’s Catholic Cathedral](https://sah-archipedia.org/buildings/CO-01-EP20), SAH Archipedia.
+
+The supporting archive contains the measurements, GeoJSON, analysis programs, source checksums and instructions. Begin with `README.md` and `python check.py` for an offline audit. The complete images and elevation rasters can be obtained from the sources above. We have omitted correspondence and personal contact details.
+
+**Revision history · 12 December 2026.** Initial identification and camera reconstruction. Submitted the town identification and received automated acknowledgment. Added a held-out foreground test and a separate geodesic audit for publication. Clarified that a shared scene does not identify the physical source print and that metre-scale numerical convergence is not metre-scale location accuracy.
+

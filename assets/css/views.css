@@ -204,3 +204,23 @@ dialog::backdrop{background:#04060bbd;backdrop-filter:blur(6px)}
  .btn,.tool,.steps button,.find,.sort select{border:1px solid ButtonText}
  nav [aria-current],button[aria-pressed=true]{outline:2px solid Highlight}
 }
+/* Keep all six destinations visible, including on compact phones. */
+@media(min-width:801px) and (max-width:1350px){
+ .top{gap:2.2vw}
+ .mast nav{gap:1.8vw}
+ .actions{gap:.85rem}
+ .saved span{display:none}
+}
+@media(min-width:801px) and (max-width:1080px){
+ .find span,.find kbd,.actions .separator{display:none}
+ .find,.saved,.github{width:2.5rem;height:2.75rem;padding:0;border:none;background:none;justify-content:center;color:#e3e5ec}
+ .actions{gap:.1rem}
+}
+@media(max-width:500px){
+ .mast nav{gap:.22rem}
+ .mast nav a{font-size:clamp(.73rem,3.55vw,.96rem);letter-spacing:-.025em}
+}
+@media(max-width:360px){
+ .mast .top{width:94%}
+ .mast nav a{font-size:3.62vw}
+}
