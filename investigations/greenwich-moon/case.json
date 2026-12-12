@@ -13,6 +13,9 @@
     "lunar theory",
     "history of science",
     "Sect.",
+    "sectio",
+    "At the wire",
+    "lunar sections",
     "terminator",
     "navigation",
     "longitude"
@@ -210,7 +213,8 @@
         },
         "The model puts the first light 0.56 and 0.35 seconds before the printed times. The nearest ordinary crossings of the rim or centre miss by over six seconds on both nights. The times are printed to whole seconds. Those decimal places describe the calculation, well beyond what we can claim for the clocks.",
         "We chose a test after seeing the two labels. A smooth, visible contact could be modelled for 1,415 of 2,131 ordinary entries. We required the boundary to miss the meridian by less than 20 arcseconds in right ascension while the centre and both rims missed by at least 60. Only the two marked rows passed. Widen the first limit to 30 and an unmarked row joins them. At 60 another does too.",
-        "The agreement is interesting enough to take to the manuscripts. It leaves the meaning of “Sect.” open. This is where the first edition stops."
+        "That was where the first edition stopped. Then we found a way to test the reading against an earlier register. On 41 occasions it gives us two times on the same night, one for the section and one for the opposite rim. Their difference tells us how much of the Moon the observer was timing.",
+        "The follow-up uses a fresh calculation with JPL’s DE440. It puts the daylight boundary 0.55 and 0.34 seconds before the two printed times. The diagram above and the original report retain the first calculation."
       ]
     },
     {
@@ -238,26 +242,46 @@
       "The neighboring positions support four changes. These are separate from the corrections printed in 1749."
     ],
     [
-      "Two contacts · working interpretation",
-      "The timing fits the first illuminated edge. A period definition or a different reading of the observing records could change the interpretation."
+      "Sect. · strong evidence for the daylight boundary",
+      "Earlier Greenwich records give the section a time of its own. The intervals favour the width of the sunlit Moon. We still cannot tell which point the observers used or whether someone derived the printed times afterwards."
     ],
     [
       "Replication · partial",
       "We could not reproduce all the 1995 statistics. The sign of the north polar distance discrepancy, the choice of instant and a discrepant 1692 altitude are discussed on page 5. We make no claim of priority."
     ]
   ],
+  "notes": [
+    {
+      "slug": "sections",
+      "chapter": "sect",
+      "date": "2026-12-12",
+      "title": "What did “Sect.” mean at Greenwich?",
+      "description": "Twice in Edmond Halley’s tables, a little word appears beside the time the Moon crossed the meridian. On both mornings the dark rim had already gone by. What were they waiting for?",
+      "image": "H1932_disk.png",
+      "replay": "Greenwich-At-the-Wire.html",
+      "scope": "The reports refer to the full research archive. The public ZIP contains the clock transcriptions, model results and a Python check for the paired intervals and the comparison group. It starts from calculated positions and timings. Rebuilding the lunar orbit and terrain requires additional inputs described in the paper.",
+      "downloads": [
+        ["Greenwich-In-Brief.pdf", "In brief · 2 pages"],
+        ["Greenwich-Lunar-Sections.pdf", "Lunar sections · 23-page paper"],
+        ["Greenwich-Verification.pdf", "Internal verification · 3 pages"],
+        ["Flamsteed-41-Intervals.csv", "All 41 pairs with page links"],
+        ["Greenwich-Public-Checks.zip", "Public verification files"],
+        ["Greenwich-At-the-Wire.html", "Save the replay for offline use"]
+      ]
+    }
+  ],
   "attempts": [
     {
       "date": "2026-12-12",
       "model": "ChatGPT",
-      "summary": "Research edition 1.0. We traced the February enclosure, compared four overlapping records, tested the published lunar rules and examined anomalous entries. The paper records the initial Sect. calculation. The follow-up is ongoing.",
+      "summary": "Research edition 1.0. We traced the February enclosure, compared four overlapping records, tested the published lunar rules and examined anomalous entries. The paper records the initial Sect. calculation. The linked research note takes up that narrower question.",
       "report": "attempt-01.pdf"
     }
   ],
   "actions": [
     [
       "Check the two nights",
-      "Compare 16 June 1725 and 7 November 1728 with the manuscript copy in the Royal Astronomical Society’s Additional MS 38. Look for the actual words, dots and neighboring timings. The Society’s library catalogue is the first place to check access.[19]"
+      "Compare the openings for 16 June 1725 and 7 November 1728 in Cambridge University Library’s RGO 2/2 and 2/3 with the Royal Astronomical Society’s 1832 copy, Additional MS 38. Check the wording, dots, nearby star timings and arithmetic.[19]"
     ],
     [
       "Test the readings",
@@ -269,6 +293,10 @@
     ]
   ],
   "updates": [
+    [
+      "2026-12-12",
+      "Added the lunar sections research note with 41 paired intervals, eight replays and an internal review. The original Newton comparison and its replication files remain as published."
+    ],
     [
       "2026-12-12",
       "Published the first working paper and public data selection. Reran the numerical study and matched the archived comparison tables. Follow-up on the two marked observations remains in progress."

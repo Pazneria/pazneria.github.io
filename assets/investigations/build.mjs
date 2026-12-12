@@ -4,6 +4,7 @@ import {readFileSync, writeFileSync, readdirSync, existsSync, statSync} from 'no
 import {icon} from '../../icons.js';
 import {weather} from './weather.mjs';
 import {map} from './map.mjs';
+import {readNotes,noteLinks,noteArticle} from './notes.mjs';
 
 const root = '/investigations/';
 const assets = '/assets/investigations/';
@@ -38,8 +39,9 @@ function entries(){
    if(c.original.source&&!sources[c.original.source-1])throw Error('Check the original source number for '+slug);
    checkHistory(c,slug,file,sources);
    const image = href+file(c.cover);
-   const description = [c.description,c.question,c.period,c.subject,c.finding,c.review,...(c.tags||[])].join(' ');
-   return {...c,sources,slug,href,image,descriptionIndex:description,file};
+   const notes = readNotes(c,href);
+   const description = [c.description,c.question,c.period,c.subject,c.finding,c.review,...(c.tags||[]),...notes.map(n=>n.title)].join(' ');
+   return {...c,sources,slug,href,image,descriptionIndex:description,file,notes};
  }).sort((a,b)=>b.published.localeCompare(a.published)||b.id-a.id);
 }
 
@@ -132,14 +134,14 @@ function article(c,next){
  <div class="opener"><a href="${root}" class="breadcrumbs">${icon('left')} All investigations</a>
  <div class="rubric">Nº ${num(c.id)} &nbsp; / &nbsp; ${esc(c.subject)} &nbsp; / &nbsp; ${esc(c.period)}</div>
  <h1>${esc(c.title)}</h1><p>${esc(c.lead)}</p>
- <div class="authors">By ${esc(by)} <time datetime="${c.published}">${date(c.published)}</time></div></div>
+ <div class="authors">By ${esc(by)} <time datetime="${c.published}">${date(c.published)}</time></div>${noteLinks(c)}</div>
  ${photo(c,c.original,true)}</div>
  <div class="paper"><div class="iv-wrap reading-room"><aside><div class="contents">
  <strong>In this case</strong>
  ${sections.map(({id,heading,short},i)=>`<a href="#${id}"><span>${String(i+1).padStart(2,'0')}</span>${esc(short||heading)}</a>`).join('')}
  <dl><dt>Finding</dt><dd class="state" data-tone="${esc(c.finding)}">${esc(c.finding)}</dd><dt>${esc(c.institution)}</dt><dd>${esc(c.review)}</dd></dl>
  </div></aside><div class="chapters">
- ${c.chapters.map(({id,heading,blocks})=>`<section id="${id}" class="chapter"><h2>${esc(heading)}</h2>${blocks.map(render).join('')}</section>`).join('')}
+ ${c.chapters.map(({id,heading,blocks})=>`<section id="${id}" class="chapter"><h2>${esc(heading)}</h2>${blocks.map(render).join('')}${noteLinks(c,id)}</section>`).join('')}
  <section class="chapter" id="findings"><h2>What we can say</h2>
  <dl class="verdict">${c.conclusions.map(([term,detail])=>`<div><dt>${esc(term)}</dt><dd>${cites(detail)}</dd></div>`).join('')}</dl></section>
  ${history(c,cites)}
@@ -177,7 +179,10 @@ export function buildInvestigations(emit, versioned){
       const resource=ext=>versioned(c.href+c.file(name+ext));
       return `<link rel="stylesheet" href="${resource('.css')}"><script type="module" src="${resource('.js')}"></script>`;
    }).join('');
-   emit(c.href,'investigations',c.title,article(c,cases.length>1?cases[(i+1)%cases.length]:null),{description:c.description,image:c.image,head:head(modules)+extra});
+   for(const n of c.notes)emit(n.url,'investigations',n.title,noteArticle(c,n,by,arrow),{
+     description:n.description,image:n.image,head:head([])+'<link rel="stylesheet" href="'+versioned(n.css)+'">'});
+   const links=c.notes.length?'<link rel="stylesheet" href="'+versioned(assets+'notes.css')+'">':'';
+   emit(c.href,'investigations',c.title,article(c,cases.length>1?cases[(i+1)%cases.length]:null),{description:c.description,image:c.image,head:head(modules)+extra+links});
  });
  writeFileSync('assets/js/investigations.js','export default '+JSON.stringify(cases.map(({title,href,image,descriptionIndex:description})=>({title,href,image,description,kind:'Investigation'})))+';\n');
 }

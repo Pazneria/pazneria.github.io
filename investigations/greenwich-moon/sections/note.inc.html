@@ -1,0 +1,92 @@
+<figure class="lunar-plate iv-wrap">
+  <div class="lunar-pair">
+    <div>
+      <img src="H1932_disk.png" width="560" height="560" alt="Calculated Moon on 16 June 1725. A narrow strip of darkness cuts into the right edge.">
+      <div><a href="https://www.e-rara.ch/download/pdf/884431.pdf#page=20">Leaf 20 · row 32 ↗</a>
+        <h2>16 June 1725</h2>
+        <time>14:01:47</time>
+        <dl><dt>Dark rim</dt><dd>8.01 s early</dd><dt>Daylight</dt><dd>0.55 s early</dd></dl>
+      </div>
+    </div>
+    <div>
+      <img src="H3431_disk.png" width="560" height="560" alt="Calculated Moon on 7 November 1728, with the daylight boundary just inside the right rim.">
+      <div><a href="https://www.e-rara.ch/download/pdf/884431.pdf#page=35">Leaf 35 · row 31 ↗</a>
+        <h2>7 November 1728</h2>
+        <time>13:29:22</time>
+        <dl><dt>Dark rim</dt><dd>6.52 s early</dd><dt>Daylight</dt><dd>0.34 s early</dd></dl>
+      </div>
+    </div>
+  </div>
+  <figcaption>Reconstructed views, north up. The times are printed in Julian dates with hours counted from noon. The offsets use a smooth Moon. <a href="../#sect">Inspect the two printed rows ↗</a></figcaption>
+</figure>
+<div class="paper">
+  <div class="iv-wrap lunar-story">
+    <aside><b>At the wire</b>
+      <a href="#clocks">01 &nbsp; Two clock readings</a>
+      <a href="#width">02 &nbsp; The 41 intervals</a>
+      <a href="#uncertainty">03 &nbsp; Which point?</a>
+      <a href="#manuscripts">04 &nbsp; The observing books</a>
+      <a href="#files">05 &nbsp; Reports &amp; data</a>
+    </aside>
+    <div>
+      <section class="chapter" id="clocks">
+        <h2>Watch the right edge</h2>
+        <p>Imagine holding the telescope still. A fine wire runs down the middle of the field. The Moon drifts across it. On the two mornings marked <i>Sect.</i>, the side arriving first was dark. How do you time an edge you can barely see?</p>
+        <p>Our best reading is that <i>Sect.</i> marked the boundary between daylight and darkness on the Moon. Astronomers call it the terminator. If you waited for that boundary, the clock would run for several seconds after the dark rim went past. The numbers at the top show just how long.</p>
+        <p>Two close matches made us curious. What persuaded us was a passage in John Flamsteed’s <a href="https://books.google.co.uk/books?id=BbBFAAAAcAAJ&amp;pg=PA320">earlier register, on page 320</a>. It spells out <i>sectio</i> and gives us two readings of the same clock.</p>
+        <figure class="duration">
+          <figcaption>1 April 1697 &nbsp; / &nbsp; Greenwich clock</figcaption>
+          <div class="times"><div>Section<strong>16:16:27</strong></div><div>Following rim<strong>16:18:05</strong></div></div>
+          <div class="span-line"><span>Recorded interval</span><strong>98 s</strong><i></i></div>
+          <div class="span-line"><span>Predicted sunlit width</span><strong>98.19 s</strong><i></i></div>
+          <div class="span-line"><span>Predicted full disk</span><strong>134.27 s</strong><i></i></div>
+        </figure>
+        <p>Subtract the times and you have 98 seconds. Even if the clock was a minute slow, that minute drops out. The gap between the predictions is 36 seconds, big enough to see on a clock that marks whole seconds.</p>
+        <p>On 2 April the register gives another test. The section passed at 17:08:44 and the centre at 17:09:02. The gap was 18 seconds. We get 18.64 seconds from the daylight boundary to the centre and nearly 68 from the outer rim.</p>
+      </section>
+      <section class="chapter" id="width">
+        <h2>When the order reverses</h2>
+        <p>A waxing Moon presents its bright rim first. The section should follow. On <a href="https://books.google.co.uk/books?id=BbBFAAAAcAAJ&amp;pg=PA173">11 August 1692</a> the bright rim passed at 08:08:25 and the section at 08:10:17. That’s 112 seconds. We calculate 111.79 seconds for the illuminated part and 142.11 for the whole Moon.</p>
+        <p>Read one day further down the page and the fit falls apart. On 12 August the interval is 101 seconds, almost 19 seconds short of the prediction for the illuminated width. We kept that reading. Some entries even fit the full disk better.</p>
+        <p>We found 41 usable pairs on 22 pages, spanning 1691 to 1719. For each pair we took the section time minus the time of the opposite bright rim. Then we measured how far each prediction missed, ignoring the sign of the error.</p>
+        <div class="lunar-table">
+          <table><caption>All 41 pairs · same clock, same night</caption>
+            <thead><tr><th scope="col">What crossed the wire?</th><th scope="col">Median miss</th><th scope="col">Within 2 s</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Edge of the sunlit area</th><td>1.11 s</td><td>29</td></tr>
+              <tr><th scope="row">Boundary level with the centre</th><td>1.13 s</td><td>28</td></tr>
+              <tr><th scope="row">Outer rim of the full disk</th><td>7.74 s</td><td>8</td></tr>
+            </tbody>
+          </table>
+          <a href="Greenwich-At-the-Wire.html#paired">Explore the pairs one by one →</a>
+        </div>
+        <p>These are the pairs we could locate by searching the printed register. We knew the proposed explanation while reading it. Someone looking afresh might find other pairs or read a difficult clock entry differently. The <a href="Flamsteed-41-Intervals.csv" download>interval table</a> links back to each page.</p>
+      </section>
+      <section class="chapter" id="uncertainty">
+        <h2>Which point on the Moon?</h2>
+        <p>The first two rows of that table are almost tied. The first sunlit point to touch the wire and a point on the same boundary level with the Moon’s centre can cross at practically the same time.</p>
+        <p>Add mountains and a sunlit patch can appear sooner. In our terrain calculation the earliest positive light arrives about 1.57 and 1.69 seconds before the printed times. Change how bright a patch has to be to show up in a telescope and the answer moves again.</p>
+        <p><a href="Greenwich-At-the-Wire.html">Run the replay</a> and try the edge view. The default puts north at the top. Invert it to try a possible view through the eyepiece. All eight replays are calculations. We cannot identify a particular peak or say exactly what anyone saw.</p>
+        <details class="lunar-detail"><summary>How the two calculations differ</summary>
+          <p>The <a href="../attempt-01.pdf">first Greenwich paper</a> gives 0.56 and 0.35 seconds early. The follow-up recomputed the crossing times using JPL DE440 and gives 0.55 and 0.34. The decimals compare calculations. Halley’s times were printed to whole seconds.</p>
+          <p>Counting from noon on the printed Julian dates puts these passages at 02:01:47 on 28 June 1725 and 01:29:22 on 19 November 1728 in the Gregorian calendar, on a nominal Greenwich mean-time scale. Compare the heading in <a href="https://books.google.com/books?id=aqrGdhsiiaQC&amp;pg=PA172">French table L, 1754</a>.</p>
+        </details>
+        <details class="lunar-detail"><summary>What about the unmarked entries?</summary>
+          <p>Among the ordinary entries we found 469 other waning gibbous Moons where the first illuminated contact lay at least four seconds from the centre and both rims. None of the 469 times fell within two seconds of that contact. But 461 lay closest to the following rim. That strong preference makes a chance probability misleading.</p>
+          <p>The <a href="https://www.e-rara.ch/download/pdf/884431.pdf#page=44">unmarked entry of 10 October 1730</a> (H4308) falls close to the last illuminated passage. Changing the timing improves one comparison and worsens another. We leave it unclassified.</p>
+        </details>
+        <details class="lunar-detail"><summary>Why keep the word <i>Solis</i>?</summary>
+          <p>On <a href="https://books.google.co.uk/books?id=BbBFAAAAcAAJ&amp;pg=PA572">19 August 1719</a> the section passes at 12:55:09. Across the page break, <a href="https://books.google.co.uk/books?id=BbBFAAAAcAAJ&amp;pg=PA573">page 573</a> gives <i>Solis centrum transit, remoto</i> at 12:56:09. The following limb passes at 12:57:11.</p>
+          <p><i>Solis</i> means “of the Sun.” The Sun was well below the horizon. The Moon’s centre fits the sequence. We suspect an error in the text and have kept the printed word and times in the replay.</p>
+        </details>
+      </section>
+      <section class="chapter" id="manuscripts">
+        <h2>What did the observer write?</h2>
+        <p>Someone could have watched the daylight boundary cross the wire. Someone working out the table later could also have calculated an equivalent time from a position. The printed page would look much the same either way.</p>
+        <p>The next check is to compare the complete openings in Cambridge University Library’s <a href="https://archivesearch.lib.cam.ac.uk/repositories/2/archival_objects/97551">RGO 2/2 for June 1725</a> and <a href="https://archivesearch.lib.cam.ac.uk/repositories/2/archival_objects/97552">RGO 2/3 for November 1728</a> with the <a href="https://www.ras.ac.uk/library/about-the-library/mss-misc">Royal Astronomical Society’s 1832 copy, Additional MS 38</a>. The surrounding star timings and arithmetic could help distinguish a clock reading from a later calculation.</p>
+        <p class="lunar-review"><strong>AI-assisted research · Internal review only</strong>Jordan Moren and ChatGPT. Separate ChatGPT instances checked readings and calculations. The manuscripts remain unexamined. No institution has been contacted about this note, and the paper has not been submitted for external review.</p>
+        <p class="lunar-credit">Printed tables courtesy of ETH-Bibliothek Zürich, Rar 8921, <a href="https://doi.org/10.3931/e-rara-2515">e-rara</a>. Calculated views use NASA/JPL DE440, LRO/LOLA, the <a href="https://svs.gsfc.nasa.gov/4720/">NASA Goddard Scientific Visualization Studio Moon Kit</a> and LROC imagery credited to NASA/GSFC/Arizona State University.</p>
+      </section>
+    </div>
+  </div>
+</div>

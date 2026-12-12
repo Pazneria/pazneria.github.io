@@ -40,6 +40,14 @@ A contributor prepares one directory. The editor builds the finished publication
 - The original, and any additional photo block, can supply spots as arrays of label, pixel x, pixel y, desired visible width in image pixels and an explanation. Measure from the upper left of the served image. Set `wide` to true at case level for an exceptionally wide original.
 - Each download is a pair of filename and label. Format and file size are calculated automatically. Use .txt for raw text to avoid Markdown conversion on GitHub Pages. Offer a report with uncertainty, a reproducible procedure and a compact data package where possible. Check rights, metadata, scripts, filenames, embedded paths and archive contents for personal details before staging anything. Keep correspondence, addresses, screenshots of receipts and tracking identifiers private.
 
+## Linked research notes
+
+Use a note for a narrower question that grows out of a chapter. Keep the parent case number, original attempts, reports, neutral brief and replication files intact. If someone takes a fresh run at the original question, use the attempts list instead.
+
+1. Copy the structure of `greenwich-moon/sections/` into a new subdirectory of the parent case. Use a unique lowercase slug, excluding `start`. Supply `note.inc.html` for the body and a scoped `note.css`. The site supplies the heading, byline, downloads and navigation. Use relative links for the note’s own assets. Review fragments as trusted HTML. Keep scripts and embeds out of the fragment.
+2. Add an object to `notes` in the parent `case.json` with `slug`, the parent `chapter` id, `date`, `title`, `description`, `image`, a `scope` statement for the download collection and a `downloads` array of filename and label pairs. All filenames are relative to the note directory. An optional `replay` filename points to a standalone interactive document. Offer an offline copy in downloads if it is self-contained.
+3. Add a dated update and revise any stale conclusions. Verify the opening link, chapter link, independent brief, note, replay and downloads. The build generates the nested index and includes the note title in parent search. Never publish a working archive wholesale. Use an explicit public file list, an updated manifest and a tested entry point.
+
 ## Optional blocks
 
 Insert an object like one of these among the paragraphs in a chapter. The numbers below only illustrate the schema.

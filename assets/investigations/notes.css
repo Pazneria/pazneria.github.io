@@ -1,0 +1,8 @@
+.linked-note{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.85rem 1.5rem;border-block:1px solid var(--edge);margin-top:1.65rem;padding-block:1rem}
+.linked-note a{font-weight:550;line-height:1.45}
+.linked-note small{display:block;color:var(--iv-amber);font:600 .73rem/1.6 var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.32rem}
+.linked-note .note-replay{color:var(--iv-amber);font-size:.94rem}
+.linked-note a:hover{text-decoration:underline;text-underline-offset:.2em}
+.chapter .linked-note{border-color:#92887777}
+.chapter .linked-note :is(small,.note-replay){color:var(--rust)}
+@media print{.linked-note{display:none}}
