@@ -1,5 +1,5 @@
 {
-  "id": 4,
+  "id": 0,
   "title": "Replace with the investigation title",
   "subject": "Photography",
   "period": "c. 1900",
@@ -60,5 +60,35 @@
       "note": "Identify the claim this source can establish."
     }
   ],
-  "downloads": []
+  "downloads": [
+    [
+      "attempt-01.txt",
+      "Text report"
+    ]
+  ],
+  "question": "State one original question in neutral terms.",
+  "outcome": "open",
+  "brief": {
+    "context": "Describe the original object or event without naming our methods, candidates, findings or later leads.",
+    "sources": [
+      [
+        "Original record, repository, date and page",
+        1
+      ]
+    ]
+  },
+  "attempts": [
+    {
+      "date": "2026-12-12",
+      "model": "ChatGPT",
+      "summary": "Describe the actual work and the answer reached, including what remains open.",
+      "report": "attempt-01.txt"
+    }
+  ],
+  "actions": [
+    [
+      "Follow-up",
+      "Specify a proportionate next action or why no action is planned. Name a public institutional channel where appropriate.[1]"
+    ]
+  ]
 }

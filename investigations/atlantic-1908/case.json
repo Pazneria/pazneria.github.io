@@ -153,5 +153,40 @@
       "evidence.zip",
       "Replication files"
     ]
+  ],
+  "outcome": "open",
+  "question": "Was there a tropical storm in the North Atlantic on August 5, 1908?",
+  "brief": {
+    "context": "The area in question lies near 28° N, 51° W. What can the historical record establish about the weather system there that day?",
+    "image": "chart-05.webp",
+    "alt": "Detail of the August 5 sea-level chart, U.S. Weather Bureau, held by NOAA.",
+    "sources": [
+      [
+        "U.S. Weather Bureau · August 5, 1908, 13 GMT · full chart at NOAA (42 MB PDF)",
+        4
+      ],
+      [
+        "NOAA Central Library · Daily Synoptic Weather Maps",
+        3
+      ]
+    ]
+  },
+  "actions": [
+    [
+      "Storm record",
+      "Check the National Archives’ Weather Bureau series 124 and 125 for August 1908. Ask the reference staff about access to that month’s folders if the scans are unavailable.[22][23][24]"
+    ],
+    [
+      "Data quality",
+      "Wait for the ICOADS team’s assessment. Record any response separately from the question of whether the storm occurred."
+    ]
+  ],
+  "attempts": [
+    {
+      "date": "2026-12-12",
+      "model": "ChatGPT",
+      "summary": "We compared weather charts with marine reports and examined a possible ship route. We could not establish a tropical storm. Separately, we traced repeated pressure values in the marine archive to an earlier voyage.",
+      "report": "report.pdf"
+    }
   ]
 }

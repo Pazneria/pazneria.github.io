@@ -1,3 +1,4 @@
+import {checkHistory,collections,viewLinks,sectionTitle,openCard,history,starter} from './questions.mjs';
 import {ridge} from './ridge.mjs';
 import {readFileSync, writeFileSync, readdirSync, existsSync, statSync} from 'node:fs';
 import {icon} from '../../icons.js';
@@ -17,11 +18,11 @@ const expand = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 2
 
 function entries(){
  const ids = new Set();
- return readdirSync('.'+root,{withFileTypes:true}).filter(d=>d.isDirectory()&&!d.name.startsWith('_')).map(({name:slug})=>{
+ return readdirSync('.'+root,{withFileTypes:true}).filter(d=>d.isDirectory()&&!d.name.startsWith('_')&&!['open','resolved'].includes(d.name)).map(({name:slug})=>{
    if(!/^[a-z0-9-]+$/.test(slug))throw Error('Invalid slug '+slug);
    const href = root+slug+'/';
    const file = f => {
-     if(!/^[a-z0-9][a-z0-9._-]+$/i.test(f)||!existsSync('.'+href+f))throw Error(href+f+' missing or invalid');
+     if(typeof f!=='string'||!/^[a-z0-9][a-z0-9._-]+$/i.test(f)||!existsSync('.'+href+f))throw Error(href+f+' missing or invalid');
      return f;
    };
    const load = f => JSON.parse(readFileSync('.'+href+file(f),'utf8'));
@@ -34,8 +35,10 @@ function entries(){
    const sources = Array.isArray(c.sources) ? c.sources : load(c.sources);
    for(const s of sources)if(!s.title||new URL(s.url).protocol!=='https:')throw Error('Invalid source '+slug);
    file(c.original.src);
+   if(c.original.source&&!sources[c.original.source-1])throw Error('Check the original source number for '+slug);
+   checkHistory(c,slug,file,sources);
    const image = href+file(c.cover);
-   const description = [c.description,c.period,c.subject,c.finding,c.review,...(c.tags||[])].join(' ');
+   const description = [c.description,c.question,c.period,c.subject,c.finding,c.review,...(c.tags||[])].join(' ');
    return {...c,sources,slug,href,image,descriptionIndex:description,file};
  }).sort((a,b)=>b.published.localeCompare(a.published)||b.id-a.id);
 }
@@ -62,16 +65,18 @@ function card(c,i){
  <div class="card-end"><span class="state" data-tone="${esc(c.finding)}">${esc(c.finding)}</span><time datetime="${c.published}">${date(c.published)}</time></div></a>
  </article>`;
 }
-function archive(cases){
+function archive(all,{key,cases}){
+ const open=key==='open';
  const opts = key=>[...new Set(cases.map(c=>c[key]))].sort().map(x=>'<option>'+esc(x)+'</option>').join('');
- return `${frontispiece()}<section class="iv-wrap listing" aria-labelledby="archive-title">
+ return `${key==='all'?frontispiece():sectionTitle(key)}<section class="iv-wrap listing" aria-labelledby="archive-title">
+ ${viewLinks(all,key)}
  <div class="file-tools"><h2 id="archive-title">Case files <span role="status">${String(cases.length).padStart(2,'0')}</span></h2>
  <form role="search" id="filters" hidden>
  <label class="field">${icon('search')}<input type="search" name="q" placeholder="Search the archive" aria-label="Search the archive" autocomplete="off"></label>
  <label class="pick"><select name="topic" aria-label="Subject"><option value="">All subjects</option>${opts('subject')}</select>${icon('down')}</label>
- <label class="pick"><select name="status" aria-label="Finding or review status"><option value="">All statuses</option><optgroup label="Research">${opts('finding')}</optgroup><optgroup label="Institution">${opts('review')}</optgroup></select>${icon('down')}</label>
+ <label class="pick"${open?' hidden':''}><select name="status" aria-label="Finding or review status"><option value="">All statuses</option><optgroup label="Research">${opts('finding')}</optgroup><optgroup label="Institution">${opts('review')}</optgroup></select>${icon('down')}</label>
  </form></div>
- <div class="file-grid">${cases.map(card).join('')}</div>
+ <div class="file-grid${open?' open-grid':''}">${cases.map(open?openCard:card).join('')}</div>
  <div id="nothing" hidden>No case matches those filters. <button type="reset" form="filters">Clear filters</button></div>
  <div id="paging" hidden><button aria-label="Previous page">${icon('left')}</button><span></span><button aria-label="Next page">${icon('right')}</button></div>
  <aside class="about-archive"><h2>About the archive</h2><p>Jordan Moren and ChatGPT investigate these questions together. Each case separates our assessment from the response of the institution that holds the record. You’ll find the source material, working files and dated revisions with each article.</p></aside>
@@ -82,7 +87,7 @@ function photo(c,b,main=false){
  return `<figure class="record${main?' original':''}">
  <a class="print-frame" data-inspect data-spots="${esc(JSON.stringify(spots))}" href="./${c.file(b.src)}">
  <img src="./${b.src}" alt="${esc(b.alt)}" ${main?'fetchpriority="high"':'loading="lazy"'}><span>${expand} Inspect</span></a>
- <figcaption>${esc(b.caption)}</figcaption>
+ <figcaption>${esc(b.caption)}${b.source?` <a href="${esc(c.sources[b.source-1].url)}">View original ↗</a>`:''}</figcaption>
  ${spots.length?`<div class="targets" hidden>${spots.map(([name],i)=>`<button data-spot="${i}"><b>${i+1}</b> ${esc(name)}</button>`).join('')}</div>`:''}</figure>`;
 }
 function compare(c,b){
@@ -106,6 +111,13 @@ function article(c,next){
  });
  function render(b){
     if(typeof b==='string')return '<p>'+cites(b)+'</p>';
+    if(b.type==='instrument'){
+       // Repository-authored fragments only. Review with the same care as the site's JS.
+       if(!/^[a-z][a-z0-9-]*$/.test(b.name))throw Error('Invalid instrument');
+       const markup=readFileSync('.'+c.href+c.file(b.name+'.inc.html'),'utf8');
+       if(/<\/?(?:script|style|link|iframe|object|embed|base)\b|\son[a-z]+\s*=|javascript:/i.test(markup))throw Error('Separate instrument assets from markup');
+       return markup;
+    }
     if(b.type==='photo')return photo(c,b);
     if(b.type==='compare')return compare(c,b);
     if(b.type==='ridge')return ridge('.'+c.href);
@@ -114,7 +126,7 @@ function article(c,next){
     if(b.type==='timeline')return '<ol class="sequence">'+b.rows.map(([key,detail])=>`<li><b>${esc(key)}</b><span>${cites(detail)}</span></li>`).join('')+'</ol>';
     throw Error('Unknown block '+b.type);
  }
- const sections = [...c.chapters,{id:'findings',heading:'What we can say'},{id:'record',heading:'Reports & review'},{id:'sources',heading:'Sources'}];
+ const sections = [...c.chapters,{id:'findings',heading:'What we can say'},{id:'attempts',heading:'Research history'},{id:'record',heading:'Reports & review'},{id:'sources',heading:'Sources'}];
  return `<article class="case-file" id="top">
  <div class="iv-wrap lead-grid${c.wide?' panoramic':''}">
  <div class="opener"><a href="${root}" class="breadcrumbs">${icon('left')} All investigations</a>
@@ -130,12 +142,14 @@ function article(c,next){
  ${c.chapters.map(({id,heading,blocks})=>`<section id="${id}" class="chapter"><h2>${esc(heading)}</h2>${blocks.map(render).join('')}</section>`).join('')}
  <section class="chapter" id="findings"><h2>What we can say</h2>
  <dl class="verdict">${c.conclusions.map(([term,detail])=>`<div><dt>${esc(term)}</dt><dd>${cites(detail)}</dd></div>`).join('')}</dl></section>
+ ${history(c,cites)}
  <section class="chapter" id="record"><h2>Reports &amp; review</h2>
  <p>${esc(c.notice)}</p>
  <div class="downloads">${(c.downloads||[]).map(([f,label])=>{
    const bytes=statSync('.'+c.href+c.file(f)).size;
    return `<a download="${c.slug}-${f}" href="./${f}"><span>${esc(label)}<small>${f.split('.').at(-1).toUpperCase()} &nbsp; / &nbsp; ${Math.ceil(bytes/1024).toLocaleString('en-US')} KB</small></span>${arrow}</a>`;
  }).join('')}</div>
+ <h3>What to do next</h3>${render({type:'timeline',rows:c.actions})}
  <h3>Update history</h3>${render({type:'timeline',rows:c.updates.map(([d,t])=>[date(d),t])})}</section>
  <section id="sources" class="chapter"><h2>Sources</h2>
  <p class="credits">${cites(c.credits)}</p>
@@ -154,11 +168,16 @@ export function buildInvestigations(emit, versioned){
  const head = modules => `<link rel="preload" href="/assets/fonts/instrument-serif-regular.woff2" as="font" type="font/woff2" crossorigin>`+
    ['archive',...modules].map(m=>`<link rel="stylesheet" href="${versioned(assets+m+'.css')}"><script type="module" src="${versioned(assets+m+'.js')}"></script>`).join('')+
    '<noscript><style>.pair>div:first-child{display:none}.pair>div+div{clip-path:none!important}</style></noscript>';
- emit(root,'investigations','Investigations',archive(cases),{description:'Historical investigations by Jordan Moren and ChatGPT. Inspect the original records, compare maps and reproduce the findings.',image:assets+'skyline.webp',head:head([])});
+ for(const view of collections(cases))emit(view.route,'investigations',view.key==='all'?'Investigations':view.title+' · Investigations',archive(cases,view),{description:'Historical investigations by Jordan Moren and ChatGPT. Inspect the original records, compare maps and reproduce the findings.',image:assets+'skyline.webp',head:head([])});
  cases.forEach((c,i)=>{
    const blocks=c.chapters.flatMap(s=>s.blocks);
    const modules=['weather','map'].filter(m=>blocks.some(b=>b.type===m));
-   emit(c.href,'investigations',c.title,article(c,cases.length>1?cases[(i+1)%cases.length]:null),{description:c.description,image:c.image,head:head(modules)});
+   if(c.brief)starter(c,emit,head([]));
+   const extra=[...new Set(blocks.filter(b=>b.type==='instrument').map(b=>b.name))].map(name=>{
+      const resource=ext=>versioned(c.href+c.file(name+ext));
+      return `<link rel="stylesheet" href="${resource('.css')}"><script type="module" src="${resource('.js')}"></script>`;
+   }).join('');
+   emit(c.href,'investigations',c.title,article(c,cases.length>1?cases[(i+1)%cases.length]:null),{description:c.description,image:c.image,head:head(modules)+extra});
  });
  writeFileSync('assets/js/investigations.js','export default '+JSON.stringify(cases.map(({title,href,image,descriptionIndex:description})=>({title,href,image,description,kind:'Investigation'})))+';\n');
 }

@@ -34,7 +34,11 @@ function index(form){
  }
  function restore(){
     const query=new URLSearchParams(location.search);
-    for(const k of filterKeys)form.elements[k].value=query.get(k)||'';
+    for(const k of filterKeys){
+      const el=form.elements[k];
+      el.value=el.closest('[hidden]')?'':query.get(k)||'';
+      if(el.selectedIndex===-1)el.selectedIndex=0;
+    }
     page=parseInt(query.get('page'),10)||1;
     draw(false);
  }
@@ -52,6 +56,15 @@ function index(form){
  restore();
 }
 if($('#filters'))index($('#filters'));
+const copy=$('[data-copy]');
+if(copy&&navigator.clipboard){
+ copy.hidden=false;
+ copy.onclick=async()=>{
+   const status=copy.nextElementSibling;
+   try{await navigator.clipboard.writeText($('[data-brief]').textContent);status.textContent='Question copied.'}
+   catch{status.textContent='Use Download question instead.'}
+ };
+}
 
 for(const root of all('.comparison')){
  const frame=$('.pair',root), slider=$('input',frame), controls=$('.targets',root);
