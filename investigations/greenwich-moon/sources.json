@@ -1,0 +1,122 @@
+[
+  {
+    "title": "John Flamsteed · Historiae coelestis libri duo, 1712, p. 64",
+    "url": "https://www.e-rara.ch/download/pdf/22331932.pdf#page=33",
+    "note": "9 January, Old Style. ETH-Bibliothek Zürich, Rar 10546. Compare row B06406 with F10."
+  },
+  {
+    "title": "Flamsteed · 1712 register, second part, pp. 33–112",
+    "url": "https://www.e-rara.ch/download/pdf/22331932.pdf",
+    "note": "Mural arc observations. Subtract 31 from the printed page to find the PDF leaf. The August star sequence is on p. 53."
+  },
+  {
+    "title": "Flamsteed · Historia coelestis Britannica, 1725, volume II",
+    "url": "https://books.google.co.uk/books?id=BbBFAAAAcAAJ",
+    "note": "The main register and the list of reduced positions have separate pagination. The main register for 9 January 1695 is on p. 246."
+  },
+  {
+    "title": "Flamsteed · 1725, reduced positions, p. 62",
+    "url": "https://books.google.co.uk/books?id=BbBFAAAAcAAJ&pg=RA1-PA62",
+    "note": "January 1695 in the appendix. A direct comparison with the main volume requires turning back to its other p. 246."
+  },
+  {
+    "title": "N. Kollerstrom and B. D. Yallop · Flamsteed’s Lunar Data, 1692–95, Sent to Newton, 1995",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1995JHA....26..237K#page=3",
+    "note": "Journal for the History of Astronomy 26, 237–246. Table 1 transcribes Cambridge University Library Add. MS 3979, f. 29. We used the caption corrections for F08 and F15."
+  },
+  {
+    "title": "Edmond Halley · Tabulae astronomicae, 1749, lunar appendix",
+    "url": "https://www.e-rara.ch/download/pdf/884431.pdf",
+    "note": "ETH-Bibliothek Zürich, Rar 8921, PDF leaves 4–68. The first two digits of an H identifier give the zero-based PDF page. The last two give the row."
+  },
+  {
+    "title": "J. F. Scott, ed. · The Correspondence of Isaac Newton, IV, 1967",
+    "url": "https://www.cambridge.org/core/books/correspondence-of-isaac-newton/7780DEC73EA9356184718D26EC67412B?pageNum=2",
+    "note": "See letters 493–494 and 515–517. Letter 515 is dated 29 June 1695. The 1995 article gives 9 June in one passage."
+  },
+  {
+    "title": "Isaac Newton · Theory of the Moon’s Motion, Miscellanea Curiosa I, 1708",
+    "url": "https://www.gutenberg.org/files/49791/49791-h/49791-h.htm",
+    "note": "English text, pp. 268–279, especially the sixth and seventh equations. These rules were first published with David Gregory in 1702."
+  },
+  {
+    "title": "Francis Baily · Supplement to An Account of the Revd. John Flamsteed, 1837",
+    "url": "https://www.e-rara.ch/download/pdf/13662647.pdf#page=39",
+    "note": "For the exchange see pp. 710–719. For the Latin rules and discussion of signs see pp. 697–698 and 735–743."
+  },
+  {
+    "title": "R. S. Park and colleagues · The JPL Planetary and Lunar Ephemerides DE440 and DE441, 2021",
+    "url": "https://ssd.jpl.nasa.gov/doc/Park.2021.AJ.DE440.pdf",
+    "note": "The modern comparison uses a DE441-based lunar subset via Swiss Ephemeris. See the working paper, pp. 4 and 16–17."
+  },
+  {
+    "title": "L. V. Morrison and colleagues · Earth rotation, 2021 addendum",
+    "url": "https://doi.org/10.1098/rspa.2020.0776",
+    "note": "Historical time conversion, supplementary table S15. The modern reference clocks still require assumptions about the original time stamps."
+  },
+  {
+    "title": "Halley · 21 September 1732, leaf 53, fifth line",
+    "url": "https://www.e-rara.ch/download/pdf/884431.pdf#page=53",
+    "note": "H5205. Read both longitudes alongside the printed difference."
+  },
+  {
+    "title": "Halley · 1749 correction sheet, lower panel",
+    "url": "https://www.e-rara.ch/download/pdf/884432.pdf#page=2",
+    "note": "In Observationum Tabulis. We kept the first printing, the 23 listed corrections and our own suggestions separate."
+  },
+  {
+    "title": "Halley · February 1728, leaf 32",
+    "url": "https://www.e-rara.ch/download/pdf/884431.pdf#page=32",
+    "note": "H3129 to H3131. For the other three proposed readings see leaves 26, 28 and 59."
+  },
+  {
+    "title": "Halley · 16 June 1725, leaf 20",
+    "url": "https://www.e-rara.ch/download/pdf/884431.pdf#page=20",
+    "note": "H1932, right ascension. The time and the printed coordinate are related. They cannot count as two independent confirmations."
+  },
+  {
+    "title": "Halley · 7 November 1728, leaf 35",
+    "url": "https://www.e-rara.ch/download/pdf/884431.pdf#page=35",
+    "note": "H3431, centre longitude. The printed table changed coordinates in December 1725."
+  },
+  {
+    "title": "Pierre Gassendi · Institutio astronomica, 1702, book II, p. 113",
+    "url": "https://archive.org/details/b30508447/page/113/mode/1up",
+    "note": "An example of period usage. It cannot establish what Halley meant by Sect."
+  },
+  {
+    "title": "Royal Observatory Greenwich · The Nautical Almanac and its predecessors",
+    "url": "https://www.royalobservatorygreenwich.org/articles.php?article=1290",
+    "note": "Background to the lunar-distance method. The estimates here use the explicit assumptions on p. 12 of the paper."
+  },
+  {
+    "title": "Royal Astronomical Society · Additional Manuscripts, item 38",
+    "url": "https://www.ras.ac.uk/library/about-the-library/mss-misc",
+    "note": "Catalogue entry for the 1832 copy of four volumes of Halley’s observations. We have not collated this copy."
+  },
+  {
+    "title": "Flamsteed · 1725, volume II, main register, p. 246",
+    "url": "https://books.google.co.uk/books?id=BbBFAAAAcAAJ&pg=PA246",
+    "note": "9 January 1695. Compare with the 1712 page and the separately numbered 1725 appendix."
+  },
+  {
+    "title": "ETH-Bibliothek Zürich · Flamsteed, London, 1712",
+    "url": "https://doi.org/10.3931/e-rara-79201",
+    "note": "Permanent catalogue reference for Rar 10546."
+  },
+  {
+    "title": "ETH-Bibliothek Zürich · Halley, London, 1749",
+    "url": "https://doi.org/10.3931/e-rara-2515",
+    "note": "Permanent catalogue reference for Rar 8921."
+  },
+  {
+    "title": "David Brewster · Memoirs of the Life, Writings, and Discoveries of Sir Isaac Newton, II, ch. XVIII, 1855",
+    "url": "https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/OTHE00079",
+    "note": "Edited extracts and later interpretation. Compare the dates and sequence with Scott and Baily."
+  },
+  {
+    "title": "Kollerstrom and Yallop · Author’s web edition",
+    "url": "https://dioi.org/kn/flamsteedmoon.htm",
+    "note": "Alternative reading copy of the 1995 article with a later foreword."
+  }
+]

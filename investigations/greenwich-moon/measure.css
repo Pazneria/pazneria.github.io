@@ -1,0 +1,23 @@
+.case-file .gm{--gm-gold:#ffbe79;--gm-teal:#88dad2;background:#112733;color:#f9f3e6;margin:2.05rem 0;padding:clamp(1rem,3vw,2rem);border-radius:4px;color-scheme:dark;font:400 1rem/1.5 DM,Arial,sans-serif;max-width:50rem;font-variant-numeric:tabular-nums;container-type:inline-size}
+.gm .gm-number{display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap;align-items:center;font:500 .71rem/1.45 ui-monospace,Consolas,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--gm-gold);padding-bottom:1rem;border-bottom:1px solid #ffffff35}
+.gm .gm-title{font:400 clamp(2rem,6.6cqi,3rem)/1.08 var(--display),Georgia,serif;margin:1.4rem 0 1.25rem;color:#fff9eb}
+.gm input[type=range]{accent-color:var(--gm-gold);margin:.1rem 0 .45rem;width:100%;height:2.2rem;display:block;cursor:pointer;touch-action:pan-y}
+.gm .gm-buttons{display:flex;flex-wrap:wrap;gap:.45rem}
+.gm button{font:500 .92rem/1.3 DM,Arial,sans-serif;color:#f9f3e6;border:1px solid #ffffff60;border-radius:3px;background:transparent;padding:.6rem .85rem;min-height:44px;cursor:pointer}
+.gm button:hover{border-color:var(--gm-gold);background:#ffffff0a}
+.gm button[aria-pressed=true]{color:#142937;background:var(--gm-gold);border-color:var(--gm-gold)}
+.gm :is(button,input,a):focus-visible{outline:2px solid #fff;outline-offset:3px}
+.gm :disabled{cursor:default;opacity:.7}
+.gm :is(output,b){color:var(--gm-gold);font-weight:500}
+.gm small{font:400 .88rem/1.4 DM,Arial,sans-serif;color:#c5d5d9}
+.gm label{color:#f5f3e8;display:flex;gap:.5rem;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.gm label output{font-size:1.18rem}
+.gm .gm-bars{display:grid;gap:1.2rem;margin-top:1.8rem}
+.gm .gm-bars>div{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.3rem}
+.gm .gm-bars b{color:var(--gm-teal)}
+.gm .gm-rail{width:100%;height:.65rem;background:#ffffff1a;margin:.1rem 0}
+.gm .gm-rail i{display:block;height:100%;background:var(--gm-teal)}
+.gm .gm-bars>div:last-child b{color:var(--gm-gold)}
+.gm .gm-bars>div:last-child i{background:var(--gm-gold)}
+.case-file .gm figcaption{color:#ccdadb;margin-top:1.2rem;border-top:1px solid #ffffff35;padding-top:1rem}
+@container(max-width:390px){.gm .gm-bars>div{display:grid;grid-template-columns:100%}.gm button{font-size:.85rem;padding:.54rem .61rem}}

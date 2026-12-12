@@ -1,0 +1,238 @@
+The Greenwich Moon
+
+Jordan Moren and ChatGPT  /  12 December 2026  /  Research edition 1.0
+
+https://pazneria.github.io/investigations/greenwich-moon/
+
+How accurately could Flamsteed and Halley place the Moon, and what could their observations tell us about Newton’s lunar theory?
+
+On 9 January 1695, John Flamsteed recorded the Moon crossing the Greenwich meridian. He sent Isaac Newton a time for the crossing down to the second. Open Flamsteed’s great book of observations from 1725 and you’ll have trouble finding it.
+
+Flamsteed, 1712, second part, p. 64. The 9 January group is just below the middle. Detail from ETH-Bibliothek Zürich, Rar 10546, e-rara.
+
+
+THE MISSING MINUTE
+
+The Sun has a line to itself on the ninth in the 1725 register. The Moon gets none. The separate list of lunar positions also skips that date. Go back to the earlier edition of 1712 and there are two lunar readings, a little over a minute apart.[1][3][4][20]
+
+On the first lunar line the clock reads 3:49:39½. One column over, the corrected time is 3:44:49 after noon. That’s the figure we found again in the table Flamsteed sent Newton that February, right down to the last second.[1][5]
+
+We came to that page by way of a question that Nicholas Kollerstrom and Bernard Yallop left readers in 1995. They had checked a small group of Greenwich observations against a modern calculation of the Moon’s orbit. How would the rest hold up?[5][24]
+
+The stakes for Newton were a few minutes of arc. He was trying to tease apart small, repeating effects on the Moon’s motion. A whole season of readings at the wrong point in the cycle might tell him less than a few well-timed nights. In December 1694 he asked for observations near a particular angle between the Sun and Moon. By 29 June 1695 he was asking Flamsteed to send observations before he finished the lengthy calculations.[7][9]
+
+Flamsteed wanted to see what Newton had done with the numbers he had already supplied. The letters document cooperation, impatience and real delays. We can test the quality of the data without deciding who was to blame.[23]
+
+Our closest look at what reached Newton comes through a published transcription of sixteen entries in an enclosure kept at Cambridge. We haven’t examined the original. Only six dates coincide with the 167 early longitudes we tested from 1712. The January page shows precisely why it matters which book you open.[5]
+
+
+HOW CLOSE IS CLOSE?
+
+Imagine marking the Moon’s position twice, once by watching it cross the north–south line in the sky and once by working it out from a set of tables. A third mark, from a modern orbit calculated back to that instant, lets us ask which was nearer.
+
+For 1,503 entries in Edmond Halley’s later Greenwich tables, we can make both comparisons. The observation comes closer on 1,293 of them. The typical miss for a prediction is nearly five times as large as the miss for an observation.[6][10]
+
+The coordinate we’re comparing is ecliptic longitude, an angle measured along the Sun’s apparent annual path across the sky. A full Moon spans roughly 1,800 arcseconds. One minute of arc is 60 arcseconds, about a thirtieth of that width.
+
+Within 60″ of the modern reference
+Flamsteed 121/167, median miss 35.8″.
+Halley observed 1,347/1,503, median 22.9″.
+Halley calculated 443/1,503, median 109.2″.
+
+Each median uses the size of the error, regardless of direction. We kept even the spectacular mistakes in the printed columns. Flamsteed’s earlier sample covers different dates and methods. The fair head-to-head comparison is between the two Halley rows.
+
+Our file holds 3,515 records on 2,895 distinct date labels. That includes the sixteen entries, 756 dates from 1712, 604 positions from 1725 and 2,139 entries from Halley’s appendix. Some nights appear in several places. Of Halley’s rows, 628 report a different coordinate called right ascension, and eight are special cases. Neither group enters the comparison above.
+
+We kept the printed Julian dates and counted hours from noon. For Flamsteed we corrected for the way a sundial gains or loses time against a uniform clock. We took Halley’s equal hours as mean solar time. We then calculated the Moon’s direction from Greenwich or Earth’s centre, according to the table. Two modern lunar calculations agreed to within 0.06 arcsecond in apparent direction at the adopted times. Neither can tell us whether an old clock was right.[10][11]
+
+One night shows the problem beautifully. On 17 August 1692 the Moon’s edge crossed almost 159 seconds early by our calculation. Three stars were early by 148, 156 and 157 seconds. Before trying to fix the orbit of the Moon, we had to explain what had happened to the stars.[2]
+
+
+A PLUS OR A MINUS?
+
+Newton’s published recipe for finding the Moon’s position includes a succession of small adjustments. His sixth can shift the answer by up to 2 minutes and 10 seconds of arc, or 130 arcseconds. Changing its sign moves the result the other way. Later astronomers knew about this problem. We wanted to know if Flamsteed’s measurements were precise enough to show it.[8][9]
+
+We ran the rules twice for each of 167 printed positions, changing the sign of that single term and working through the remaining steps each time. Here the target is a number printed in 1712. You can do this test without knowing the modern position of the Moon.
+
+In 125 of 167 comparisons, +130″ gave the closer prediction. In 42, −130″ did.
+
+The median miss falls from 175.5 to 81.4 arcseconds. Let the measurements choose the size of the correction, with room for a constant offset, and the best fit in our model is +133 arcseconds. Grouping the observations by month and resampling those groups gives a wide 95% interval, from about +91 to +177. The direction is clearer than the exact value.
+
+There’s a trap here. The rules appeared in 1702, years after the exchange. And the sixteen entries sent to Newton cluster in just four months. In one reading of the next rule, all sixteen favor the sign change. With the other reading, only six do. We can say what the larger printed series could reveal. We can’t put the same test on Newton’s desk in 1695.
+
+
+A SUBTRACTION THAT STILL WORKS
+
+On 21 September 1732 the two printed longitudes differ by 6 minutes and 8 seconds. The subtraction works perfectly. Both positions are ten degrees off. We know because the book’s own correction sheet changes 14 to 24 in both columns.[12][13]
+
+A smaller mark on the page can move the Moon even farther. Each of the twelve zodiac signs stands for a 30-degree stretch of sky. Look at the first symbol in each position on the middle of these three nights.[14]
+
+17–19 February 1728, near the bottom of the page. Halley, 1749, lunar appendix, leaf 32. ETH-Bibliothek Zürich, Rar 8921, e-rara. [14]
+
+With Scorpio on the 18th, the observed sequence runs from 213°25′05″ to 228°18′30″ to 242°48′31″. With Virgo, the middle value is 168°18′30″. The Moon seems to double back and then leap forward.
+
+We covered each observed sign in turn and kept the digits beside it. Using the Moon’s average motion, we asked which sign the preceding entry predicted and which the following one predicted. Each neighbor had to be within ten days. We accepted a choice only when both agreed. The modern orbit played no part in choosing a sign.
+
+The two neighbors agreed 1,279 times. Four answers differed from the text after applying the printed errata. Our proposed readings are Cancer for 6 October 1726 and Scorpio for 27 March 1727, 18 February 1728 and 2 June 1734. With those readings all four observations fall within 18 arcseconds of the modern calculation. At a seven-day cutoff only two qualify. We don’t yet know when the symbols entered the record.[6][13]
+
+
+WHICH EDGE DID THEY TIME?
+
+Among more than two thousand entries, two short labels caught our attention. Each reads “Sect.” Both dates fall shortly after full Moon.[15][16]
+
+16 June 1725. Halley, leaf 20, row 32, record H1932. ETH-Bibliothek Zürich, e-rara. [15]
+
+7 November 1728. Halley, leaf 35, row 31, record H3431. ETH-Bibliothek Zürich, e-rara. [16]
+
+As a waning Moon crosses a fixed line in the telescope, a sliver of its dark side can arrive first. What if the observer timed the first bit of light? The boundary between night and day on the Moon is called the terminator. Writers of the period used the Latin word sectio for that division. We haven’t found a key to Halley’s abbreviation.[17]
+
+H1932 · 16 June 1725 at 14:01:47 after noon. Dark rim 8.02 s earlier, first light 0.56 s earlier.
+H3431 · 7 November 1728 at 13:29:22 after noon. Dark rim 6.53 s earlier, first light 0.35 s earlier.
+
+The model puts the first light 0.56 and 0.35 seconds before the printed times. The nearest ordinary crossings of the rim or centre miss by over six seconds on both nights. The times are printed to whole seconds. Those decimal places describe the calculation, well beyond what we can claim for the clocks.
+
+We chose a test after seeing the two labels. A smooth, visible contact could be modelled for 1,415 of 2,131 ordinary entries. We required the boundary to miss the meridian by less than 20 arcseconds in right ascension while the centre and both rims missed by at least 60. Only the two marked rows passed. Widen the first limit to 30 and an unmarked row joins them. At 60 another does too.
+
+The agreement is interesting enough to take to the manuscripts. It leaves the meaning of “Sect.” open. This is where the first edition stops.
+
+
+WHAT A SAILOR NEEDED
+
+If you could tell what time it was at Greenwich and compare it with local time aboard ship, you could find your longitude. One way to read Greenwich time from the sky was to measure the angle between the Moon and the Sun and look up when they should be that far apart.[18]
+
+Take a day when that angle changes by half a degree an hour. Miss it by one minute of arc and you miss the time by two minutes. At the equator that puts you about 30 nautical miles out.
+
+We tried the arithmetic on 828 dates with favorable geometry, giving our imaginary navigator a perfect sight and clock. If the predictions had been as accurate as Halley’s observations, the median east–west miss would have been about 11 nautical miles at the equator. With the actual printed predictions it was about 59. Those are model estimates. No ship sailed this experiment.
+
+
+FINDINGS
+
+Measurement · high confidence in the comparison
+The observed longitude is closer to the modern position on 1,293 of 1,503 matched dates. This measures the surviving printed series under stated conventions.
+
+Newton’s sixth rule · strong, conditional
+The positive sign fits the 167 early longitudes better overall. The contents of Newton’s other packets and his private procedure in 1695 remain uncertain.
+
+Four signs · proposed readings
+The neighboring positions support four changes. These are separate from the corrections printed in 1749.
+
+Two contacts · working interpretation
+The timing fits the first illuminated edge. A period definition or a different reading of the observing records could change the interpretation.
+
+Replication · partial
+We could not reproduce all the 1995 statistics. The sign of the north polar distance discrepancy, the choice of instant and a discrepant 1692 altitude are discussed on page 5. We make no claim of priority.
+
+
+FURTHER RESEARCH
+
+The Society holds a manuscript copy relevant to the next question. As of 12 December 2026 we have sent no enquiry or proposed correction. This working paper has had internal checks only.
+
+Check the two nights
+Compare 16 June 1725 and 7 November 1728 with the manuscript copy in the Royal Astronomical Society’s Additional MS 38. Look for the actual words, dots and neighboring timings. The Society’s library catalogue is the first place to check access.[19]
+
+Test the readings
+Have a reader transcribe the four suspect sign pairs from an independent copy before seeing our replacements. Record whether the marks differ between copies.
+
+Trace the packet
+Compare Cambridge University Library Add. MS 3979, f. 29, with the 1995 transcription and its caption corrections. Keep each discrepancy tied to a particular witness.[5]
+
+Research by Jordan Moren and ChatGPT. The scan details reproduce public-domain printed works held by ETH-Bibliothek Zürich, e-rara, Rar 10546 and Rar 8921. We cropped the scans for inspection. The cover and transit diagrams use computed lunar profiles. The numerical supplement contains selected data and code. Its modern positions are inputs, and it omits the original private workspace. The 1995 table is linked at source.
+
+
+SOURCES
+
+[1] John Flamsteed · Historiae coelestis libri duo, 1712, p. 64
+9 January, Old Style. ETH-Bibliothek Zürich, Rar 10546. Compare row B06406 with F10.
+https://www.e-rara.ch/download/pdf/22331932.pdf#page=33
+
+[2] Flamsteed · 1712 register, second part, pp. 33–112
+Mural arc observations. Subtract 31 from the printed page to find the PDF leaf. The August star sequence is on p. 53.
+https://www.e-rara.ch/download/pdf/22331932.pdf
+
+[3] Flamsteed · Historia coelestis Britannica, 1725, volume II
+The main register and the list of reduced positions have separate pagination. The main register for 9 January 1695 is on p. 246.
+https://books.google.co.uk/books?id=BbBFAAAAcAAJ
+
+[4] Flamsteed · 1725, reduced positions, p. 62
+January 1695 in the appendix. A direct comparison with the main volume requires turning back to its other p. 246.
+https://books.google.co.uk/books?id=BbBFAAAAcAAJ&pg=RA1-PA62
+
+[5] N. Kollerstrom and B. D. Yallop · Flamsteed’s Lunar Data, 1692–95, Sent to Newton, 1995
+Journal for the History of Astronomy 26, 237–246. Table 1 transcribes Cambridge University Library Add. MS 3979, f. 29. We used the caption corrections for F08 and F15.
+https://articles.adsabs.harvard.edu/pdf/1995JHA....26..237K#page=3
+
+[6] Edmond Halley · Tabulae astronomicae, 1749, lunar appendix
+ETH-Bibliothek Zürich, Rar 8921, PDF leaves 4–68. The first two digits of an H identifier give the zero-based PDF page. The last two give the row.
+https://www.e-rara.ch/download/pdf/884431.pdf
+
+[7] J. F. Scott, ed. · The Correspondence of Isaac Newton, IV, 1967
+See letters 493–494 and 515–517. Letter 515 is dated 29 June 1695. The 1995 article gives 9 June in one passage.
+https://www.cambridge.org/core/books/correspondence-of-isaac-newton/7780DEC73EA9356184718D26EC67412B?pageNum=2
+
+[8] Isaac Newton · Theory of the Moon’s Motion, Miscellanea Curiosa I, 1708
+English text, pp. 268–279, especially the sixth and seventh equations. These rules were first published with David Gregory in 1702.
+https://www.gutenberg.org/files/49791/49791-h/49791-h.htm
+
+[9] Francis Baily · Supplement to An Account of the Revd. John Flamsteed, 1837
+For the exchange see pp. 710–719. For the Latin rules and discussion of signs see pp. 697–698 and 735–743.
+https://www.e-rara.ch/download/pdf/13662647.pdf#page=39
+
+[10] R. S. Park and colleagues · The JPL Planetary and Lunar Ephemerides DE440 and DE441, 2021
+The modern comparison uses a DE441-based lunar subset via Swiss Ephemeris. See the working paper, pp. 4 and 16–17.
+https://ssd.jpl.nasa.gov/doc/Park.2021.AJ.DE440.pdf
+
+[11] L. V. Morrison and colleagues · Earth rotation, 2021 addendum
+Historical time conversion, supplementary table S15. The modern reference clocks still require assumptions about the original time stamps.
+https://doi.org/10.1098/rspa.2020.0776
+
+[12] Halley · 21 September 1732, leaf 53, fifth line
+H5205. Read both longitudes alongside the printed difference.
+https://www.e-rara.ch/download/pdf/884431.pdf#page=53
+
+[13] Halley · 1749 correction sheet, lower panel
+In Observationum Tabulis. We kept the first printing, the 23 listed corrections and our own suggestions separate.
+https://www.e-rara.ch/download/pdf/884432.pdf#page=2
+
+[14] Halley · February 1728, leaf 32
+H3129 to H3131. For the other three proposed readings see leaves 26, 28 and 59.
+https://www.e-rara.ch/download/pdf/884431.pdf#page=32
+
+[15] Halley · 16 June 1725, leaf 20
+H1932, right ascension. The time and the printed coordinate are related. They cannot count as two independent confirmations.
+https://www.e-rara.ch/download/pdf/884431.pdf#page=20
+
+[16] Halley · 7 November 1728, leaf 35
+H3431, centre longitude. The printed table changed coordinates in December 1725.
+https://www.e-rara.ch/download/pdf/884431.pdf#page=35
+
+[17] Pierre Gassendi · Institutio astronomica, 1702, book II, p. 113
+An example of period usage. It cannot establish what Halley meant by Sect.
+https://archive.org/details/b30508447/page/113/mode/1up
+
+[18] Royal Observatory Greenwich · The Nautical Almanac and its predecessors
+Background to the lunar-distance method. The estimates here use the explicit assumptions on p. 12 of the paper.
+https://www.royalobservatorygreenwich.org/articles.php?article=1290
+
+[19] Royal Astronomical Society · Additional Manuscripts, item 38
+Catalogue entry for the 1832 copy of four volumes of Halley’s observations. We have not collated this copy.
+https://www.ras.ac.uk/library/about-the-library/mss-misc
+
+[20] Flamsteed · 1725, volume II, main register, p. 246
+9 January 1695. Compare with the 1712 page and the separately numbered 1725 appendix.
+https://books.google.co.uk/books?id=BbBFAAAAcAAJ&pg=PA246
+
+[21] ETH-Bibliothek Zürich · Flamsteed, London, 1712
+Permanent catalogue reference for Rar 10546.
+https://doi.org/10.3931/e-rara-79201
+
+[22] ETH-Bibliothek Zürich · Halley, London, 1749
+Permanent catalogue reference for Rar 8921.
+https://doi.org/10.3931/e-rara-2515
+
+[23] David Brewster · Memoirs of the Life, Writings, and Discoveries of Sir Isaac Newton, II, ch. XVIII, 1855
+Edited extracts and later interpretation. Compare the dates and sequence with Scott and Baily.
+https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/OTHE00079
+
+[24] Kollerstrom and Yallop · Author’s web edition
+Alternative reading copy of the 1995 article with a later foreword.
+https://dioi.org/kn/flamsteedmoon.htm

@@ -1,0 +1,15 @@
+<figure class="gm gm-measure">
+  <div class="gm-number"><span>01 &nbsp; / &nbsp; Longitude</span><span>Absolute error</span></div>
+  <div class="gm-title">How many were this close?</div>
+  <label for="gm-limit">Within <output id="gm-limit-out" for="gm-limit">60″</output></label>
+  <input id="gm-limit" type="range" min="5" max="300" step="5" value="60" disabled>
+  <div class="gm-buttons" aria-label="Select a tolerance">
+    <button type="button" data-arc="30" disabled>30″</button><button type="button" data-arc="60" disabled>1 arcminute</button><button type="button" data-arc="120" disabled>2 arcminutes</button>
+  </div>
+  <div class="gm-bars">
+    <div><span>Flamsteed · observed</span><b>121 of 167 · 72.5%</b><div class="gm-rail"><i style="width:72.46%"></i></div><small>Median miss 35.8″</small></div>
+    <div><span>Halley · observed</span><b>1,347 of 1,503 · 89.6%</b><div class="gm-rail"><i style="width:89.62%"></i></div><small>Median miss 22.9″</small></div>
+    <div><span>Halley · calculated</span><b>443 of 1,503 · 29.5%</b><div class="gm-rail"><i style="width:29.47%"></i></div><small>Median miss 109.2″</small></div>
+  </div>
+  <figcaption>Move the limit to count observations or predictions within that angle of the modern Moon. Each strip represents its entire sample. The medians stay fixed.</figcaption>
+</figure>
