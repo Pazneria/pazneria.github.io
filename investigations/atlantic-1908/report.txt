@@ -1,0 +1,171 @@
+# The ship inside the circle
+
+**The disputed North Atlantic gale of 5 August 1908 and a repeated pressure series in ICOADS**
+
+Jordan Moren and ChatGPT · 12 December 2026 · Research report, first edition
+
+At about 28° N, 51° W, a ship appears beside a low on a weather map. Its wind falls in the range we would expect from a tropical storm. We looked for another observer on the other side of the low. One promising pressure reading led us a year backward and more than a hundred degrees east, to the Arctic voyage of *Belgica*.
+
+**The storm remains inconclusive.** We found no independent observation close enough in space and time to establish tropical storm intensity or structure. The existing Atlantic storm count should stand on the evidence reviewed.
+
+**The digital pressure problem is reproducible.** Each of 4,765 nonblank pressures in a selected group of 1908 marine reports matches the corresponding sample in one 1907 series. We have high confidence that these values are unsuitable as independent observations. The cause, full extent and effect on derived products remain unknown.
+
+**Institutional review.** Jordan submitted the pressure finding to NOAA’s ICOADS team on 12 December 2026. No response was located as of publication. The inquiry concerned data quality. We made no request to add a storm to the hurricane record. We make no claim of priority or institutional endorsement.
+
+## What the chart can tell us
+
+The U.S. Weather Bureau’s retrospective sea-level chart for 13 GMT on 5 August shows an L near 28.5° N, 52° W. The ship symbol lies just southeast of it. Fernández-Partagás and Diaz read a southerly Beaufort force 8 wind there. The modern scale puts force 8 at 34–40 knots. Our confidence is high in what the historical study reported. The mark is small, overlaps other ink, and offers no secure measurement of how long the wind lasted. [1–6]
+
+The earlier study traced a weak circulation near 30° N, 60° W on 3 August and a trough near 57° W on the 4th. The authors saw a plausible eastward-moving disturbance, difficult to follow by the 6th. They took tropical storm intensity seriously but retained the case as a possibility because the ship report might be unreliable. NOAA’s reanalysis also found the single gale insufficient. The HURDAT2 release we checked contains no entries from 4 through 29 August 1908. [1, 2, 8]
+
+A tropical storm needs a closed surface circulation, organized deep convection and a warm core, with maximum sustained winds of 34–63 knots under the National Hurricane Center’s one-minute convention. A wind from the south on the east side of a Northern Hemisphere low has the expected direction. A second observer to the west reporting a northerly component and falling then rising pressure would help establish circulation. One ship could also have encountered a squall, a frontal disturbance or a poorly estimated wind. [7]
+
+The chart’s 1000 millibar line looks like a second piece of evidence. But the compilers described using winds to position pressure contours and extending them across gaps in coverage. A separate ship pressure is illegible or absent here. We cannot count the contour as an independent barometer reading. Even the observation time is approximate. The compilers describe Greenwich noon as customary for ships, an hour before chart time. [4, 5]
+
+## A possible route to the ship’s name
+
+We picked five station marks by eye. The table gives the plotted centers on the rotated 1,040 × 880 pixel crops, measured from the top left. We fitted the red geographical grid on each page separately. The last column assumes one vessel at 24-hour intervals.
+
+| August | Pixel x, y | Latitude | Longitude | Speed from previous mark |
+|---|---|---|---|---|
+| 3 | 650, 372 | 33.12° N | 43.97° W | — |
+| 4 | 564, 464 | 30.30° N | 47.92° W | 10.97 kt |
+| 5 | 530, 488 | 27.95° N | 50.86° W | 8.71 kt |
+| 6 | 457, 525 | 25.92° N | 54.93° W | 10.40 kt |
+| 7 | 358, 584 | 22.95° N | 58.97° W | 11.83 kt |
+
+The four legs average 10.48 knots. Fit latitude and longitude separately against time using only days 3, 4, 6 and 7. The times straddle day 5 symmetrically, so the fitted midpoint is the mean of those four positions. It is 28.0725° N, 51.4475° W, 32.0 nautical miles from the plotted fifth-day mark.
+
+We knew the target before selecting the marks. Their apparent precision describes our reading of the chart, and original positions may have been rounded to whole degrees. Other ships could fit. **Our confidence in a single vessel is low.** A southwestbound ship and an eastward-moving weather system are two different propositions.
+
+## The search at sea
+
+We screened 58,325 core reports in the August 1908 final-untrimmed ICOADS Release 3.1.0 file. The other 56,085 lines begin with the identifier for a continuation and were excluded. We retained the published UTC dates and counted reports, allowing repeated observations by a ship. The inner search included both boundaries of 24–34° N, 45–63° W. [9–11]
+
+| August | Reports | Speeds | Pressures | Speeds ≥34 kt |
+|---|---:|---:|---:|---:|
+| 3 | 1 | 0 | 1 | 0 |
+| 4 | 0 | 0 | 0 | 0 |
+| 5 | 9 | 7 | 0 | 0 |
+| 6 | 18 | 16 | 0 | 0 |
+| Total | 28 | 23 | 1 | 0 |
+
+At 12 UTC on the 5th, report 07XGY3 recorded 4.6 m/s at 25.5° N, 57.5° W, about 703 km away. The day’s closest recorded speed was 2.6 m/s at 29° N, 46° W at 23 UTC, 501.05 km from the ship (07XHMD). In the wider rectangle, 20–40° N and 30–75° W, 91 speeds on the 5th topped out at 23.91 knots. The only gale in that rectangle over all four days occurred on 3 August, 1,852 km from the target.
+
+We used a spherical Earth with radius 6,371.0088 km and the haversine distance. Divide kilometres by 1.852 to get nautical miles. We converted metres per second to knots by multiplying by 3,600 / 1,852. Code 361 in the wind direction field means calm, 362 variable. A blank speed stays missing.
+
+### Two logbooks and a dead end
+
+*Canton II* recorded a light southeasterly breeze on the 5th. Its crew lowered boats after sighting whales. A position associated with the catch in an index looked promising, but the log puts that fix on the 3rd. Its next recorded position is on the 8th. Both fixes are well north of the charted low. We do not assign the ship a precise position on the 5th. [20]
+
+*Bertha* recorded a steady southeast breeze and fine weather. We read the fix as about 34°40′ N, 50° W, roughly 404 nautical miles from the target. The longitude is faint. Both vessels described squalls the next day. These are the dates written in the logs, without a time-zone adjustment. [21]
+
+A Hamburg shipping notice places *Westphalia* and *Sachsenwald* leaving St. Thomas for Europe on 2 and 3 August, respectively. German observations roughly fit those schedules. At 19 UTC on 6 August, 07XIVQ passed within 157 km of the previous day’s ship position. The records include apparent jumps. For example, ship field 02117666 goes from 26.5° N, 55.5° W at 00 UTC on the 6th to 24.5° N, 58.5° W four hours later and back to 27.5° N, 54.5° W by 08 UTC. These observations offer leads to more logs. The numerical identifiers alone cannot establish the ship names. Both voyages ran northeast. [25]
+
+## The pressure that led to the Arctic
+
+One unusually low reading in the wider box was 1000.4 hPa (CZXAOF, 4 August, 34.35° N, 58.50° W). It was already a day early and 896 km from the estimated low center. Its source raised a more fundamental problem. [9–16]
+
+The World Ocean Database groups samples into records called casts. In the surface collection, a single cast may span much of a voyage. CZXAOF corresponds to sample 194 in cast 10014866. The source holds no air pressure field for that sample or for the cast as a whole. We searched backward through the file for a cast that did contain air pressure and found *Belgica*, platform 8679, Belgian cruise 1220, cast 10044328.
+
+| Series | Sample | Date | Position | Pressure in hPa |
+|---|---:|---|---|---:|
+| *Belgica*, WOD13 | 194 | 30 Aug 1907 | 74.62° N, 53.53° E | 1000.4 |
+| ICOADS CZXAOF | 194 | 4 Aug 1908 | 34.35° N, 58.50° W | 1000.4 |
+| *Belgica*, WOD13 | 195 | 30 Aug 1907 | 74.92° N, 55.12° E | 1000.8 |
+| ICOADS CZXB67 | 195 | 13 Aug 1908 | 42.28° N, 43.38° W | 1000.8 |
+
+A millibar and a hectopascal have the same numerical value. The source series has 222 samples, with two missing pressures at positions 77 and 155. Those gaps make the hypothesis testable.
+
+### How to challenge the match
+
+1. Start with the WOD13 surface file in its physical order. After 10044328, take the next 241 casts, stopping before 10015016, the first subsequent cast beginning in 1909. All 241 lack both observation variable 29 (air pressure) and secondary header 23 (barometric pressure).
+2. In the twelve untrimmed 1908 ICOADS files select deck 780, source 149 and those cast identifiers. For these records the identifier is in the near-surface ocean attachment, columns 266–275, counting from one. The eight digits occupy 266–273. The pressure field is in columns 60–64, in tenths of hPa.
+3. Match reports by cast ID, calendar day and coordinates to within 0.00501° per axis. Use 0.006 hour as the tolerance to resolve same-position, same-day ties. WOD day zero is 1 January. A whole day represented as 00 UTC need not imply a midnight observation. We excluded pressure and platform from the matching step.
+4. For every uniquely matched row, compare the published pressure with the same one-based sample number in the reference. Then repeat after shifting only the reference index. Count pairs with both values present.
+
+| Reference offset | Equal | Comparable |
+|---:|---:|---:|
+| −10 | 16 | 3,787 |
+| −1 | 113 | 4,573 |
+| 0 | 4,765 | 4,765 |
+| +1 | 112 | 4,729 |
+| +10 | 16 | 4,666 |
+
+Across 173 casts, all 5,438 reports matched to samples. All 4,765 published pressures agree. The other 673 are blank, exactly where the reference is missing (29) or has ended (644). The sole pressure in the inner storm search, 1016.3 hPa on 3 August, also matches *Belgica* at sample 11. We exclude it as evidence for the storm.
+
+There are only 220 distinct reference positions with a pressure. Many reports reuse each one. Treating the 4,765 matches as independent trials would greatly exaggerate the statistical information.
+
+### Fast check and limits
+
+Compare the first 37 July 1907 records of cast 10044328 with all 37 August 1908 records of cast 10477307, in file order. All 37 pairs have the same pressure. No pair shares a sea surface temperature. The two series have 74 different report identifiers.
+
+The other 68 casts in the defined block contribute 1,110 reports from 1907, with 1,104 matching pressures and six blanks. As a separate check, we followed the same 4,765 affected 1908 identifiers into the enhanced-trimmed Release 3.0.0 files. They retain 4,447 of those pressures and have blanks in 318 cases. Do not add counts across products.
+
+In file order, 3,618 consecutive casts after *Belgica* lack both pressure fields. We checked selected reports from August 1912, 1925, 1938 and 1940 and February 1953. All 1,124 available pressures in those selections matched. The next pressure-bearing cast, 8439325, supplies a control. Of its 65 nonblank October 1957 pressures, only one matched *Belgica* and all agreed with their own source to reporting precision. We cannot estimate the number affected between the months checked.
+
+A converter may have retained an earlier set of values when a later cast lacked pressure. Reusing rows of a table in memory could produce that pattern. The data alone cannot identify a particular program, processing step or cause.
+
+## The weather reconstructions
+
+We followed the affected 1908 report identifiers into International Surface Pressure Databank version 4.7. All 4,765 pressures matched there. The intermediate reject flag was 1 throughout. The separate feedback fields show 2,073 as skipped and marked for quality-control failure, including CZXAOF. The remaining 2,692 have both flags clear. These flags cannot establish how much any value affected a reconstruction. [17]
+
+On the 5th, the nearest pressure to the charted ship in this databank was 1,046 km away (07XH49), even before any exclusions. Relative to the proposed **center**, excluding the suspect values moves the nearest reading from 1,010 to 1,157 km.
+
+| 5 Aug, near 12 UTC | Wind at ship | Pressure at ship | Pressure at proposed center |
+|---|---:|---:|---:|
+| NOAA–CIRES–DOE 20CRv3 | 3.25 kt | 1019.41 hPa | 1019.21 hPa |
+| ECMWF ERA-20C | 5.44 kt | 1017.67 hPa | 1017.35 hPa |
+
+Pressures refer to 12 UTC. For NOAA we used the magnitude of the ensemble-mean 10 m wind vector for 12–15 UTC. Opposing winds can cancel in that mean. For ERA-20C we interpolated the 12 UTC analysis components before calculating speed. The products have some historical inputs in common. Both favor weak winds but could miss a small, short-lived storm in a sparsely observed area. We did not rerun either model with corrected pressure data. [18, 19]
+
+## What would change the conclusion
+
+Seek the North Atlantic folders for August 1908 in U.S. National Archives Record Group 27, entries NC-3 124 and 125. Their catalog records specify ocean and month. We have not examined those folders. A ship name, the barometer trend or wind shifts during 3–7 August might narrow the interpretation. A duplicate of the first report would still leave us with only one witness. [22–24]
+
+## Reproduction guide
+
+The companion evidence ZIP contains scripts, tabulations, a source manifest and selected original-format data. Extract it and run `python verify.py` with Python 3.10 or newer, assertions enabled. The default check uses only the standard library, makes no network requests and writes no files. Source IDs should be imported as text in spreadsheet software.
+
+* **Marine data and pressure test.** The IMMA excerpts in `input/` leave a blank line for each omitted source line, preserving the original numbering. The WOD excerpt spans the reference through the first following cast beginning in 1909. The check repeats the positional joins, row shifts, 37-pair test and local wind counts. The reduced extracts cannot prove the completeness of the original selection.
+* **Full-file check.** Use the URLs and original SHA-256 values in `originals.csv`. Put the original WOD13 SURF_ALL.gz and all twelve untrimmed 1908 files in a separate folder and run `python verify.py path/to/folder`. Supplying July–December 1907 enables the adjacent-cast and 37-pair checks. Supplying all twelve enhanced-trimmed files enables a fresh comparison of those products. The script checks hashes of the files it uses. We repeated the central tests on these complete source files before publication.
+* **Chart geometry.** The measurements and original chart links are in `chart/candidates.csv`. The optional `positions.py` recreates that file from manually located centers and the fitted parameters. It documents the crop, 39° clockwise rotation and projection. To refit, obtain the original scans, reproduce the indicated PNG crops, then run `geo.py` from the chart folder with Pillow, NumPy and SciPy. A grid fit can test plotting positions but cannot identify a ship.
+* **Later checks.** The default script recounts the selected rows in `data/later-checks.csv`. To rebuild them with the extra temperature and salinity checks, work in a copy of `later/`. Run `python extend.py SURF_ALL.gz` followed on the same command line by the seven monthly files listed in `monthly-inputs.csv`, in order. The August 1908 sample overlaps the annual analysis. The other months are the spot checks above.
+* **Weather archive.** The default script checks the reduced feedback table against our linked pressures. We checked the original investigation’s numerical extracts and grid interpolation for this edition. We did not download all the hourly files again. Exact upstream links are in `data/feedback.csv`, `data/local-pressure.csv` and `data/weather-sources.txt`. In the pressure data, 9999.99 denotes a missing value. A separate, optional rebuild in a fresh copy of `weather/` requires the packages in `requirements.txt`. Running `python run.py` there downloads 966 hourly HDF5 files plus selected ranges of annual gridded products and creates its own cache and tables. It requires working HTTP range requests. Use the compact offline check first.
+
+## Publication record and credits
+
+* **12 December 2026.** Jordan Moren and ChatGPT investigated the chart and marine data. Jordan submitted a data-quality inquiry to NOAA. We rechecked the historical sources and rebuilt the main data comparisons for this public edition. We clarified that the distance to the nearest pressure at the ship position was unchanged by exclusions and that *Canton II* lacks an exact 5 August position.
+
+Jordan Moren and ChatGPT collaborated on the research, analysis and writing. ChatGPT helped search records, interpret scans, develop the code and check computations. The interpretation is ours.
+
+Chart crops on the site come from the U.S. Weather Bureau’s *Historical Weather Maps*, Northern Hemisphere, via NOAA Central Library. We rotated and cropped these U.S. government charts for inspection. Location markers are our additions. The whalers’ scans are linked at the sources, with our readings in the tables. 20th Century Reanalysis V3 data provided by NOAA PSL, Boulder, Colorado, USA. ERA-20C data are from ECMWF. ERA-20C and ISPD were accessed via NSF NCAR GDEX. No institution is represented as endorsing this report.
+
+## Sources
+
+1. [J. Fernández-Partagás and H. F. Diaz, Year 1908, August 5 case, PDF p. 23](https://www.aoml.noaa.gov/hrd/Landsea/Partagas/1905-1908/1908.pdf#page=23). Historical interpretation of the ship report and possible eastward-moving disturbance.
+2. [NOAA Hurricane Research Division, 1908 additional notes, item 3](https://www.aoml.noaa.gov/hrd/hurdat/metadata_1906-10.htm). One gale was insufficient to establish intensity.
+3. [NOAA Central Library, Daily Synoptic Weather Maps](https://library.noaa.gov/weather-climate/synoptic-map). The retrospective Northern Hemisphere series. Select 1908, August 3–7.
+4. [U.S. Weather Bureau, 5 August 1908, 13 GMT](https://library.oarcloud.noaa.gov/swm.docs.lib/1908/19080805.pdf). Full sea-level map, around 42 MB. Archive images are rotated crops.
+5. [Historical Weather Maps, Source and Analysis, pp. 1–3](https://library.oarcloud.noaa.gov/swm.docs.lib/1899/1899-1910%20Source%20and%20Analysis.pdf). Ship times, Beaufort feathers and the use of winds in drawing isobars. Large scan.
+6. [National Weather Service, Beaufort scale](https://forecast.weather.gov/glossary.php?letter=b). Force 8 corresponds to 34–40 knots on today's scale.
+7. [National Hurricane Center, glossary](https://www.nhc.noaa.gov/aboutgloss.shtml). Definitions of tropical cyclone and tropical storm.
+8. [NHC, Atlantic HURDAT2, 1851–2025, 23 September 2026 release](https://www.nhc.noaa.gov/data/hurdat/hurdat2-1851-2025-092326.txt). No entries for 4 through 29 August 1908.
+9. [NOAA NCEI, International Comprehensive Ocean–Atmosphere Data Set](https://www.ncei.noaa.gov/products/international-comprehensive-ocean-atmosphere-data-set). ICOADS marine observations and product documentation.
+10. [ICOADS Release 3.1.0, August 1908](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_1908-08.gz). Original final untrimmed IMMA1 file, gzip. Line 11,834 contains CZXAOF.
+11. [NOAA, International Maritime Meteorological Archive, IMMA1](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/doc/R3.0-imma1_short.pdf). Field positions and units for the marine records.
+12. [NOAA NCEI, World Ocean Database](https://www.ncei.noaa.gov/products/world-ocean-database). The comparison uses the 2013 release, not the current release.
+13. [World Ocean Database 2013, SURF_ALL.gz](https://www.ncei.noaa.gov/data/oceans/woa/WOD13/DATA/GEOGRAPHIC/SUR/OBS/SURF_ALL.gz). Surface observations in file order, starting the comparison at cast 10044328.
+14. [WOD13, file format and data documentation](https://www.ncei.noaa.gov/data/oceans/woa/WOD13/DOC/wod13readme.pdf). Observed-level format, secondary headers and calendar conventions.
+15. [WOD13, platform codes](https://www.ncei.noaa.gov/data/oceans/woa/WOD13/CODES/TXT/s_3_platform.txt). 8679 designates Belgica for cruises before 1984.
+16. [WOD13, observation variables](https://www.ncei.noaa.gov/data/oceans/woa/WOD13/CODES/TXT/Depth-dependent_variables.txt). 29 is air pressure in millibars. 30, 31 and 32 give latitude, longitude and day.
+17. [International Surface Pressure Databank v4.7, NSF NCAR GDEX](https://gdex.ucar.edu/datasets/d132002/). Pressure records and assimilation feedback linked by report identifier.
+18. [NOAA–CIRES–DOE Twentieth Century Reanalysis V3](https://psl.noaa.gov/data/20thC_Rean/). Reconstructed surface pressure and winds. The wind uses ensemble-mean components.
+19. [ECMWF ERA-20C, NSF NCAR GDEX](https://gdex.ucar.edu/datasets/d626000/). Second historical reconstruction. Inputs overlap with the NOAA reanalysis.
+20. [Canton II, New Bedford Free Public Library, MS 35, Sherman 811, p. 155](https://archive.org/download/logbookofcantoni1907cant/logbookofcantoni1907cant.pdf#page=157). 5 August entry. Compare the position on p. 154 and the next fix on p. 156.
+21. [Bertha, Providence Public Library, Nicholson Collection, Wh B538 1907L, p. 68](https://archive.org/download/logbookofberthab00bert_2/logbookofberthab00bert_2.pdf#page=72). 5 August entry and a faint longitude.
+22. [National Archives, Records of the Weather Bureau, §27.5.5](https://www.archives.gov/research/guide-fed-records/groups/027.html). Guide to series of historical marine observations.
+23. [National Archives, RG 27, NC-3 124, NAID 6922267](https://catalog.archives.gov/id/6922267). Abstract Storm Logs Recorded on Ships, 1896–1910. Search lead only.
+24. [National Archives, RG 27, NC-3 125, NAID 6922268](https://catalog.archives.gov/id/6922268). Gale and Storm Reports Recorded on Ships, 1895–1910. Search lead only.
+25. [Hamburgischer Correspondent, evening edition, 5 August 1908, PDF p. 15](https://img.sub.uni-hamburg.de/kitodo/PPN689065248_19080805AB/PDF/PPN689065248_19080805AB.pdf#page=15). Departures of Westphalia and Sachsenwald from St. Thomas, via Le Havre to Hamburg.
+26. [NOAA, guidance for using its images](https://www.noaa.gov/noaa-collections/photo-library). Credit and non-endorsement guidance. We reproduce the U.S. government weather chart in rotated crops.

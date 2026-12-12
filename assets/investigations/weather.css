@@ -1,0 +1,177 @@
+/* Atlantic charts, observations and ordinal pressure comparison. */
+.wx {
+  --wx-soft:#aabfc7;
+  --wx-rule:#3e4a50;
+  --wx-orange:#ff905e;
+  --wx-wind:#9edfea;
+  --wx-pad:clamp(14px,3.35%,28px);
+  container-type:inline-size;
+  color-scheme:dark;
+  color:#f8f7f0;
+  background:#162128;
+  font:400 .95rem/1.46 DM,Arial,sans-serif;
+  font-variant-numeric:tabular-nums;
+  text-align:left;
+  letter-spacing:0;
+  width:100%;
+}
+.wx svg {display:block;width:100%;max-width:none;overflow:visible}
+.wx .wx-head,.wx .wx-foot,.wx .wx-key,.wx .wx-buttons,.wx .wx-axis {
+  display:flex;align-items:center;flex-wrap:wrap;
+}
+.wx .wx-head {
+  padding:14px var(--wx-pad);
+  justify-content:space-between;
+  gap:10px;
+  border-bottom:1px solid var(--wx-rule);
+}
+.wx .wx-head strong {font-size:1.05rem;letter-spacing:-.015em}
+.wx .wx-buttons {flex-wrap:nowrap;gap:3px}
+.wx .wx-buttons button {
+  flex:1 0 auto;
+  min-width:46px;
+  min-height:40px;
+  padding:7px 11px;
+  white-space:nowrap;
+  color:#d4dfe2;
+  font:600 .875rem/1.15 DM,Arial,sans-serif;
+  border:1px solid var(--wx-rule);
+}
+.wx .wx-buttons button:hover {border-color:#edf2f5}
+.wx .wx-buttons [aria-pressed=true] {border-color:var(--wx-orange);color:#181e23;background:var(--wx-orange)}
+.wx .wx-pair {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) clamp(260px,33%,310px);
+  align-items:center;
+}
+.wx .wx-plate {position:relative;background:#e6e0d0}
+.wx .wx-plate img {width:100%;height:auto;display:block;aspect-ratio:1040/880}
+.wx .wx-plate svg {position:absolute;inset:0;height:100%;pointer-events:none}
+.wx.wx-plain .wx-plate svg {display:none}
+.wx .wx-side,.wx .wx-readout {
+  padding:20px;
+  display:grid;
+  gap:18px;
+  border-left:1px solid var(--wx-rule);
+}
+.wx .wx-kicker {
+  color:var(--wx-orange);
+  font:600 .735rem/1.45 ui-monospace,Consolas,monospace;
+  text-transform:uppercase;
+  letter-spacing:.075em;
+}
+.wx .wx-position {font-weight:600;margin-top:4px}
+.wx .wx-grid {fill:none;stroke:#42555e;stroke-width:1}
+.wx .wx-gridtext {fill:#c4d6db;font-family:DM,Arial,sans-serif}
+.wx .wx-detail {width:100%;position:relative;margin:12px auto 9px}
+.wx .wx-detail svg {max-height:115px;overflow:hidden;background:#162128}
+.wx .wx-note {font-size:.845rem;color:#c6d4da;line-height:1.45;text-wrap:pretty}
+.wx .wx-foot {
+  border-top:1px solid var(--wx-rule);
+  gap:12px 24px;
+  padding:12px var(--wx-pad) 0;
+  font-size:.9rem;
+}
+.wx .wx-foot label {display:flex;align-items:center;gap:9px;cursor:pointer;margin-right:auto;min-height:34px}
+.wx .wx-foot input {margin:0;width:17px;height:17px;accent-color:var(--wx-orange);cursor:pointer}
+.wx .wx-foot a,.wx noscript a {color:#ffd0bb;text-decoration:underline;text-underline-offset:4px;font-weight:550}
+.wx .wx-foot a:hover {color:#fff}
+.wx .wx-credit,.wx noscript {
+  display:block;
+  color:var(--wx-soft);
+  font-size:.83rem;
+  padding:14px var(--wx-pad) 20px;
+  text-wrap:pretty;
+}
+.wx .wx-stations+.wx-credit {border-top:1px solid var(--wx-rule)}
+.wx .wx-stations>div:first-child {padding:16px}
+.wx .wx-readout {gap:13px}
+.wx .wx-select {display:grid;gap:5px;font-size:.84rem;color:var(--wx-soft)}
+.wx .wx-select select {
+  display:block;
+  color:#fff;
+  font-size:1rem;
+  width:100%;
+  padding:10px;
+  border:1px solid #60757d;
+  background:#1c2a32;
+}
+.wx .wx-fields dl {margin:0;font-size:.84rem}
+.wx .wx-fields dl>div {display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;padding:6px 0;border-top:1px solid var(--wx-rule)}
+.wx .wx-fields dt,.wx .wx-fields dd {padding:0;margin:0}
+.wx .wx-fields dt {color:var(--wx-soft)}
+.wx .wx-fields dd {font-weight:600}
+.wx .wx-key {gap:4px 20px;justify-content:center;color:#c6d4da;font-size:.85rem}
+.wx .wx-stations .wx-key {margin-top:10px}
+.wx .wx-key span {display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.wx .wx-gale:before {content:'+';font-weight:750;color:var(--wx-orange);font-size:1.15rem}
+.wx .wx-wind:before,.wx .wx-open:before {content:'';width:8px;height:8px;border-radius:50%;border:1px solid var(--wx-wind)}
+.wx .wx-wind:before {background:var(--wx-wind)}
+.wx.wx-active [data-point] {cursor:pointer}
+.wx.wx-active [data-point]:hover circle:last-child {stroke:#fff}
+.wx .wx-pressure {padding:20px var(--wx-pad) 6px}
+.wx .wx-fraction {color:#d2dfe3;font-size:1.05rem}
+.wx .wx-fraction strong {color:#fff;font-size:clamp(1.8rem,6cqi,2.85rem);letter-spacing:-.04em;line-height:1.12}
+.wx .wx-meter {height:4px;margin:10px 0 21px;background:#394c55}
+.wx .wx-meter div {height:100%;background:var(--wx-orange)}
+.wx .wx-pressure .wx-key {justify-content:flex-start;gap:8px 22px}
+.wx .wx-pressure .wx-key span:last-child {margin-left:auto}
+.wx .wx-archive:before,.wx .wx-arctic:before {content:'';width:23px;border-top:3px solid #85ccdb}
+.wx .wx-arctic:before {border-top:3px dashed #ff8d5d}
+.wx .wx-trace,.wx .wx-axis {
+  margin-left:42px;
+  margin-right:8px;
+  font:400 .765rem/1 ui-monospace,Consolas,monospace;
+  color:var(--wx-soft);
+}
+.wx .wx-trace {position:relative;height:clamp(160px,29cqi,260px);margin-block:24px 14px}
+.wx.wx-active .wx-trace {cursor:crosshair}
+.wx .wx-trace>span {
+  position:absolute;
+  right:0;
+  width:100%;
+  border-top:1px solid var(--wx-rule);
+  text-indent:-42px;
+  line-height:0;
+}
+.wx .wx-lines {position:absolute;inset:0}
+.wx .wx-cursor {position:absolute;inset-block:0;width:1px;background:#fff;pointer-events:none}
+.wx .wx-axis {justify-content:space-between}
+.wx .wx-slide {display:flex;margin-left:34px}
+.wx .wx-slide input {width:100%;height:36px;margin:0;accent-color:var(--wx-orange);cursor:ew-resize}
+.wx .wx-sample {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px;margin-top:8px}
+.wx .wx-sample div {border-top:1px solid var(--wx-rule);padding-top:12px;color:var(--wx-soft);font-size:.9rem}
+.wx .wx-sample span {display:block;color:#9edfea;font-size:.825rem}
+.wx .wx-sample div+div span {color:var(--wx-orange)}
+.wx .wx-sample b {font-weight:600;font-size:1.1rem;color:white}
+.wx:not(.wx-active) :is(.wx-buttons,.wx-foot label,.wx-slide,.wx-select) {display:none}
+@container (max-width:730px) {
+  .wx .wx-pair {grid-template-columns:minmax(0,1fr)}
+  .wx .wx-side,.wx .wx-readout {border-left:0;border-top:1px solid var(--wx-rule);padding:16px var(--wx-pad)}
+  .wx .wx-side {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wx .wx-readout {grid-template-columns:minmax(0,1fr) minmax(210px,1.2fr);align-items:start}
+  .wx .wx-fields {grid-column:2;grid-row:1/4}
+  .wx .wx-map text {font-size:18px}
+}
+@container (max-width:580px) {
+  .wx .wx-buttons {width:100%}
+  .wx .wx-buttons button {font-size:.815rem;min-width:0;padding:6px 3px;min-height:42px}
+  .wx .wx-stations>div:first-child {padding:12px 8px}
+  .wx .wx-foot {gap:8px 20px}
+  .wx .wx-readout {display:flex;flex-direction:column;align-items:stretch}
+  .wx .wx-key,.wx .wx-pressure .wx-key {gap:5px 12px;font-size:.79rem}
+  .wx .wx-map text {font-size:19px}
+  .wx .wx-axis,.wx .wx-trace {font-size:.7rem}
+  .wx .wx-sample {grid-template-columns:1fr}
+  .wx .wx-sample div {font-size:.81rem}
+}
+@container (max-width:470px) {
+  .wx .wx-side {grid-template-columns:minmax(0,1fr)}
+  .wx .wx-side>div>svg {max-height:165px}
+  .wx .wx-foot label {flex-basis:100%}
+  .wx .wx-foot a {font-size:.83rem}
+  .wx .wx-detail svg {max-height:145px}
+  .wx .wx-fraction {font-size:.92rem}
+  .wx .wx-key span {gap:4px}
+  .wx .wx-archive:before,.wx .wx-arctic:before {width:14px}
+}

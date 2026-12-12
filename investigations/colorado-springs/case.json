@@ -1,0 +1,287 @@
+{
+  "id": 2,
+  "subject": "Geolocation",
+  "period": "c. 1913",
+  "title": "The town below Pikes Peak",
+  "wide": true,
+  "description": "A century-old geology atlas names the city in a Stewart Brothers panorama. The wheel tracks are what convinced us.",
+  "tags": [
+    "Colorado Springs",
+    "Rampart Range",
+    "Library of Congress",
+    "Stewart Brothers",
+    "USGS",
+    "photography",
+    "mountains",
+    "Bonfoy",
+    "Pikes Peak"
+  ],
+  "lead": "The Library of Congress calls the town unidentified. Three years after the copyright deposit, a geologist printed the same view with a caption that tells us where to look.",
+  "finding": "Proposed identification",
+  "review": "Submitted for review",
+  "institution": "Library of Congress",
+  "notice": "Jordan submitted the town identification to the Library of Congress on December 12, 2026. An automated receipt arrived that day. We have no catalog decision to report. The camera estimate and registration-number question are separate from the proposed identification.",
+  "coverAlt": "The Colorado Springs street grid and snowy Front Range on Plate I of the USGS folio.",
+  "original": {
+    "src": "scan.jpg",
+    "alt": "Rampart Range, a panorama in three panels",
+    "caption": "Stewart Brothers, Rampart Range, circa 1913. Library of Congress, Prints & Photographs Division, pan 6a02736. The full scan spans 4,189 pixels. Choose a detail to see it up close.",
+    "spots": [
+      [
+        "Courthouse",
+        1048,
+        385,
+        355,
+        "The tall point near column 1,048 is our candidate for the county courthouse clock tower."
+      ],
+      [
+        "Bank",
+        1238,
+        393,
+        340,
+        "The bank has a broad roof. Picking a different edge would move the measurement several pixels."
+      ],
+      [
+        "St. Mary’s",
+        1442,
+        386,
+        334,
+        "Look just to the right of the first white break for the narrow spire."
+      ],
+      [
+        "Pikes Peak",
+        2263,
+        180,
+        700,
+        "The high ground predicted near Pikes Peak is 21.76 km away. Haze and snow soften the line against the sky."
+      ],
+      [
+        "Wheel tracks",
+        2235,
+        475,
+        490,
+        "Follow the uneven bend in the tracks. The same bend survives in the geology atlas."
+      ],
+      [
+        "Studio mark",
+        3754,
+        590,
+        540,
+        "The Stewart studio names Colorado Springs here. Photographers also worked outside their home city."
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "id": "record-clue",
+      "heading": "The answer was in the caption",
+      "short": "The atlas",
+      "blocks": [
+        "The words “Unidentified town in distance at base of mountains” describe a photograph nearly four feet wide. Across the middle of that print, a city stretches from one small cluster of roofs to the next. It seemed like enough information to put a name to the place.[1][2]",
+        "Colorado Springs was the obvious place to start. The Library already suggested the vicinity in a note, and the studio put the city’s name in the lower right. But a photographer from Colorado Springs could just as easily have gone to nearby Manitou. We wanted something that located the buildings themselves.",
+        "In the illustrations to George Irving Finlay’s Colorado Springs folio, published by the U.S. Geological Survey in 1916, we found a familiar line of mountains. The heading of Plate I reads “Front Range from the plains east of Colorado Springs.” The accompanying text even points out a terrace behind the city.[3][4][5]",
+        {
+          "type": "photo",
+          "src": "plate-caption.jpg",
+          "alt": "Finlay’s Plate I, with its original caption beneath the panorama",
+          "caption": "Plate I, USGS Geologic Atlas folio 203. This is the plate before alignment. Enlarge the lower margin to read the caption.",
+          "spots": [
+            [
+              "Caption",
+              1500,
+              693,
+              1450,
+              "The title places the observer east of Colorado Springs. The smaller text describes features across the image."
+            ]
+          ]
+        },
+        "If the pictures share a source, the atlas supplies a name that the Library’s summary lacks. The test is in the field at the bottom. Mountains will look much the same for centuries. Two ruts in a dirt road are a different matter."
+      ]
+    },
+    {
+      "id": "prints",
+      "heading": "Follow the bend in the road",
+      "short": "Compare the prints",
+      "blocks": [
+        {
+          "type": "compare",
+          "size": [
+            2400,
+            476
+          ],
+          "images": [
+            [
+              "common.jpg",
+              "Library of Congress"
+            ],
+            [
+              "plate.jpg",
+              "USGS · Plate I"
+            ]
+          ],
+          "hint": "Slide the divider across the shared portion of the two prints.",
+          "caption": "We aligned the atlas image to the Library scan. The white breaks belong to the Library copy. Open either label to inspect just that image.",
+          "crops": [
+            [
+              "Wheel tracks",
+              970,
+              266,
+              510,
+              172,
+              "Watch the faint paired lines bend below the buildings. Try moving the divider a little at a time."
+            ],
+            [
+              "Plants",
+              1865,
+              313,
+              525,
+              163,
+              "The dark clumps repeat in the same order, down to the gaps between them."
+            ],
+            [
+              "Snow",
+              1100,
+              35,
+              465,
+              180,
+              "Compare the margins of the snow on the dark face of the mountain."
+            ],
+            [
+              "First join",
+              198,
+              95,
+              380,
+              275,
+              "The USGS image continues across a narrow white interruption in the Library scan."
+            ]
+          ]
+        },
+        "For the display we allowed the three pieces of the Library scan to move separately at the joins. That flexibility raises a fair objection. How much of the agreement did we put there ourselves?",
+        "We went back to the unaligned images and ran a simpler test. We lined up each panel using only the upper part, down through the roofs. Then we froze the alignment and asked where 38 small rectangles of open ground should fall.",
+        "All 38 matched better there than 40 pixels to either side. The median correlation was 0.872 at the predicted spot, compared with about 0.24 on either side. Those scores describe how well patterns of light and dark line up. They give us strong evidence for shared photographic content. They can’t tell us which physical print the Survey used."
+      ]
+    },
+    {
+      "id": "terrain",
+      "heading": "Could another town fit?",
+      "short": "Test the skyline",
+      "blocks": [
+        "The map in the same folio shows the old Colorado Springs street grid east of Colorado City and Manitou. Beyond its eastern edge, a photographer could look across open ground toward all three places. To check the view, we treated the skyline as a sequence of bearings and heights.[6][7]",
+        "We traced the visible edge of the mountains, skipping the borders and the white joins. At each of 25,531 locations on a coarse grid covering Colorado, we tested 360 headings and 12 image scales against elevation data. We already knew what the atlas said, so this was a check on the proposed location. The seven best grid points all fell within seven kilometers of our eventual estimate.[10][11]",
+        {
+          "type": "compare",
+          "size": [
+            4189,
+            696
+          ],
+          "images": [
+            [
+              "scan.jpg",
+              "Stewart panorama"
+            ],
+            [
+              "terrain.jpg",
+              "Modeled terrain"
+            ]
+          ],
+          "hint": "Compare the photograph with the terrain seen from the proposed position.",
+          "caption": "The colored relief is a calculation from modern USGS elevation data. It omits buildings, trees and snow. The photograph spans about 126°.",
+          "crops": [
+            [
+              "High ridge",
+              1800,
+              75,
+              1000,
+              324,
+              "The snow makes the summit difficult to trace. Compare the slopes on either side."
+            ],
+            [
+              "Southern ridges",
+              40,
+              135,
+              990,
+              333,
+              "Look for the succession of shoulders and dips at the left end of the print."
+            ],
+            [
+              "Northern ridges",
+              2850,
+              118,
+              1150,
+              364,
+              "Follow the skyline as it drops and rises again on the right."
+            ]
+          ]
+        },
+        "At finer resolution, our joint solution follows the skyline with a root-mean-square error of about 3.12 pixels. Fitting just the mountains does slightly better, at 3.04 pixels. It also moves the camera about 192 meters west and a little north. The mountains are so far away that they barely seem to move. The downtown clock tower is much closer."
+      ]
+    },
+    {
+      "id": "streets",
+      "heading": "A clock tower breaks the tie",
+      "short": "Locate the camera",
+      "blocks": [
+        "Switch between the two camera positions below. On the skyline-only fit, the predicted courthouse lands about 66 pixels to the left of its apparent position. The spire misses by 56. The streets and nearby buildings are what let us narrow the search to part of a block.[12][13][14][15]",
+        {
+          "type": "map"
+        },
+        "Our preferred estimate is 38.85033° N, 104.79233° W, near East San Miguel Street and Bonfoy Avenue. The view is centered about eight degrees south of west. The historical map uses a 1906–07 survey, issued in 1909 and reprinted in 1914. It appeared in the 1916 folio.[4][6]",
+        "We used eight candidate buildings and two streets in the fit. The close agreement of those same buildings is partly built in. Removing five weaker identifications changed the result by less than a meter. Removing the streets too moved it about 31 meters. Six thousand variations of the input assumptions gave a 95th-percentile displacement of 47.6 meters.",
+        "A century of grading, uncertain rooflines and an occasional wrong building could cost more than that exercise allows. We’d look within roughly 50 to 100 meters of the estimate. We can’t tell you which side of the street to stand on."
+      ]
+    },
+    {
+      "id": "date",
+      "heading": "A number that still doesn’t fit",
+      "short": "The copyright puzzle",
+      "blocks": [
+        "The Library gives the copyright number J185831. The 1913 register lists Rampart Range in a group of Stewart views, with a June 1 copyright date and copies received September 9. Its printed group of numbers does not include J185831. Matching numbers to titles by their order in the list also fails against a separately cataloged Colorado Springs view.[1][8][9]",
+        {
+          "type": "photo",
+          "src": "register.jpg",
+          "alt": "Page 548 of the 1913 Catalog of Copyright Entries",
+          "caption": "The Stewart entries are at lower left. This page supports the period attribution but leaves the individual registration number open."
+        },
+        "We’ve kept the catalog’s circa 1913 date. Even if we could resolve the number, the deposit record still wouldn’t give us the day of the exposure or the name of the person behind the camera."
+      ]
+    }
+  ],
+  "conclusions": [
+    [
+      "Colorado Springs · very high confidence",
+      "The named atlas view, the foreground match and the mapped city support the identification of the main settlement. The atlas has carried the place name for more than a century."
+    ],
+    [
+      "Camera neighborhood · moderate confidence",
+      "The proposed point gives a useful search area. A new panorama from several public viewpoints, or a survey of an identifiable foreground feature, could narrow it."
+    ],
+    [
+      "Photographer and date · unresolved",
+      "The firm was Stewart Brothers. The surviving material does not identify the operator, exact exposure date or a replacement copyright number."
+    ]
+  ],
+  "updates": [
+    [
+      "2026-12-12",
+      "Submitted the identification. The Library acknowledged receipt. Rechecked the atlas against 38 foreground patches withheld from the alignment and published the first edition."
+    ]
+  ],
+  "credits": "Library of Congress, Prints & Photographs Division, pan 6a02736. The Library lists no known restrictions on publication.[1] The archive banner is a detail of that print. The case cover and the comparison plate come from USGS folio 203.[3] Modern street maps © OpenStreetMap contributors. The terrain rendering uses USGS 3DEP data.[11][12]",
+  "published": "2026-12-12",
+  "cover": "cover.webp",
+  "sources": "sources.json",
+  "downloads": [
+    [
+      "report.pdf",
+      "Print report"
+    ],
+    [
+      "report.txt",
+      "Text edition"
+    ],
+    [
+      "evidence.zip",
+      "Replication files"
+    ]
+  ]
+}

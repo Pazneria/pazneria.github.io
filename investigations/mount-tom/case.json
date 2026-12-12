@@ -1,0 +1,323 @@
+{
+  "id": 3,
+  "title": "The house at the end of the walk",
+  "subject": "Photography",
+  "period": "1901–1929",
+  "tags": [
+    "Detroit Publishing Company",
+    "Mount Tom",
+    "Summit House",
+    "Holyoke",
+    "Massachusetts",
+    "geolocation",
+    "Library of Congress",
+    "postcard"
+  ],
+  "description": "An unnamed building sits high on a ridge. A postcard gives it a name, and the braces on a wooden railing put the identification to the test.",
+  "lead": "The catalog calls it an observation building on a mountain. We think it’s the second Summit House on Mount Tom in Holyoke, Massachusetts. Start with the walkway in the lower left.",
+  "finding": "Proposed identification",
+  "review": "Submitted for review",
+  "institution": "Library of Congress",
+  "notice": "Jordan submitted the proposed Mount Tom identification to the Library of Congress on December 12, 2026. The Library’s automated system acknowledged receipt. We have no decision to report. The catalog title and copy date are the Library’s. The identification and camera reconstruction are ours.",
+  "coverAlt": "A tinted Detroit Publishing postcard showing the domed Summit House at the top of Mount Tom.",
+  "original": {
+    "src": "copy.jpg",
+    "alt": "Observation building on mountain, negative LC-D419-61",
+    "caption": "Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection. LC-D419-61 is a glass negative of a print. The catalog dates the copy to between 1910 and 1930.",
+    "spots": [
+      [
+        "Railing",
+        188,
+        573,
+        300,
+        "Look at each diagonal brace against the ground. The pattern continues into the postcard."
+      ],
+      [
+        "Dome",
+        523,
+        224,
+        285,
+        "A small lantern tops the stepped observation room."
+      ],
+      [
+        "Windows",
+        492,
+        303,
+        290,
+        "Look for the eight dark pairs across the upper floor."
+      ],
+      [
+        "Visitors",
+        376,
+        442,
+        265,
+        "A group appears here on the postcards. The same area on this copy looks almost empty."
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "id": "copy",
+      "heading": "A photograph of a photograph",
+      "short": "The glass negative",
+      "blocks": [
+        "The print tilts slightly inside the black edges of the frame. Someone set a picture in front of a camera and photographed it onto a 5 × 7 inch glass plate. The Library of Congress knows the publisher of that copy, Detroit Publishing Company. It doesn’t identify the print.[1]",
+        "Two place names come with the record. Detroit belonged to the publisher. The State Historical Society of Colorado gave the negative to the Library in 1949. Neither tells us where to find the mountain.",
+        "We tried the master TIFF in case the blur concealed a sign. It measures just 560 × 390 pixels. When we enlarged it to the size of the Library’s online JPEG, the root-mean-square difference between them came to about one gray level out of 255. The bigger file on screen gives us almost no extra detail.",
+        "Elsewhere in the publisher’s work we found a much better clue. Detroit postcard 9868 shows a domed building, a crooked line of trees and a wooden walk coming up from the left. A copy in Holyoke’s Wistariahurst collection names the town. A second printing at the New York Public Library names the summit.[2][3][4]",
+        {
+          "type": "photo",
+          "src": "postcard.webp",
+          "alt": "New York Public Library’s copy of Detroit Publishing postcard 9868",
+          "caption": "Summit House, Mt. Tom, Mass. Postcard 9868, NYPL image 68559. The number belongs to the postcard. There is no Detroit number on the Library of Congress record.",
+          "spots": [
+            [
+              "Printed title",
+              391,
+              1510,
+              1050,
+              "The caption runs along the lower margin of the card."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "match",
+      "heading": "Follow the railing",
+      "short": "The postcard match",
+      "blocks": [
+        "The same building can appear on hundreds of postcards. For the braces to sit in the same places against the hillside, the camera has to be in much the same place too. Try moving the divider across the trees and the rail. Then try the visitors.",
+        {
+          "type": "compare",
+          "images": [
+            [
+              "copy.jpg",
+              "Library negative"
+            ],
+            [
+              "registered.webp",
+              "NYPL postcard"
+            ]
+          ],
+          "size": [
+            1024,
+            713
+          ],
+          "hint": "Drag across the building, then select a detail.",
+          "caption": "We fitted the whole postcard to the negative with one perspective transformation. The dark area lies outside the registered card.",
+          "crops": [
+            [
+              "Walkway",
+              105,
+              412,
+              329,
+              189,
+              "Follow the repeating diagonal supports and the spaces between them."
+            ],
+            [
+              "Terrace",
+              332,
+              193,
+              336,
+              201,
+              "The upper room steps back twice. Compare the dark openings below it."
+            ],
+            [
+              "Trees",
+              120,
+              350,
+              258,
+              158,
+              "The forks in the trees break up the bright sky at the same points."
+            ],
+            [
+              "Visitors",
+              285,
+              370,
+              253,
+              146,
+              "The card shows people against the wall. The glass copy has very little in the same spot."
+            ]
+          ]
+        },
+        "To measure that resemblance, we divided small patches across the image into two groups. We used the first group to align the card and kept 42 patches out of the fit. At each of those 42 positions we compared the match with four deliberately wrong placements, each shifted 12 pixels.",
+        "For the NYPL card, 36 of the 42 patches matched better at the predicted spot than at any of the four offsets. On a second printing of 9868 the figure was 37, and on Springfield News Company card A5146 it was 40. The cards could all descend from one photograph, so we count this as one family of evidence.[2][3][8]",
+        "The discrepancies are useful too. A chimney appears in one printing and disappears in another. A group of visitors stands out on both cards and all but vanishes in the glass copy. Retouching, a composite or neighboring exposures could explain those changes. We can’t identify the particular sheet that sat in front of the copy camera."
+      ]
+    },
+    {
+      "id": "house",
+      "heading": "Three houses on one summit",
+      "short": "Which building?",
+      "blocks": [
+        "A visitor riding up from Mountain Park could buy lunch, use a telescope and study the view with a map. The railway’s own guide makes one thing unusually clear. You couldn’t stay overnight. Searching for a mountain hotel can take you past the right building.[9]",
+        {
+          "type": "photo",
+          "src": "facade.webp",
+          "alt": "A closer view of Mount Tom’s second Summit House, plate 062086",
+          "caption": "Detroit Publishing, plate 062086. Look for the name at lower left and the two dark openings across the short end of the building.",
+          "spots": [
+            [
+              "Inscription",
+              730,
+              2450,
+              1410,
+              "The photographer’s inscription names Mount Tom."
+            ],
+            [
+              "Upper room",
+              1300,
+              945,
+              1700,
+              "Compare the paired upper windows with the distant view."
+            ],
+            [
+              "Lantern",
+              1650,
+              490,
+              1230,
+              "The lantern and dome distinguish this house from its predecessor."
+            ],
+            [
+              "Open bays",
+              1070,
+              1485,
+              1750,
+              "The second and fourth bays are open and appear unusually dark."
+            ]
+          ]
+        },
+        "The Holyoke Public Library inventory distinguishes three Summit Houses on Mount Tom. Nearby Mount Holyoke had the Prospect House. A photograph from a different angle shows this building against the steep western slope. The closer named view resolves the dome, the eight pairs of windows and the five bays across the end wall.[5][6][10]",
+        {
+          "type": "photo",
+          "src": "west.webp",
+          "alt": "The Summit House from the west, Detroit Publishing plate 072018",
+          "caption": "The named view from the west puts the long promenade beside the drop. Compare the arcades with the earlier illustration below."
+        },
+        {
+          "type": "photo",
+          "src": "first.webp",
+          "alt": "An 1898 illustration of the first Summit House on Mount Tom",
+          "caption": "The earlier Summit House on an 1898 railway card. Its box-shaped roof enclosure and flags distinguish it from the domed building in the glass copy. This is an illustration."
+        },
+        {
+          "type": "timeline",
+          "rows": [
+            [
+              "1900",
+              "The first house burned on October 8. One passage in the library finding aid gives 1901, but the October 20, 1900 issue of Street Railway Journal had already reported the fire.[10][11][20]"
+            ],
+            [
+              "1901–1929",
+              "The second house stood during this interval. It burned on May 2, 1929. A smaller building followed.[10][12]"
+            ],
+            [
+              "1905–06",
+              "Newberry dates the first run of this block of postcard numbers to these years. Reprints kept their numbers. The underlying scene could date to 1901–06 if the first 9868 already used this view.[13]"
+            ],
+            [
+              "1910–1930",
+              "The Library’s catalog range applies to the copy negative. The print in front of that camera could already have been years old.[1]"
+            ]
+          ]
+        },
+        "The NYPL image’s date was another false lead. We initially read 1898 as a firm date. The description says after 1898. That leaves room for the second house.[4]"
+      ]
+    },
+    {
+      "id": "ridge",
+      "heading": "How high was the camera?",
+      "short": "Test the sightline",
+      "blocks": [
+        "The old railway guide gives the footprint as 76 by 104 feet. We laid that rectangle over the apparent site on a 2023 aerial photograph. Its estimated center, 42.24147° N, 72.64825° W, sits about 142 meters inside Holyoke. Allow about ten meters for our placement of the building.[9][16][17]",
+        "A surveyor left us a useful check. In 1942 the Massachusetts Geodetic Survey recorded a copper bolt 126.1 feet north of the easternmost corner of the ruined foundation. That’s 38.44 meters. From the bolt to the corresponding corner in our model we get 37.02 meters. One measurement can’t fix a building in place, but it’s consistent with the site. Curiously, the surveyor called it a hotel.[15]",
+        "Working back from twelve points on the building gives one plausible camera position 142.4 meters away to the north-northeast, looking 194.8° true. Then we sampled the modern ground along that line. About a hundred meters in, the ridge gets in the way.[18]",
+        {
+          "type": "ridge"
+        },
+        "At the proposed point, eye height would put the lens about 357 meters above sea level. To see the lower wall at the measured angle, the lens would have to be nearly 365 meters up, roughly nine and a half meters above today’s ground. The original slope could have differed. Changing assumptions about the horizon and copy distortion also moves the camera tens of meters.",
+        {
+          "type": "compare",
+          "size": [
+            1024,
+            713
+          ],
+          "images": [
+            [
+              "ground.png",
+              "Lens at 357 m"
+            ],
+            [
+              "raised.png",
+              "Lens at 366 m"
+            ]
+          ],
+          "hint": "Slide across the ridge to see how much ground falls out of view as the lens rises.",
+          "caption": "Both views are computed from modern bare-earth elevations, without the historical house, railway or trees. The numbers are elevations above sea level."
+        },
+        {
+          "type": "photo",
+          "src": "station.jpg",
+          "alt": "The upper station of the Mount Tom Railway, plate 070363",
+          "caption": "Detroit Publishing, plate 070363. This reverse view shows the gabled upper station on the ridge.",
+          "spots": [
+            [
+              "Near gable",
+              386,
+              382,
+              273,
+              "One of the two roof points projected back from this photograph."
+            ],
+            [
+              "Roof ridge",
+              450,
+              365,
+              285,
+              "The ridge is partly lost against the trees. Its modeled position is sensitive to the assumed viewpoint."
+            ]
+          ]
+        },
+        "There was a tall structure in roughly the right place. Projecting the upper station roof back from this reverse view put one of the roof points within 3.2 meters horizontally of our model camera. It’s a tempting result. Move the assumed reverse viewpoint just four meters and the projected near gable moves about eight. We have no record of a photographer working on that roof.[7][19]"
+      ]
+    }
+  ],
+  "conclusions": [
+    [
+      "The building · very high confidence",
+      "We propose the second Mount Tom Summit House, Holyoke, Massachusetts, seen from the north. The named cards and other camera angles support the same identification."
+    ],
+    [
+      "Shared photographic source · high confidence",
+      "The railing, windows and trees agree unusually closely. The changes to the people and chimney leave the exact copying history unresolved."
+    ],
+    [
+      "Station roof · speculative",
+      "An elevated view is plausible. A survey of the original track grade or a photograph of the camera setup could distinguish it from other possible viewpoints."
+    ]
+  ],
+  "updates": [
+    [
+      "2026-12-12",
+      "Submitted the identification and received an automated acknowledgment. Repeated the three image alignments and terrain calculation. Corrected the reading of the NYPL date before publication."
+    ]
+  ],
+  "credits": "Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection. The Library notes no known publication restrictions.[1][23] Postcard 9868 comes from The Miriam and Ira D. Wallach Division of Art, Prints and Photographs, Photography Collection, The New York Public Library, image 68559.[3][4] The card, railway illustration and named detail plates are public domain in the United States.[20][21][22] The Wistariahurst card is linked for comparison. See the report for the source files and the 1942 foundation measurement.[15]",
+  "published": "2026-12-12",
+  "cover": "cover.webp",
+  "sources": "sources.json",
+  "downloads": [
+    [
+      "report.pdf",
+      "Print report"
+    ],
+    [
+      "report.txt",
+      "Text edition"
+    ],
+    [
+      "evidence.zip",
+      "Replication files"
+    ]
+  ]
+}

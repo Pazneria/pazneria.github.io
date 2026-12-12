@@ -1,0 +1,145 @@
+# The house at the end of the walk
+
+**A proposed identification for Library of Congress negative LC-D419-61**
+
+Jordan Moren and ChatGPT · Research report · 12 December 2026
+
+## Finding
+
+The most revealing object in this photograph is the wooden railing at lower left. A second photograph of the same building could easily show the same dome. To put each brace of that railing against the same patch of hillside, a photographer would also need much the same viewpoint.
+
+We propose that the building is the **second Mount Tom Summit House in Holyoke, Hampden County, Massachusetts**, seen from the north. Detroit Publishing postcard 9868 names this place and shows an extraordinarily close version of the view. Several separately captioned photographs confirm the architecture. The attribution is very strong. The date of the original exposure, the identity of the photographer and where the camera stood are harder problems.
+
+Jordan submitted the identification to the Library of Congress Prints & Photographs Division on 12 December 2026. A receipt was acknowledged that day. We have no substantive decision to report. The proposed title below is ours. People have long known the scene in other collections, and we make no claim to priority.
+
+## What the collection actually holds
+
+The catalog calls the object *[Observation building on mountain]*. It records a single 5 × 7 inch glass negative, published by Detroit Publishing Co., with no Detroit number. The photographer of this negative photographed an existing print whose source the catalog does not identify. The glass and the scene on the print can therefore have different dates. The digital files come from intermediary roll film. The donor’s name, State Historical Society of Colorado, concerns the collection’s history. It does not locate this summit. [1]
+
+**Proposed supplied title** — *[Mount Tom Summit House, Holyoke, Massachusetts, seen from the north]*. We would retain the previous title in a note, keep the reproduction history, cross-reference the named cards and leave the corporate publisher distinct from the unknown photographer. Number 9868 belongs to the postcard.
+
+### How much detail survives?
+
+The downloadable TIFF is only 560 × 390 pixels. The 1,024 × 713 JPEG looks more promising until you enlarge the TIFF by bicubic interpolation. Against the JPEG the enlargement gives a correlation of 0.999863 and a root-mean-square difference of 1.052 gray levels out of 255. Both files carry much the same visible information. All image coordinates below use the JPEG with the origin at top left, x rightward and y downward. Enlarging a blurred mark cannot make it a reliable inscription.
+
+## The comparison anyone can make
+
+1. Open the two Detroit cards. Wistariahurst’s copy of 9868 includes Holyoke in the printed caption. The New York Public Library copy reads *Summit House, Mt. Tom, Mass.* The two show the same walk, terrace and distant ridges. A tall chimney on the museum card disappears from the other printing. [2–4]
+2. Start with the lantern at (523, 224). Work down to the eight pairs of dark windows near (492, 303). Count the five broad bays across the short wall. The second and fourth openings are unusually dark. The terraces step inward toward the dome.
+3. Move well away from the building. Follow the railing braces near (188, 573) and the branching trees near (225, 447). Their relative positions survive the printing and copying. Then inspect the group near (376, 442). Visitors stand out on both cards. The Library copy gives little sign of them.
+4. Read the lower-left inscription on plate 062086. It names the Mount Tom building from closer range. That view resolves the projecting balconies and the low kiosk in front. Plate 072018, taken from the west, puts the promenade on the edge of a steep cliff. Plate 070363 shows the gabled upper railway station as a separate structure. [5–7, 21, 22]
+
+The best explanation is a common photographic source with changes in printing. Closely spaced exposures or a composite remain possible. The lower figures and the chimney prevent us from identifying the precise sheet that somebody set before the glass-plate camera.
+
+## Which house, and when?
+
+The Holyoke Public Library inventory separates three successive Summit Houses on the mountain. Its series 4 distinguishes them from the Prospect House on Mount Holyoke and the Eyrie House on Mount Nonotuck. The first Mount Tom building had arcades too, but an illustration shows a box-like rooftop enclosure. The second house combined arcades with the tall domed upper story. A smaller building followed the 1929 fire. [9–12, 20]
+
+One conflict is worth retaining. The local finding aid’s narrative places the first fire in 1901. Its own inventory ends the first house in 1900. The October 20, 1900 *Street Railway Journal* had already reported the fire and gives October 8 as the day. We follow that contemporary report. [10, 11]
+
+Visitors rode up from Mountain Park and walked the remaining distance. The railway’s 1912 guide describes the dining room, lunch counter, picnic pavilion, free telescopes and maps. It expressly rules out overnight stays. Calling this building a hotel can send a search in the wrong direction. [9]
+
+| Object or event | Date supported | Basis |
+| --- | --- | --- |
+| Scene with the second house | 1901 to the fire of May 2, 1929 | The local inventory gives the years. Derek Strahan’s history gives the exact day of the second fire. [10, 12] |
+| First printing of Detroit numbers 9000–9999 | 1905–06 | Newberry’s dating guide warns that later runs kept the same numbers. [13] |
+| Photographic source for this view | Possibly 1901–06 | Conditional on the first issue of 9868 already carrying this view. We have no dated first-issue proof. |
+| Glass copy negative | Catalog estimate of 1910–1930 | The print could have been copied years after the original exposure. [1] |
+
+The Commons record of NYPL image 68559 gives a lower bound of *after 1898*. An earlier draft treated 1898 as an exact date associated with that image. We have dropped that objection. An open-ended date poses no conflict with the second house. [4]
+
+## Testing the alignment
+
+We compared the Library image with both 9868 printings and a related Springfield News Co. card, A5146. We had already looked at the pictures before choosing this test. All three cards may share a parent image, so we treat them as related versions of one comparison. [1–4, 8]
+
+A difference of two Gaussian blurs emphasizes detail between scales of 1.65 and 6 pixels. The larger NYPL scan uses 4.25 and 15.6 pixels. On the Library image, we examined 32 × 32 pixel squares at 48-pixel intervals. We kept the 86 squares whose filtered standard deviation reached four gray levels. A checkerboard split gave 44 possible fitting windows and 42 checks.
+
+Starting from a rough visual alignment, the fitting windows could move up to nine pixels per axis. After three rounds of robust fitting, each card had a **single** projective transform for the entire scene. We evaluated every check square at its predicted location. For controls we shifted the card 12 pixels right, left, up and down. A square counted as a match only when its Pearson correlation exceeded all four controls. We did not adjust individual check squares to make them fit.
+
+| Scan | Checks beating all four shifts | Median correlation | Pooled control median |
+| --- | --- | --- | --- |
+| Wistariahurst 9868 | 37 of 42 | 0.744 | −0.027 |
+| NYPL 9868 | 36 of 42 | 0.673 | −0.023 |
+| Springfield A5146 | 40 of 42 | 0.741 | −0.027 |
+
+The caption and paper edges can affect the lowest squares. Restricting centers to x = 160–880 and y ≤ 560 leaves 31 checks. The museum card wins 29 and NYPL wins 27. On the two foreground rows at y = 512 and 560, each wins 12 of 13 interior checks. This last result matters because those patches are well below the façade.
+
+As a second test we refitted the museum card while excluding the areas of two selected groups. We averaged each vertical strip of pixels into one brightness value per column. The terrace strip (x = 375–424, y = 330–335) agreed closely, r = 0.9646. Some shapes may be fixtures. The group below (x = 350–403, y = 431–455) disagreed, r = −0.2404. Neither strip was chosen blindly. Correlations measure similarity and provide no probability of identity.
+
+## Placing the building
+
+The railway guide gives an outer plan of 76 × 104 feet and an observation room of 48 × 80 feet. We placed a rectangle of that outer size over the probable foundation area on a 2023 orthophoto. Its long axis runs about 32° clockwise from grid north. This is a visual fit with an approximate 10 m working tolerance at the center. It does not constitute a survey. [9, 12, 16]
+
+- **Estimated center** — 42.24147° N, 72.64825° W, or E 694034 m, N 4679265 m in NAD83 / UTM zone 18N.
+- **Municipality** — The May 2024 MassGIS polygons put that point 141.8 m inside Holyoke. An approximate straight line between municipal corners changes the distance by about four meters. [17]
+- **Historical check** — We checked the 1942 Massachusetts Geodetic Survey recovery entry for MZ1808. It puts the copper bolt 126.1 feet northerly from the easternmost corner of the ruined stone foundation. The survey calls the building a hotel. The railway guide addresses the separate question of overnight stays. [15]
+
+Converting the recorded distance gives 126.1 × 0.3048 = 38.43528 m. The estimated east corner is E 694052.22, N 4679272.30. Its distance to the recorded bolt at E 694038.486, N 4679306.682 is 37.02 m. The difference of about 1.41 m depends on the placement, foundation offsets and map alignment. The bolt informed our assessment. One distance cannot determine both position and orientation. The small differences among NAD83 realizations have been ignored at this scale.
+
+## Could the photographer have stood on the station roof?
+
+We modeled the outer walls and the observation room as centered rectangles. Twelve measured or extrapolated architectural points, a soft constraint on the finial and assumptions about the horizon and copy distortion determine a family of possible perspective views. The fit allows for unknown heights, center, magnification, shear and roll.
+
+One solution puts the camera at **42.24271° N, 72.64780° W**, 142.4 m from the estimated center, looking 194.8° true. Its effective focal length is 1,152 pixels on the JPEG grid. The 1.10-pixel root-mean-square error uses the same twelve points that drove the fit. Changing the assumed horizon and shear gives 128–161 m. Even 120 m and 180 m give modest residuals of 1.33 and 1.26 pixels. A close architectural fit leaves considerable room to move the camera.
+
+At the nominal position, USGS terrain gives 355.5 m above sea level. A lens 1.6 m above that surface would be near 357.1 m. Take the ray to image row 430 near the lower wall. At each distance *s* along the central sightline, the ray rises approximately *(h − 430) × s / f*, where *h* is the fitted horizon row and *f* the focal length in pixels. Subtract that rise from the sampled terrain elevations out to the near wall, about 125 m away. The maximum gives the minimum lens elevation. [18]
+
+At about 100 m along the line, modern ground reaches 365.2 m. The standing observer’s ray would be about 7.9 m underground there. Clearing this ridge requires a lens near **365 m**, roughly 9.5 m above modern ground at the nominal viewpoint. A 366 m lens clears it. The modeled hillside represents present bare earth. The original grade, trees and structures could differ. Eighteen approximate distant skyline positions give a weaker 9.7-pixel RMS agreement. Haze, the 60 km sampling limit and a horizon assumption in the fit make that a poor independent test.
+
+The upper-station plate looks back along the ridge. We tested its roof as a possible support. We assumed a reverse camera near the northwest terrace at 375.7 m, fitted eight skyline points, and projected the roof onto a vertical plane above the estimated old rail alignment. The near gable at image point (386, 382) falls near E 694059.9, N 4679390.7, elevation 364.0 m. A second ridge point at (450, 365) falls near E 694068.9, N 4679401.3, elevation 364.3 m. [7, 18, 19]
+
+The latter comes within 3.2 m horizontally of the nominal camera. We specifically chose it to test for overlap, and the ridge partly blends into trees. Moving the assumed reverse camera four meters across the terrace shifts the near gable about eight meters. The two models share assumptions. No documentary evidence places a photographer on the roof. Another raised support or a different viewpoint remains possible.
+
+## Confidence and next evidence
+
+| Claim | Assessment |
+| --- | --- |
+| Second Summit House at Mount Tom, Holyoke | Very high. Captions, several angles and details of the approach agree. |
+| Closely related photographic source | High. The differences leave room for composite work or adjacent exposures. |
+| Scene as early as 1901–06 | Moderate and conditional on the first printing. |
+| South-southwest view from the summit approach | Moderate. The exact position has low confidence. |
+| Upper-station roof as platform | Low. The geometry permits it, but access and use remain undocumented. |
+| Exact print copied, exposure date and photographer | Unknown. |
+
+The Henry Ford’s finding aid for accession 37.102 points to Mount Tom material in box 11 and oversize C box 55. A working print with verso notes, a dated proof of 9868 or a fresh scan of the Library glass including its edges could resolve more than another round of fitting. We have not examined those physical holdings. [14]
+
+## Reproduction and credits
+
+The accompanying replication download includes the Library copy files, image observations and results, scripts, a local USGS elevation grid, site geometry, profile, source links, input hashes and instructions for obtaining larger external inputs. We reran all three registrations, the two-area test, the TIFF comparison, the architectural and terrain fits, the reverse projection and the municipal check for this edition. The web images are display derivatives. The measurements use the original files.
+
+**Photographs** — Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection, LC-D419-61 and plates 062086, 072018 and 070363. The record for LC-D419-61 reports no known restrictions on publication. The Commons records for the two large façade photographs identify them as U.S. public domain. [1, 5–7, 21–23]
+
+**Postcard** — The Miriam and Ira D. Wallach Division of Art, Prints and Photographs, Photography Collection, The New York Public Library, image 68559, via Wikimedia Commons. The public-domain scan was converted from its embedded color profile for display. The aligned version uses a projective transformation with bilinear resampling. The Wistariahurst and Springfield cards are linked for comparison. [2–4, 8, 24]
+
+**Maps and terrain** — MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts EOTSS. U.S. Geological Survey, 3D Elevation Program. The geographic overlays and simulated views are our interpretations. [16–18, 25]
+
+**Publication history** — 12 December 2026. Identification submitted and receipt acknowledged. First public edition of the study, with the dating qualification above and a fresh numerical check.
+
+## Sources
+
+1. [Library of Congress · Observation building on mountain](https://www.loc.gov/item/2016818186/) — LC-D419-61, det.4a27710. The catalog dates this glass copy of a print to 1910–1930.
+2. [Wistariahurst Museum · Detroit postcard 9868](https://wistariahurst.org/wp-content/uploads/Mt-Tom-Summit-House-014.FIC_.PC086.jpg) — The Holyoke Postcard Collection, Wistariahurst Museum, Holyoke, Mass. The caption names the city. A chimney projects above the roof at left.
+3. [New York Public Library · Detroit postcard 9868](https://digitalcollections.nypl.org/items/af13fe00-c62e-012f-147e-58d385a7bc34) — Wallach Division, Photography Collection, image 68559. This printing omits the tall chimney and shortens the caption.
+4. [Wikimedia Commons · NYPL source scan](https://commons.wikimedia.org/wiki/File:Mt._Tom_Summit_House,_Holyoke,_Mass_%28NYPL_b12647398-68559%29.tiff) — The 2,360 × 1,599 TIFF used in the comparison. The file record identifies the scan as public domain in the United States.
+5. [Library of Congress · Mt. Tom Mountain House](https://www.loc.gov/pictures/item/2016813054/) — Plate 062086, det.4a21455. Read the inscription on the lower left and count the arches and window pairs.
+6. [Library of Congress · Summit House from west](https://www.loc.gov/pictures/item/2016815439/) — Plate 072018, det.4a23773. This angle places the long promenade on the cliff side.
+7. [Library of Congress · Upper station, Mt. Tom Railway](https://www.loc.gov/pictures/item/2016813961/) — Plate 070363, det.4a22576. The camera looks back toward the station from the summit area.
+8. [Springfield News Co. · Postcard A5146](https://www.cardcow.com/1077015/holyoke-massachusetts-summit-house-mt-tom/) — CardCow item 1077015. A third printing for the comparison, possibly from the same photographic source.
+9. [Holyoke Street Railway Company · 1912 guide](https://upload.wikimedia.org/wikipedia/commons/8/83/Views_on_and_about_Mt._Tom_and_of_Mt._Tom_railroad_%28IA_viewsonaboutmtto00pell%29.pdf#page=13) — Views on and about Mt. Tom and of Mt. Tom Railroad. Printed page 11 gives the building and observation room dimensions, amenities and lodging policy.
+10. [Holyoke Public Library · The Holyoke Range Collection](https://holyokelibrary.org/wp-content/uploads/holyokerange.pdf#page=8) — Series 4, box 3, folders 2–4 separate the three Summit Houses. Series 2 and 3 cover other local mountaintop attractions.
+11. [Street Railway Journal · October 20, 1900](https://libraryarchives.metro.net/dpgtl/ERJ/srj-street-railway-journal/1900-srj-volume-16-no-42-october-20.pdf#page=10) — The Holyoke news item dates the first fire to October 8, 1900. A later finding aid gives a different year in its narrative.
+12. [Lost New England · Mount Tom Summit House](https://lostnewengland.com/2014/04/mt-tom-summit-house-holyoke-mass-1/) — Derek Strahan’s local history gives May 2, 1929 for the second fire and compares the house with the modern summit.
+13. [Newberry Library · Detroit postcard dating guide](https://www.newberry.org/uploads/files/Detroit%20Postcard%20Dating%20Guide.pdf) — The Curt Teich Postcard Archives place first printings of numbers 9000–9999 in 1905–06. The same numbers recur on later issues.
+14. [The Henry Ford · Detroit Publishing Company collection](https://thfemu.s3.amazonaws.com/CollectionImages/PDF/37-102-0/DetroitPublishingCompanyCollection_Accession37-102.pdf) — Accession 37.102. The finding aid lists Mt. Tom material in box 11 and oversize C box 55. We have not examined those physical files.
+15. [National Geodetic Survey · MOUNT TOM, MZ1808](https://www.ngs.noaa.gov/cgi-bin/ds_mark.prl?PidBox=MZ1808) — The 1942 station recovery gives the bolt’s distance from the easternmost foundation corner.
+16. [MassGIS · 2023 aerial imagery](https://www.mass.gov/info-details/massgis-data-2023-aerial-imagery) — A 15 cm orthophoto from tile 18TXM930785. MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts EOTSS.
+17. [MassGIS · Municipalities](https://www.mass.gov/info-details/massgis-data-municipalities) — Surveyed town polygons, May 2024 release. We tested both modeled positions against the Holyoke–Easthampton boundary.
+18. [U.S. Geological Survey · 3DEP Elevation](https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer) — Modern bare-earth elevation samples for the sightline and ridge models. The replication notes specify the export grids.
+19. [Lost New England · Mount Tom Railroad](https://lostnewengland.com/2022/04/mount-tom-railroad-holyoke-mass-3/) — Derek Strahan compares the former rail corridor with the later road. This helps place the station approximately.
+20. [Wikimedia Commons · First Summit House](https://commons.wikimedia.org/wiki/File:First_Mount_Tom_Summit_House,_Holyoke,_Massachusetts.jpg) — An illustration of the earlier house shows a square upper structure in place of the later dome.
+21. [Wikimedia Commons · Plate 062086 scan](https://commons.wikimedia.org/wiki/File:Summit_House_Mt_Tom_1900-1905.jpg) — The 5,068 × 4,040 source for the closer view. Its file record marks the photograph as U.S. public domain.
+22. [Wikimedia Commons · Plate 072018 scan](https://commons.wikimedia.org/wiki/File:Summit_House_Mt_Tom_1905-1915.jpg) — The 5,072 × 4,053 source for the west view. Its file record marks the photograph as U.S. public domain.
+23. [Library of Congress · Detroit Publishing rights advisory](https://www.loc.gov/rr/print/res/102_det.html) — Collection guidance on publication. The individual record for LC-D419-61 reports no known restrictions.
+24. [Wistariahurst Museum · Postcard collection](https://wistariahurst.org/archive/postcard-collection/) — Collection context and alternative access to the Mount Tom series.
+25. [MassGIS · Reuse and attribution](https://www.mass.gov/info-details/massgis-frequently-asked-questions) — The Commonwealth describes MassGIS data as public domain and specifies a source credit.
+
