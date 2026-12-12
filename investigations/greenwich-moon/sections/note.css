@@ -1,0 +1,111 @@
+.research-note .breadcrumbs{margin-top:2.1rem}
+.note-head{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:2rem;padding:3rem 0 2.2rem}
+.note-head h1{font-size:clamp(3.25rem,5.7vw,6.8rem);margin:.7rem 0 1rem;text-wrap:balance}
+.note-head p{font-size:clamp(1.07rem,1.4vw,1.3rem);line-height:1.5;color:#d6d7d5;max-width:55ch}
+.note-head .authors{margin-top:1.1rem}
+.note-action{display:flex;flex-direction:column;gap:1.1rem;align-items:center;padding-bottom:.35rem}
+.note-action a{font-size:1rem;font-weight:600}
+.note-action .play-note{display:flex;gap:1.3rem;align-items:center;padding:1.15rem 1.4rem;background:#ff9f6b;color:#221c18;border-radius:4px}
+.play-note:hover{background:#ffbd9b}
+.note-action a+a:hover,.lunar-pair a:hover{text-decoration:underline;text-underline-offset:.23em}
+.lunar-plate{margin-block:0 3.3rem}
+.lunar-pair,.lunar-pair>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.lunar-pair{background:#06090c;border-block:1px solid #ffffff36}
+.lunar-pair>div{align-items:center;gap:7%;padding:6% 6% 6% 4%}
+.lunar-pair>div+div{border-left:1px solid #ffffff36}
+.lunar-pair img{width:100%;height:auto;mix-blend-mode:screen}
+.lunar-pair a,.lunar-story aside b,.duration figcaption,.lunar-table caption,.lunar-review strong{font:600 .77rem/1.5 var(--mono);text-transform:uppercase;letter-spacing:.085em}
+.lunar-pair a{color:#ffac80}
+.lunar-pair h2{font-size:clamp(1.9rem,2.6vw,3.5rem);margin:.55rem 0 .35rem}
+.lunar-pair time,.lunar-pair dl{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.lunar-pair time{font-size:1.15rem;color:#dadbd9}
+.lunar-pair dl{margin-top:1.3rem;border-top:1px solid var(--edge);padding-top:.75rem;display:grid;grid-template-columns:auto auto;gap:.36rem;font-size:clamp(.8rem,1vw,.98rem);line-height:1.5}
+.lunar-pair dt{color:#b4bebf}
+.lunar-pair dd{text-align:right;margin:0}
+.lunar-pair dd:last-child{color:#ffac80}
+.lunar-plate figcaption{font-size:.94rem;color:#c0c4c3;line-height:1.55;margin-top:1rem;max-width:80ch}
+.lunar-plate figcaption a{color:#ffac80;text-decoration:underline;text-underline-offset:.19em}
+.lunar-story{display:grid;grid-template-columns:24% minmax(0,1fr);gap:6%;padding-block:clamp(3.25rem,6vw,6rem)}
+.lunar-story>div{max-width:49rem}
+.lunar-story aside{position:sticky;top:2rem;align-self:start;display:grid;gap:.97rem;line-height:1.4}
+.lunar-story aside b{color:var(--rust);margin-bottom:.4rem}
+.lunar-story aside a{font-size:1rem}
+.lunar-story aside a:hover{color:var(--rust)}
+.lunar-story .chapter a,.note-files>a{text-decoration:underline;text-underline-offset:.19em;text-decoration-thickness:1px;color:var(--rust)}
+.lunar-story .chapter a:hover,.note-files>a:hover{color:#201f1e}
+.lunar-story .chapter>p{max-width:100%}
+.duration{background:#17272d;color:#f8f3e6;padding:clamp(1.12rem,3vw,2rem);border-radius:3px;font-variant-numeric:tabular-nums}
+.duration figcaption{color:#ffc69e}
+.times,.span-line{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem}
+.times{margin-block:1.35rem 1.6rem;border-bottom:1px solid #fff4;padding-bottom:1.3rem;color:#ccd4d3}
+.times div+div{text-align:right}
+.times strong{display:block;font:400 clamp(1.48rem,3.25vw,2.5rem)/1.1 var(--mono);color:white;margin-top:.3rem}
+.span-line{margin-top:1rem;flex-wrap:wrap}
+.span-line strong{font:600 1rem/1.45 var(--mono)}
+.span-line i{flex-basis:100%;height:.52rem;background:#ffffff1c}
+.span-line i:before{content:"";display:block;height:100%;width:calc(98 / 134.27 * 100%);background:#ffb488}
+.span-line+.span-line i:before{width:calc(98.19 / 134.27 * 100%);background:#9edcd5}
+.span-line:last-child i:before{width:100%;background:#c8cad0}
+.lunar-table{margin-block:2rem}
+.lunar-table table{width:100%;border-collapse:collapse;text-align:right;font-size:1rem;line-height:1.42;margin-bottom:1rem;font-variant-numeric:tabular-nums}
+.lunar-table caption{text-align:left;color:var(--rust);margin-bottom:.75rem}
+.lunar-table tr{border-bottom:1px solid #1d242734}
+.lunar-table th:first-child{text-align:left}
+.lunar-table td,.lunar-table th{padding:1rem .7rem}
+.lunar-table tbody th{font-weight:500}
+.lunar-table thead{color:#fff;background:#17272d}
+.lunar-table tbody tr:first-child{background:#dce8df}
+.lunar-table a{font-weight:600}
+.lunar-detail{border-top:1px solid #1d24273d;padding-block:.95rem;line-height:1.6}
+.lunar-detail:last-child{border-bottom:1px solid #1d24273d}
+.lunar-detail summary{cursor:pointer;font-size:1.08rem;font-weight:600}
+.lunar-detail p{font-size:1.07rem;margin-top:.85rem}
+.lunar-story .chapter :is(.lunar-review,.lunar-credit){font:400 1rem/1.6 DM,Arial,sans-serif}
+.lunar-review{border-left:3px solid var(--rust);padding-left:1.2rem}
+.lunar-review strong{display:block;margin-bottom:.4rem;color:var(--rust)}
+.lunar-story .chapter .lunar-credit{color:#595955;font-size:.92rem}
+.note-files{border-top:1px solid #1d242751;padding-block:3.4rem 4.7rem;scroll-margin-top:1rem}
+.note-files h2{font-size:clamp(2.85rem,4.25vw,4.6rem);margin-bottom:1.2rem}
+.note-files p{max-width:75ch;line-height:1.65;font-size:1.06rem}
+.note-files .downloads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));line-height:1.4}
+@media(max-width:1100px){
+  .lunar-pair>div{grid-template-columns:38% minmax(0,1fr);gap:5%}
+  .lunar-pair h2{font-size:1.85rem}
+  .note-files .downloads{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:900px){
+  .lunar-story aside{display:none}
+  .lunar-story{display:block}
+  .lunar-story>div{margin:auto}
+  .lunar-pair>div{grid-template-columns:100%;justify-items:center;gap:1.2rem;padding:8%}
+  .lunar-pair>div>div{width:100%}
+  .lunar-pair img{width:min(100%,220px)}
+  .lunar-pair dl{margin-top:.7rem}
+}
+@media(max-width:740px){
+  .note-head{display:block;padding:2rem 0 1.65rem}
+  .note-head h1{font-size:clamp(2.85rem,10vw,4.3rem)}
+  .note-action{flex-direction:row;flex-wrap:wrap;gap:.95rem;margin-top:1.65rem}
+  .note-action .play-note{padding:.95rem 1rem;gap:.55rem}
+  .note-action a{font-size:.95rem}
+  .note-files .downloads{grid-template-columns:1fr}
+}
+@media(max-width:580px){
+  .lunar-pair{display:block}
+  .lunar-pair>div{grid-template-columns:36% minmax(0,1fr);gap:5%;padding:1.35rem .25rem}
+  .lunar-pair>div+div{border-left:none;border-top:1px solid #ffffff36}
+  .lunar-pair h2{font-size:clamp(1.47rem,6.15vw,2rem);margin:.35rem 0}
+  .lunar-pair a{font-size:.69rem}
+  .lunar-pair dl{font-size:.75rem;gap:.15rem;letter-spacing:-.02em}
+  .lunar-pair time{font-size:1rem}
+  .lunar-table table{font-size:.9rem}
+  .lunar-table td,.lunar-table th{padding:.75rem .4rem}
+  .times,.span-line,.span-line strong{font-size:.9rem}
+  .duration figcaption,.lunar-table caption{font-size:.72rem;letter-spacing:.045em}
+}
+@media print{
+  .note-action,.lunar-story aside{display:none}
+  .lunar-story{display:block}
+  .lunar-pair,.duration{print-color-adjust:exact}
+  figure,.lunar-table{break-inside:avoid}
+}
