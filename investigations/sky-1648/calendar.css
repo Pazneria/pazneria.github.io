@@ -1,0 +1,85 @@
+.sky-calendar .sky-panel {
+  padding: clamp(1rem, 2.5vw, 2rem);
+  background: #152635;
+  color: #f7f4ec;
+  font-variant-numeric: tabular-nums;
+  container-type: inline-size;
+}
+.sky-calendar [hidden] { display: none }
+.sky-calendar h3 { font: 400 clamp(2rem,3.4vw,3rem)/1.08 var(--display) }
+.sky-calendar p, .sky-calendar dd, .sky-calendar [data-reading] {
+  color: #d0dde4;
+  line-height: 1.5;
+  margin-top: .5rem;
+}
+.sky-calendar dl > div {
+  border-top: 1px solid #ffffff40;
+  padding-top: .75rem;
+  margin-top: .75rem;
+}
+.sky-calendar .sky-years, .sky-calendar .sky-days {
+  display: grid;
+  gap: .38rem;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  margin-top: 1.2rem;
+}
+.sky-calendar .sky-days { grid-template-columns: repeat(5,minmax(0,1fr)); margin: 0 }
+.sky-calendar button {
+  font: 600 1.05rem/1.3 DM,Arial,sans-serif;
+  color: inherit;
+  padding: .65rem .1rem;
+  border-radius: 3px;
+  border: 1px solid #8295a0;
+  background: #203749;
+}
+.sky-calendar button span {
+  color: #d0dde4;
+  display: block;
+  font-size: .83rem;
+  font-weight: 400;
+  margin-top: .2rem;
+}
+.sky-calendar .sky-gap {
+  border: 2px dashed #ffb389;
+  background: transparent;
+  color: #ffc4a4;
+}
+.sky-calendar button[aria-pressed=true]:not(.sky-gap) {
+  background: #ffb389;
+  border-color: #ffb389;
+  color: #17202a;
+}
+.sky-calendar .sky-gap[aria-pressed=true] { background: #5a3327 }
+.sky-calendar button[aria-pressed=true] span { color: inherit; font-weight: 600 }
+.sky-calendar button:hover { border-color: white }
+.sky-calendar button:focus-visible { outline: 3px solid white; outline-offset: 2px }
+.sky-calendar .sky-interval {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .7rem;
+  justify-content: space-between;
+  font-size: .92rem;
+  padding-block: 1.45rem .75rem;
+}
+.sky-calendar .sky-interval strong { color: #ffb389 }
+.sky-calendar .sky-answer {
+  margin-top: 1.2rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid #ffffff40;
+  min-height: 7.4rem;
+}
+.sky-calendar .sky-answer strong { font-size: 1.15rem; color: #ffb389 }
+.sky-calendar [data-reading] { display: block }
+@container (max-width: 410px) {
+  .sky-calendar .sky-years, .sky-calendar .sky-days { gap: .25rem }
+  .sky-calendar .sky-years button { font-size: .95rem; padding-inline: .15rem }
+  .sky-calendar button span { font-size: .74rem }
+  .sky-calendar .sky-interval { font-size: .82rem }
+  .sky-calendar .sky-answer { min-height: 9rem }
+  .sky-calendar [data-reading] { font-size: .92rem }
+}
+@media print {
+  .sky-calendar .sky-live { display: none }
+  .sky-calendar .sky-static[hidden] { display: block }
+  .sky-calendar .sky-panel, .sky-calendar p, .sky-calendar dd { color: black; background: white }
+}

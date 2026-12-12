@@ -6,7 +6,7 @@ This archive is part of Pazneria’s static site. No database, package installat
 
 ## Editorial workflow
 
-A contributor prepares one directory. The editor builds the finished publication. Use the latest main branch and agree on a permanent slug and an unused case number before parallel work. The names open and resolved are reserved. The editor has reserved 005 (sky-1648) and 006 (cyrillids-1913) for the next two articles. Check the repository and open pull requests for assignments before allocating any more.
+A contributor prepares one directory. The editor builds the finished publication. Check the latest main branch and open pull requests for existing assignments, then agree on a permanent slug and an unused case number before parallel work. The names open and resolved are reserved.
 
 **Parallel contributors.** Work on a separate branch for each case. Build and test locally. Stage only that case’s source directory and public assets. Leave out index.html, start/index.html, question.txt, neighboring pages, the global search index and any shared edits. Include all ungenerated case files. Open one source-only draft pull request to main and leave it for review. Never merge a source-only contribution directly to main. The editor can take the two directories from their pinned commits, build once on current main and open one integration PR with sources and generated pages. Review the contributing work before building. Check that every source path and byte made it into the integration. After publication, close the superseded draft PRs with a reference to the integration, if authorized. This route avoids conflicting generated files even when both authors finish together.
 
