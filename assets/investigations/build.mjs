@@ -54,7 +54,7 @@ function frontispiece(){
  <div class="authors">By ${esc(by)}</div></div></div></section>`;
 }
 function card(c,i){
- return `<article class="file-card" data-finding="${esc(c.finding)}" data-review="${esc(c.review)}" data-topic="${esc(c.subject)}" data-search="${esc(c.title+' '+c.descriptionIndex+' '+c.id)}">
+ return `<article class="file-card" data-finding="${esc(c.finding)}" data-review="${esc(c.review)}" data-topic="${esc(c.subject)}" data-search="${esc(c.title+' '+c.descriptionIndex+' Nº '+num(c.id))}">
  <a href="${c.href}"><div class="file-art"><img src="${c.image}" alt="${esc(c.coverAlt||'')}" loading="${i<3?'eager':'lazy'}">
  <span class="number">Nº ${num(c.id)}</span></div>
  <div class="topic">${esc(c.subject)} <span>/</span> ${esc(c.period)}</div>
@@ -149,10 +149,10 @@ function article(c,next){
  <div class="glass-notes"><div class="glass-points"></div><p role="status"></p></div>
  <div class="glass-bottom"><button data-op="out" aria-label="Zoom out">−</button><output></output><button data-op="in" aria-label="Zoom in">+</button><button data-op="fit">Fit</button><button data-op="pixels">1:1</button></div></dialog>`;
 }
-export function buildInvestigations(emit){
+export function buildInvestigations(emit, versioned){
  const cases = entries();
  const head = modules => `<link rel="preload" href="/assets/fonts/instrument-serif-regular.woff2" as="font" type="font/woff2" crossorigin>`+
-   ['archive',...modules].map(m=>`<link rel="stylesheet" href="${assets}${m}.css"><script type="module" src="${assets}${m}.js"></script>`).join('')+
+   ['archive',...modules].map(m=>`<link rel="stylesheet" href="${versioned(assets+m+'.css')}"><script type="module" src="${versioned(assets+m+'.js')}"></script>`).join('')+
    '<noscript><style>.pair>div:first-child{display:none}.pair>div+div{clip-path:none!important}</style></noscript>';
  emit(root,'investigations','Investigations',archive(cases),{description:'Historical investigations by Jordan Moren and ChatGPT. Inspect the original records, compare maps and reproduce the findings.',image:assets+'skyline.webp',head:head([])});
  cases.forEach((c,i)=>{

@@ -1,8 +1,18 @@
 import {mkdirSync,writeFileSync,readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
 import {projects,categories,features,thumb} from './projects.js';
 import {sprite,icon} from './icons.js';
 import {buildInvestigations} from './assets/investigations/build.mjs';
 const books=JSON.parse(readFileSync('editions.json','utf8'));
+// Bind rendered layouts to their styles even when a returning visitor has an older cached page.
+const versions = new Map();
+function versioned(path){
+ if(!versions.has(path)){
+   const src=readFileSync('.'+path,'utf8').replaceAll('\r\n','\n');
+   versions.set(path,createHash('sha256').update(src).digest('hex').slice(0,10));
+ }
+ return path+'?v='+versions.get(path);
+}
 const pages = [...Object.keys(categories), 'scenes'];
 const url = id => categories[id][1];
 const label = id => categories[id][0];
@@ -102,7 +112,7 @@ function emit(route,page,title,body,meta={}){
 <meta property="og:title" content="${escape(fullTitle)}"><meta property="og:description" content="${desc}"><meta property="og:image" content="https://pazneria.github.io${meta.image||'/assets/art/station.webp'}">
 <link rel="icon" href="/assets/images/pazneria.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/discover.css"><link rel="stylesheet" href="/assets/css/views.css">
+<link rel="stylesheet" href="/assets/css/discover.css"><link rel="stylesheet" href="${versioned('/assets/css/views.css')}">
 <script type="module" src="/assets/js/discover.js?v=archive"></script>${meta.head||''}
 ${page==='scenes'?'<script type="module" src="/assets/js/scenes.js"></script>':''}
 <noscript><style>.display,.more,.save,.find,.rail,.saved,#notice{display:none!important}</style></noscript>
@@ -114,7 +124,7 @@ ${dialogs}</body></html>`);
 }
 for(const page of pages) emit(page==='scenes'?'/scenes/':url(page),page,page==='scenes'?'Walkable Worlds':label(page),page==='scenes'?scenes():page==='reading'?shelf():(page==='home'?showcase():'')+directory(page));
 for(const b of books)emit('/reading/'+b.id+'/','reading',b.title,reader(b));
-buildInvestigations(emit);
+buildInvestigations(emit,versioned);
 writeFileSync('assets/js/books.js','export default '+JSON.stringify(books.map(b=>({id:b.id,title:b.title,description:b.subtitle,href:'/reading/'+b.id+'/'})))+';\n');
 
 
