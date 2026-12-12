@@ -1,0 +1,161 @@
+PAZNERIA    /    HISTORICAL ASTRONOMY    /    CASE 005    /    EDITION 01
+
+The missing thirtieth day
+
+Jordan Moren & ChatGPT     /     12 December 2026
+
+Did an intense geomagnetic storm strike Earth on 24 January 1648? A Korean report of a black spot on the Sun and a Chinese account of white light seemed to put the two events eight days apart. [1]
+
+OPEN QUESTION    /    NOT SUBMITTED
+
+The Korean date holds. The Chinese account puts the light on the thirtieth day of a month that ended on day 29. We would set the pair aside in counts that require secure dates. Whether a storm struck that night remains open.
+
+The case for eight days
+
+Willis and colleagues looked for auroras from eight days before a solar sighting to fifteen days after it. For 16 January that means 8 to 31 January. Their example puts an eruption on the 23rd and allows a day for material from the Sun to reach Earth. [1]
+
+What the observers recorded
+
+In year 25 of King Injo, month XII, day 22, Korean annals record Venus and a black spot in the Sun. The day name 戊子, position 25 in the 60-day cycle, agrees with 16 January 1648. The entry cannot tell us when the spot crossed the middle of the solar disk. [2]
+
+Why one date matters
+
+This was the only candidate in the 2005 paper’s table during the Maunder Minimum (1645-1715), when observers recorded few sunspots. Setting row 25 aside changes the sample as follows. [1]
+
+Table 1, Willis et al.  |  Published  |  Without row 25
+Pairs of reports  |  25  |  24
+Distinct storm candidates  |  19  |  18
+Candidates in 1645-1715  |  1  |  0
+
+Several pairs refer to the same candidate. These counts measure what the table can support. They cannot tell us how often storms actually struck Earth.
+
+Where the light appears in print
+
+In the 1683 Xiao County Gazetteer, open book 5, image 17. Read down each column from right to left. The last column on the right leaf, 8b, mentions famine in the fifth spring of the Shunzhi reign. The account continues across the fold. [3]
+
+FOLIO 9a    /    COLUMNS 6 TO 8    /    OUR TRANSLATION
+
+十二月三｜十日時一更天垂白氣如練四布直披約數十餘｜道寒光下射悸人心目
+
+On the thirtieth day of the twelfth month, during the first watch, white vapour like bleached silk hung from the sky. It spread in all directions, draping straight down in dozens of streaks. A cold light shone down, startling those who saw it.
+
+The bars mark column breaks. Read 三 at the foot of column 6 with 十 atop column 7 to get thirty. The lights follow a tiger report in month XI and precede day 28 of the first month of year 6. The date has no separate year numeral. The surrounding entries place it in year 5.
+
+A second text, perhaps the same night
+
+The Draft History of Qing names Xiao County and repeats the month, day, silk, dozens of streaks and cold light. It leaves out the first watch and the onlookers’ reaction. The passage falls under a heading for Shunzhi 7, whose twelfth month also had just 29 days. The overlap suggests a shared report. We cannot trace the copying or count two independent sightings. [4] [7]
+
+In the longer text, 練 suggests processed silk. We read 四布 as “spread in all directions,” with the last character acting as a verb. That leaves little reason to count four pieces of cloth. Neither text places an observer in Beijing. [3] [4]
+
+How the date became more precise
+
+Publication  |  What appears in the English account
+Yau, 1988 [5]  |  Entry 791 gives January 1648 without a Western day. Entry 795 gives the shorter parallel separately.
+Yau et al., 1995 [6]  |  Entry 790 specifies 24 January and gives China. Entry 794 names Hsiao, an older spelling of Xiao.
+Willis et al., 2005 [1]  |  Appendix T adds Beijing and cites the Draft History, chapter 10. That chapter covers the much later Qianlong reign. [4]
+
+The 1995 catalogue is the earliest source we found for 24 January. How the compilers chose the day remains unclear.
+
+Which winter had a thirtieth day?
+
+The Qing court counted the new year from the first day of the first lunar month. Shunzhi 5 began on 25 January 1648. The day before it belonged to year 4. A repeated fourth month made year 5 thirteen months long, so its twelfth month began in January 1649. Western dates are Gregorian unless marked otherwise. [7] [8]
+
+1. Count from one month opening to the next
+
+Find 朔, the sign for the first day, in the Qing court annals. The two characters before it name the day in a continuous cycle. Number the cycle from 甲子 as 1. Subtract the first position from the next, adding 60 if the count wraps. A lunar month has either 29 or 30 days. [7]
+
+Shunzhi  |  Month XII opens  |  New Year opens  |  Days in XII
+Year 4  |  丁卯 (4)    26 Dec 1647  |  丁酉 (34)    25 Jan 1648  |  34 - 4 = 30
+Year 5  |  辛卯 (28)   13 Jan 1649  |  庚申 (57)   11 Feb 1649  |  57 - 28 = 29
+Year 7  |  庚辰 (17)   23 Dec 1650  |  己酉 (46)   21 Jan 1651  |  46 - 17 = 29
+
+THE DATE AS PRINTED    /    SHUNZHI 5, MONTH XII, DAY 30
+
+Year 5, month XII began on 13 January 1649. Add 28 days to reach day 29 on 10 February. The very next day was already day 1 of year 6. The court day names establish this month length even without a Western calendar.
+
+2. Check the Western dates
+
+Use the Qing rows in Liu’s table. In the row for 1648, “13-13” means 13 January of the following year. For an arithmetic check, take the Julian day number at noon, add 49, divide by 60 and add 1 to the remainder. For 16 January 1648 the number is 2,322,995, giving cycle position 25. For 24 January it is 2,323,003, giving position 33, one day before the new year. [2] [7] [8]
+
+3. Compare the new moons
+
+NASA lists the January 1648 new moon at 18:22 Universal Time on the 24th. Add four minutes per degree east at Beijing’s longitude, 116.4° E. The local mean time falls just after 02:00 on the 25th. That agrees with the court date. Modern calculations can check the timing, while the names and numbering of the months come from the records. [7] [9]
+
+A Julian date would label 24 January as 14 January in this century. Relabelling the same day leaves the length of the Qing month unchanged.
+
+What would have to change?
+
+Assigning the last night of year 4 to the incoming year would explain the published date. It would put the report a year out of order. We found no earlier copy supporting that change. [3] [7]
+
+Proposed reading  |  Gregorian date  |  Days after the spot
+Move the report into year 4, XII/30  |  24 Jan 1648  |  8
+Change month XII to XI, keep day 30  |  12 Jan 1649  |  362
+Read “the thirtieth” as the last night  |  10 Feb 1649  |  391
+Count past the end into year 6, I/1  |  11 Feb 1649  |  392
+Use the last night of year 7, XII/29  |  20 Jan 1651  |  1,100
+Use entry 794, actually year 8, I/30 [6] [8]  |  19 Feb 1651  |  1,130
+
+Only the first date falls inside the published window. The text never says “last night.” Entry 794 gives a Western date a full month after year 7 ended. None of these readings is a demonstrated correction.
+
+An apparent match in Korea
+
+On 12 January 1649 the Korean Royal Secretariat diary describes red vapour like firelight in all directions during the first watch. We noticed this while testing alternative dates. A shared watch cannot identify a common display, and the Chinese month would have to change. The surviving diary has a gap covering both January dates in 1648. [10]
+
+Could the streaks have been auroral?
+
+Possibly. For a sample point near Xiao (34.22° N, 116.79° E), the Moon was about 25° below the horizon at 19:00 local mean time on 24 January 1648. Most month-end choices also put the Moon below the horizon. Change the reading to day 10 instead, 22 January 1649, and it was about 71° up and 65% illuminated. That example tests an assumption. There is no evidence for that edit. [9]
+
+The text gives no precise direction, duration or brightness. No independent sighting or dated solar drawing we found links the lights to the spot. An earlier Xiao entry with a day name or an independent account could settle the date. Storm strength would still be a separate question.
+
+Repeat the checks
+
+Extract the companion archive and run python verify.py with Python 3.9 or later. It compares five tables covering new moons, month lengths, alternative dates, evening skies and counts from Table 1. A successful run checks the arithmetic. It cannot choose a reading.
+
+Sources and locators
+
+The numbered references identify the editions used. Page numbers refer to print unless a scan number is given. The translations are ours. Multiple digital copies of a text count as one witness.
+
+[1] D. M. Willis, G. M. Armstrong, C. E. Ault & F. R. Stephenson (2005). Identification of possible intense historical geomagnetic storms using combined sunspot and auroral observations from East Asia. Annales Geophysicae 23, 945-971. Section 4.2, pp. 951-953 and Appendix T, p. 969.
+Table 1, row 25    https://angeo.copernicus.org/articles/23/945/2005/angeo-23-945-2005.pdf#page=9
+Appendix T    https://angeo.copernicus.org/articles/23/945/2005/angeo-23-945-2005.pdf#page=25
+
+[2] Annals of King Injo, book 48. Injo 25, XII/22, first article. Taebaeksan 46a, reprint vol. 35, p. 315. We used the electronic text. The original leaf remains unchecked.
+National Institute of Korean History    https://sillok.history.go.kr/id/kpa_12512022_001
+Parallel text    https://zh.wikisource.org/wiki/朝鮮王朝實錄/仁祖實錄/二十五年#12月22日
+
+[3] Xu Ai 徐靄, Xiao County Gazetteer (蕭縣志), 1683, juan 5, folios 8b and 9a. National Archives of Japan, 史168-0009, book 5, image 17. On folio 9a locate 悸人心目.
+Archive image    https://www.digital.archives.go.jp/img/4752152#17
+Catalogue    https://www.digital.archives.go.jp/file/en/1073632
+Shidian text    https://www.shidianguji.com/book/NA02802/chapter/1ku4wnz884fm2
+
+[4] Draft History of Qing (清史稿), juan 43, section on white vapours under Shunzhi 7. Find 蕭縣見白氣如練. Compare the opening of juan 10 for the reign covered there.
+Juan 43    https://zh.wikisource.org/wiki/清史稿/卷43
+Juan 10    https://zh.wikisource.org/wiki/清史稿/卷10
+
+[5] K. K. C. Yau (1988). Durham doctoral thesis on early astronomical records. Appendix V, p. 316, entries 791 and 795, scan p. 502.
+Thesis scan    https://etheses.durham.ac.uk/id/eprint/6331/1/6331_3685.PDF#page=502
+Durham University record    https://etheses.durham.ac.uk/id/eprint/6331/
+
+[6] K. K. C. Yau, F. R. Stephenson & D. M. Willis (1995). A Catalogue of Auroral Observations from China, Korea and Japan (193 B.C. - A.D. 1770). RAL-TR-95-073, pp. 78 and 79.
+Entry 790    https://www.ngdc.noaa.gov/stp/space-weather/aurora-airglow/RAL-TR-95-073.pdf#page=88
+Entry 794    https://www.ngdc.noaa.gov/stp/space-weather/aurora-airglow/RAL-TR-95-073.pdf#page=89
+
+[7] Qing Veritable Records, Shizu (世祖章皇帝實錄). For the last month and the following New Year, read juan 35 and 36 for year 4, 41 and 42 for year 5, and 51 and 52 for year 7.
+Juan 35    https://zh.wikisource.org/zh-hant/清實錄/世祖章皇帝實錄/卷三十五
+Juan 36    https://zh.wikisource.org/zh-hant/清實錄/世祖章皇帝實錄/卷三十六
+Juan 41    https://zh.wikisource.org/zh-hant/清實錄/世祖章皇帝實錄/卷四十一
+Juan 42    https://zh.wikisource.org/zh-hant/清實錄/世祖章皇帝實錄/卷四十二
+Juan 51 and 52    https://higrid.net/show/ancient/114-183.html
+
+[8] Y. T. Liu. Qing, Southern Ming and Zheng calendars. Month openings in the Qing rows for 1647 to 1651, including the repeated fourth month of 1648.
+Calendar tables    https://ytliu0.github.io/ChineseCalendar/QingSouthernMingZheng_calendars.html
+Day cycle, equation 1    https://ytliu0.github.io/ChineseCalendar/sexagenary
+
+[9] F. Espenak, NASA Goddard Space Flight Center. Phases of the Moon, 1601-1700, Universal Time. For the calculations see J. Meeus, Astronomical Algorithms, 2nd ed. (1998), chapters 25, 47 and 49.
+Lunar phase table    https://eclipse.gsfc.nasa.gov/phase/phases1601.html
+
+[10] Diary of the Royal Secretariat (承政院日記). Injo 25, XII, book 99, surviving sequence to day 21. Injo 26, XI/30, book 103, first watch. Compare the phrase 四方赤氣如火光.
+Month XII    https://zh.wikisource.org/wiki/承政院日記/仁祖/二十五年/十二月#12月21日
+Month XI, day 30    https://zh.wikisource.org/wiki/承政院日記/仁祖/二十六年/十一月#11月30日
+
+This independent study has not undergone external peer review. No correction has been submitted and no institution has issued a response to this work.

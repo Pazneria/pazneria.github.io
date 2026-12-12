@@ -1,0 +1,339 @@
+{
+  "id": 5,
+  "title": "The missing thirtieth day",
+  "subject": "Historical astronomy",
+  "period": "1648",
+  "published": "2026-12-12",
+  "description": "A black spot on the Sun in Korea. A sky full of white streaks in China. Were the two sightings really eight days apart?",
+  "tags": [
+    "aurora",
+    "sunspot",
+    "geomagnetic storm",
+    "Maunder Minimum",
+    "Xiao County",
+    "Korea",
+    "China",
+    "Shunzhi",
+    "Willis",
+    "Yau",
+    "calendar",
+    "space weather"
+  ],
+  "lead": "At the foot of a column in a Chinese county history, the date runs out of room. Read on at the top of the next column and you get day thirty. The trouble is that the month ended on day twenty-nine.",
+  "finding": "Inconclusive",
+  "outcome": "open",
+  "review": "Not submitted",
+  "institution": "Annales Geophysicae",
+  "notice": "As of 12 December 2026, we have submitted no correction or request for review. No institution has responded to this investigation.",
+  "cover": "cover.webp",
+  "coverAlt": "Detail of the printed columns at the top of leaf 9a, including the continuation of the date and the next year heading.",
+  "original": {
+    "src": "xiao.jpg",
+    "alt": "Two facing pages of the Xiao County Gazetteer. Narrow columns run from right to left. The year begins beside the fold on the right page and the account of the light is on the left.",
+    "caption": "Xiao County Gazetteer, 1683, book 5, leaves 8b–9a. National Archives of Japan Digital Archive, image 17. Complete opening, unmarked.",
+    "source": 3,
+    "spots": [
+      [
+        "Year five",
+        1599,
+        444,
+        800,
+        "Just right of the fold, 五年 begins year five. The entries continue across the fold onto the left page."
+      ],
+      [
+        "Bottom of column six",
+        893,
+        1918,
+        1280,
+        "The last four characters are 十二月三. The ring marks 三, the first half of the number thirty. Continue at the top of the column to the left."
+      ],
+      [
+        "Top of column seven",
+        765,
+        446,
+        995,
+        "Here 十 completes 三十, thirty. 日 means day. The next three characters, 時一更, place the display in the first watch of the night."
+      ],
+      [
+        "White light",
+        768,
+        1114,
+        1100,
+        "Read downward through 白氣如練, white vapour like bleached silk. The description continues at the top of the column to the left."
+      ],
+      [
+        "Year six",
+        525,
+        448,
+        850,
+        "The cold light and the witnesses’ reaction are in column eight. Just to its left, 六年 starts the next year."
+      ]
+    ]
+  },
+  "question": "What evidence is there for the proposed geomagnetic storm of 24 January 1648?",
+  "brief": {
+    "context": "D. M. Willis and colleagues discussed historical observations from East Asia in a 2005 study of intense geomagnetic storms.",
+    "sources": [
+      [
+        "Willis et al. (2005), Appendix T, p. 969, and discussion on p. 958",
+        1
+      ],
+      [
+        "Yau, Stephenson and Willis (1995), entry 790, p. 78",
+        2
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "id": "pair",
+      "heading": "Eight days apart?",
+      "short": "The proposed storm",
+      "blocks": [
+        "The Korean court record for 16 January 1648 is one line long. Venus was visible. There was a black spot in the Sun.[6]",
+        "In a study published in 2005, D. M. Willis and his colleagues paired the spot with a report from China. On 24 January, they wrote, dozens of pale streaks hung in the night sky. If the streaks were an aurora, the two sightings might be traces of the same episode of solar activity.[1]",
+        "The timing mattered. A large spot can mark an active region of the Sun. An eruption there can send material toward Earth and disturb its magnetic field. The authors allowed for a delay between the sighting and an eruption, followed by time for the material to travel. In their example those intervals were seven days and one day.[1]",
+        "This was their only proposed storm in the Maunder Minimum, a period from 1645 to 1715 when observers recorded unusually few sunspots. We wanted to know how firmly the two ends of those eight days were fixed.[1]"
+      ]
+    },
+    {
+      "id": "leaf",
+      "heading": "Reading across the fold",
+      "short": "The printed date",
+      "blocks": [
+        "The Korean date holds up. The annals give day 22 of the twelfth month of King Injo’s 25th year. They also name the day in a repeating cycle of sixty. Both ways of counting lead to 16 January 1648 in the Gregorian calendar. The record gives no position for the spot precise enough to trace an eruption.[6][7][11]",
+        "The Chinese description took us to a local history of Xiao County printed in 1683. Its compiler arranged reports of famines, weather and unusual sights by year. Open the image above at “Year five” and read down the last column on the right page. The year continues on the left page, through a notice for the eleventh month.[3][4]",
+        "Then comes 十二月三 at the bottom of one column and 十日 at the top of the next. Joined together, 三十 means thirty. The next year begins only after the account of the light.[3]",
+        "Here is our reading of the passage. On the thirtieth day of the twelfth month, during the first watch of the night, white vapour like bleached silk hung from the sky. It spread in every direction, falling straight in dozens of streaks. A cold light shone down and startled those who saw it.[3][20]",
+        "We read 四布 as “spread in every direction.” Counting four separate pieces of cloth, as the English catalogue suggests, gives the display a shape the Chinese wording needn’t imply. The passage names no observer, gives no compass bearing and says nothing about how long the light lasted.[2][3]"
+      ]
+    },
+    {
+      "id": "month",
+      "heading": "Count from one new moon to the next",
+      "short": "Test the calendar",
+      "blocks": [
+        "A Qing lunar month had either 29 or 30 days. To tell which, find the first day of that month and the first day of the next. The court annals mark both with 朔. Each has a name in the same sixty-day cycle used in Korea.[7][8][9][10]",
+        "The twelfth month of Shunzhi year 5 opened on 辛卯, number 28. New Year’s Day came on 庚申, number 57. Subtract 28 from 57 and there are 29 days in the month. We can find the problem before we convert a single date to a Western calendar.[9][10]",
+        {
+          "type": "instrument",
+          "name": "calendar"
+        },
+        "The published date fits the previous year exactly. On 24 January 1648 the court was still in year 4. Year 5 began the next morning and included an extra fourth month. By the time its twelfth month arrived, it was 13 January 1649. Day 29 fell on 10 February. The next day belonged to year 6.[7][8][9][10][11]",
+        "An entry about New Year’s Eve could have slipped into the incoming year. That would save the proposed pairing. But the county history never calls this New Year’s Eve, and the entry sits well inside the sequence for year 5. Keeping that year and changing thirty to twenty-nine would instead put the display 391 days after the spot. We found no variant that settles which detail to change.[3][11]",
+        "Calculated new moons agree with the calendar boundaries. They can check the timing of the lunar phases. They cannot tell us where a compiler meant to put this story.[12]"
+      ]
+    },
+    {
+      "id": "trail",
+      "heading": "When did the 24th appear?",
+      "short": "Following the date",
+      "blocks": [
+        "We could trace the Chinese date back further than the exact Western day. The three publications also differ in how precisely they locate the display.",
+        {
+          "type": "timeline",
+          "rows": [
+            [
+              "1988",
+              "K. K. C. Yau’s thesis, entry 791, gives January 1648 and the full Chinese date. The heading leaves the Western day unspecified.[13]"
+            ],
+            [
+              "1995",
+              "Entry 790 in the published catalogue gives 24 January 1648 and retains the same Chinese date. It locates the report only in China.[2]"
+            ],
+            [
+              "2005",
+              "Appendix T gives Beijing and cites the Draft History of Qing with the number 10. Under ordinary chapter numbering, book 10 concerns a different emperor. We found no support here for a Beijing observing site.[1][15]"
+            ]
+          ]
+        },
+        "Book 43 of the Draft History does name Xiao. Its shorter notice has the same month and day, the same comparison to silk, the same dozens of streaks and the same cold light. But the last year heading above it is year 7. That year’s twelfth month also had only 29 days.[14][16]",
+        "The catalogue lists a second sighting at Hsiao, an older spelling of Xiao, as entry 794. Its date, 19 February 1651, was day 30 of the first month of year 8. These may be two versions of a single report. We would keep both texts and flag the possible duplication. The evidence leaves the path between them uncertain.[2][3][14][16]"
+      ]
+    },
+    {
+      "id": "sky",
+      "heading": "A second night of lights",
+      "short": "Other observations",
+      "blocks": [
+        "Change just the month from twelve to eleven and the thirtieth becomes a real date, 12 January 1649. On that very evening the Korean Royal Secretariat recorded red light like fire in every direction, also during the first watch.[11][17]",
+        "That coincidence is tempting. We found it by trying several dates, though, and the Chinese page clearly says twelve. Neither record gives enough detail to show the observers saw the same thing. Choosing the month because it produces a match would make the match circular.[3][17]",
+        "The authors of the 2005 study suggested looking for telescope drawings. One promising lead was a letter from the astronomer Johannes Hevelius dated 21 August 1648. His account of a spotless Sun goes back only to the beginning of May. We found no dated telescopic observation that could settle what was visible in January.[1][18]",
+        "An aurora remains possible. Our calculations put the Moon below the horizon at Xiao at 7 p.m. local mean time on both 24 January 1648 and 10 February 1649. A lunar halo would be hard to explain at that hour. But both dates were picked at the end of a lunar month, when a dark evening is expected. The account supplies neither an exact hour nor a secure night.[3][12]"
+      ]
+    },
+    {
+      "id": "count",
+      "heading": "What changes in the study?",
+      "short": "Counting storms",
+      "blocks": [
+        "The paper accepted a display from eight days before a sunspot report to fifteen days after it. With the published dates, row 25 passes. With the date printed in the Xiao history, there is no valid day to enter in the calculation.[1][3]",
+        "Set just that row aside and leave every other judgment alone. The study’s 25 matches become 24. Several matches refer to the same event, so the count of distinct proposed storms falls from 19 to 18. Within the Maunder Minimum, the study’s one candidate becomes zero.[1]",
+        "That zero describes what survives this particular test. A storm could have occurred on 24 January. We still need evidence that places the Chinese lights on that night before we can use them to support it."
+      ]
+    }
+  ],
+  "conclusions": [
+    [
+      "Calendar conflict · high confidence",
+      "24 January 1648 was the last day of Shunzhi year 4. The date printed under year 5 has no equivalent in the official Qing calendar.[3][7][8][9][10]"
+    ],
+    [
+      "Korean report · high confidence",
+      "The record supports a black spot on 16 January. Its size, position and connection to any later eruption remain uncertain.[6]"
+    ],
+    [
+      "Chinese report · probable relationship",
+      "The long and short accounts share several unusual details. Treat them as possible duplicates until their sources can be separated.[3][14]"
+    ],
+    [
+      "Geomagnetic storm · unresolved",
+      "We would leave this pair out of counts requiring secure dates. Both the night of the display and its physical cause remain open."
+    ]
+  ],
+  "attempts": [
+    {
+      "date": "2026-12-12",
+      "model": "ChatGPT",
+      "summary": "We traced the two observations, read the Xiao printing and checked the court calendars, alternate dates and surviving solar records. The Chinese date and its published Western equivalent conflict. Its actual night remains unknown.",
+      "report": "attempt-01.txt"
+    }
+  ],
+  "actions": [
+    [
+      "Check the text",
+      "An earlier copy of the Xiao account with its surrounding year headings, or a separately dated account of the same display, could distinguish the alternatives. The National Archives of Japan holds the 1683 printing.[3][4]"
+    ],
+    [
+      "Trace the conversion",
+      "A worksheet or source note for catalogue entry 790 could explain how 24 January was chosen. A documented choice would clarify the editorial history even if the night remains unknown.[2][13]"
+    ],
+    [
+      "Editorial review",
+      "After an independent reading, the journal’s Editorial Support channel is the place to ask about a date clarification for Appendix T. Keep the question of attribution separate. We recommend waiting for evidence before proposing a replacement date.[1][19]"
+    ]
+  ],
+  "updates": [
+    [
+      "2026-12-12",
+      "First investigation. Recorded the calendar conflict and left the proposed storm open."
+    ]
+  ],
+  "credits": "Xu Ai 徐靄, Xiao County Gazetteer (蕭縣志), 1683, book 5, leaves 8b–9a. National Archives of Japan Digital Archive, 史１６８－０００９-0005, image 17. The inspection image is the complete archive JPEG. The cover is a cropped, resized WebP detail from the upper left page. Reused under the archive’s secondary-use terms.[3][4][5] The translations, calendar display and calculations are ours. The court and Korean texts were checked in electronic transcription.",
+  "downloads": [
+    [
+      "attempt-01.pdf",
+      "Research report"
+    ],
+    [
+      "attempt-01.txt",
+      "Plain text report"
+    ],
+    [
+      "replication.zip",
+      "Reproduce the calculations"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "D. M. Willis, G. M. Armstrong, C. E. Ault and F. R. Stephenson (2005), Annales Geophysicae 23, 945–971",
+      "url": "https://angeo.copernicus.org/articles/23/945/2005/angeo-23-945-2005.pdf#page=25",
+      "note": "Identification of possible intense historical geomagnetic storms using combined sunspot and auroral observations from East Asia. Appendix T, p. 969, Table 1, row 25, §4.2 and pp. 952, 958. DOI 10.5194/angeo-23-945-2005."
+    },
+    {
+      "title": "K. K. C. Yau, F. R. Stephenson and D. M. Willis (1995), RAL-TR-95-073, pp. 78–79",
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/aurora-airglow/RAL-TR-95-073.pdf#page=88",
+      "note": "A Catalogue of Auroral Observations from China, Korea and Japan. Compare entries 790 and 794 on PDF pages 88–89. See the introduction on the marking of corrected dates."
+    },
+    {
+      "title": "Xiao County Gazetteer (蕭縣志), 1683, book 5, leaves 8b–9a, image 17",
+      "url": "https://www.digital.archives.go.jp/img/4752152#17",
+      "note": "National Archives of Japan Digital Archive. In the image viewer select 17 if the link opens at the first leaf. The date crosses columns six and seven of the left page, counting from the right."
+    },
+    {
+      "title": "National Archives of Japan, 蕭県志, catalogue record 1073632",
+      "url": "https://www.digital.archives.go.jp/file/en/1073632",
+      "note": "Xu Ai 徐靄, Kangxi 22. Shelf mark 史１６８－０００９, fifth fascicle. The date of the edition tells us when this text was in print."
+    },
+    {
+      "title": "National Archives of Japan Digital Archive, secondary use",
+      "url": "https://www.digital.archives.go.jp/secondary-use?lang=en",
+      "note": "Sections 1 and 3 cover reuse of images, attribution and disclosure of modifications. The separate metadata licence applies to catalogue data."
+    },
+    {
+      "title": "Annals of King Injo (仁祖實錄), book 48, year 25, month XII, day 22, first entry",
+      "url": "https://sillok.history.go.kr/id/kpa_12512022_001",
+      "note": "National Institute of Korean History, electronic text. Taebaeksan copy 46a, facsimile vol. 35, p. 315. We could read the transcription but could not inspect the original leaf."
+    },
+    {
+      "title": "Veritable Records of the Shunzhi Emperor, book 35",
+      "url": "https://zh.wikisource.org/zh-hant/清實錄/世祖章皇帝實錄/卷三十五",
+      "note": "Court annals in electronic transcription. Year 4, month XII begins on 丁卯. The closing rite falls on 丙申."
+    },
+    {
+      "title": "Veritable Records, book 36",
+      "url": "https://zh.wikisource.org/zh-hant/清實錄/世祖章皇帝實錄/卷三十六",
+      "note": "Year 5 begins on 丁酉. This boundary fixes the length of year 4’s last month."
+    },
+    {
+      "title": "Veritable Records, book 41",
+      "url": "https://zh.wikisource.org/zh-hant/清實錄/世祖章皇帝實錄/卷四十一",
+      "note": "The line 十二月辛卯朔 marks the first day of year 5’s twelfth month. In this transcription it runs into the preceding entry."
+    },
+    {
+      "title": "Veritable Records, book 42",
+      "url": "https://zh.wikisource.org/zh-hant/清實錄/世祖章皇帝實錄/卷四十二",
+      "note": "Year 6 opens on 庚申, 29 days after 辛卯."
+    },
+    {
+      "title": "Y. T. Liu, Calendar differences between the Qing, Southern Ming and Zheng regimes",
+      "url": "https://ytliu0.github.io/ChineseCalendar/QingSouthernMingZheng_calendars.html",
+      "note": "Compare the Qing rows for 1647–1651, especially the repeated fourth month of 1648. A month numbered 13 in a Western date means January of the following year."
+    },
+    {
+      "title": "F. Espenak, NASA Goddard Space Flight Center, Phases of the Moon, 1601–1700",
+      "url": "https://eclipse.gsfc.nasa.gov/phase/phases1601.html",
+      "note": "Times in Universal Time. A check on the astronomical calculation in the download. Only the historical records supply the month names."
+    },
+    {
+      "title": "K. K. C. Yau (1988), Durham doctoral thesis, Appendix V, p. 316",
+      "url": "https://etheses.durham.ac.uk/id/eprint/6331/",
+      "note": "An investigation of some contemporary problems in astronomy and astrophysics by way of early astronomical records. Open the thesis download at scan page 502 and compare entries 791 and 795. The Sun entry is on printed p. 239."
+    },
+    {
+      "title": "Draft History of Qing (清史稿), book 43, section on white vapour",
+      "url": "https://zh.wikisource.org/wiki/清史稿/卷43",
+      "note": "Search the electronic text for 蕭縣見白氣如練. Read back to the preceding year heading. The count of years depends on the placement of this line."
+    },
+    {
+      "title": "Draft History of Qing, book 10",
+      "url": "https://zh.wikisource.org/wiki/清史稿/卷10",
+      "note": "The numbered chapter concerns the Qianlong emperor. The locator in Appendix T would need an edition key if the number refers to a physical volume."
+    },
+    {
+      "title": "Veritable Records, books 51–53, year 7 and the opening of year 8",
+      "url": "https://higrid.net/show/ancient/114-183.html",
+      "note": "Compare 庚辰朔 and 己酉朔 for the final month of year 7, then 己卯朔 for month II of year 8. Electronic transcription."
+    },
+    {
+      "title": "Royal Secretariat diary (承政院日記), book 103, Injo 26, month XI, day 30",
+      "url": "https://sjw.history.go.kr/search/inspectionDayList.do?wday=16481130L0",
+      "note": "National Institute of Korean History, item SJW-A26110300-00200. The first watch brings red light like fire, the fifth watch light snow. The URL uses the year in which that lunar year began."
+    },
+    {
+      "title": "Johannes Hevelius to Pierre Gassendi, Gdańsk, 21 August 1648",
+      "url": "https://bibnum.obspm.fr/ark:/11287/1rHHD",
+      "note": "Bibliothèque de l’Observatoire de Paris, C1/1-150, digital image 3, leaf 223. The passage about solar spots starts with May. The date at the end is the date of writing."
+    },
+    {
+      "title": "Annales Geophysicae, official contact page",
+      "url": "https://www.annales-geophysicae.net/about/contact.html",
+      "note": "Public route for an editorial enquiry about the published paper."
+    },
+    {
+      "title": "Xiao County Gazetteer, book 5, Shidian edition",
+      "url": "https://www.shidianguji.com/book/NA02802/chapter/1ku4wnz884fm2",
+      "note": "An alternate route to the text. Search for 悸人心目. This is the same work as the photographed opening, so it adds no independent observation."
+    }
+  ]
+}
