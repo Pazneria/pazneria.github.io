@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="816" viewBox="0 0 680 408">
+<title>Elmwood · survey of the published image</title>
+<desc>Measurement diagram showing the roof and the rail lines projected beyond the edge of the print. Not a photograph.</desc>
+<defs>
+  <radialGradient id="wash" cx=".4" cy=".42" r=".75"><stop stop-color="#265478"/><stop offset="1" stop-color="#0d2946"/></radialGradient>
+  <pattern id="grid" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M0 17V0H17" fill="none" stroke="#a3ceec" opacity=".19"/></pattern>
+  <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0L5 5" stroke="#d2f2ff" opacity=".3"/></pattern>
+</defs>
+<path fill="url(#wash)" d="M0 0H680V408H0z"/><path fill="url(#grid)" d="M0 0H680V408H0z"/>
+<g transform="translate(-14 -5)" fill="none" stroke="#cfeaff" stroke-linejoin="round">
+ <path d="M51 40L524 46 521 399 49 399Z" stroke-width=".8" opacity=".44"/>
+ <g stroke-width="1.3">
+ <path d="M51 143L121 75 199 152 296 174 230 109 121 75" fill="url(#hatch)"/>
+ <path d="M52 144L121 75 199 152 296 174 284 176 284 254M82 160V230M191 156V220M123 205V169H146V207M286 184L320 186 326 203 286 201M319 204V226" opacity=".86"/>
+ <path d="M82 234L305 230M80 238L305 233M286 178H349M346 267L349 79 351 76 352 267M350 85L334 123 350 93 359 122 351 82" opacity=".75"/>
+ <path d="M385 184V159L391 156 391 146 400 139 400 125 415 125 415 149 425 159 425 174 458 173 476 165 521 172M461 175V209M359 269L359 225 374 207 382 207 382 185 414 184 414 204 423 207 441 230 444 266M359 267L441 270" opacity=".7"/>
+ <path d="M228 131L277 142 277 162 227 151Z" fill="#102e47"/>
+ </g>
+ <text fill="#f8fbec" stroke="none" font-family="monospace" font-size="10.6" textLength="44" lengthAdjust="spacingAndGlyphs" transform="matrix(1 .23 -.04 1 230 146)">ELMWOOD</text>
+ <path stroke="#ffd084" stroke-width="2.6" d="M121 75L230 109M199 152L296 174"/>
+ <g fill="#ffd084" stroke="#0d2946"><circle cx="121" cy="75" r="4"/><circle cx="230" cy="109" r="4"/><circle cx="199" cy="152" r="4"/><circle cx="296" cy="174" r="4"/></g>
+ <g stroke="none" font-family="monospace" font-weight="bold" font-size="15" fill="#ffd084"><text x="108" y="66">P</text><text x="235" y="103">Q</text><text x="182" y="174">A</text><text x="300" y="168">B</text></g>
+ <path stroke="#ffd084" stroke-width="2" d="M50.00 315.52 L522.00 261.29"/><path stroke="#ffd084" stroke-dasharray="3 4" d="M522.00 261.29 L640.394 247.689"/>
+ <path stroke="#ffd084" stroke-width="2" d="M50.00 338.18 L522.00 265.83"/><path stroke="#ffd084" stroke-dasharray="3 4" d="M522.00 265.83 L640.394 247.689"/>
+ <path stroke="#9deae4" stroke-width="2" d="M187.51 398.00 L522.00 286.98"/><path stroke="#9deae4" stroke-dasharray="3 4" d="M522.00 286.98 L640.394 247.689"/>
+ <path stroke="#9deae4" stroke-width="2" d="M427.69 398.00 L522.00 331.35"/><path stroke="#9deae4" stroke-dasharray="3 4" d="M522.00 331.35 L640.394 247.689"/>
+ <circle cx="640.394" cy="247.689" r="7"/><path d="M640 232v32m-16-16h32"/>
+ <g fill="#d0ebfa" stroke="none" font-family="monospace" font-size="12" letter-spacing="1.4"><text x="635" y="223">V</text><text x="551" y="70">ELMWOOD</text><text x="551" y="88" opacity=".74">DIAGRAM</text></g>
+</g></svg>

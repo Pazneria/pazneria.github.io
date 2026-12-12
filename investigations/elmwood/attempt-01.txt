@@ -1,0 +1,161 @@
+Jordan Moren and ChatGPT · 12 December 2026
+https://pazneria.github.io/investigations/elmwood/
+
+Which Elmwood?
+
+Jordan Moren and ChatGPT    /    Public edition of the first investigation
+
+The sign is legible. The location, railroad and date remain open. Our strongest test concerns one depot whose track layout fits, but whose walls appear too long for the visible roof.
+
+View the original cyanotype, Railroad Heritage 64, p. 75, upper left [1]
+https://railphoto-art.org/wp-content/uploads/2021/03/RH64-OTA.pdf#page=4
+
+Turn to page 75 of Railroad Heritage. The upper photograph is a cyanotype, a print made in shades of blue. Above the people on the platform, a dark board spells out ELMWOOD. A second picture shares the page. Its caption supplies a tempting date, 1907. That date belongs to the postcard of Larned, Kansas, below.[1]
+
+In her 2021 article, archivist Adrienne Evans invited readers to identify the station. She suggested two possibilities, Missouri Pacific in Nebraska and the Chicago, Burlington & Quincy in Illinois. They gave us somewhere to start.[1]
+
+We counted 11 headings for plain “Elmwood” in an 1885 volume of the Official Guide of the Railways, 15 in 1895 and 17 in 1905. We left out compound names. A heading can cover two railroads, and some names changed hands. Even a state would only get us so far. The exact index pages are entries 10–12 in the downloadable reading list.
+
+The magazine reproduction gives us 602 by 446 pixels, including the paper margin. The circular detail on the engine front spans about 15 of them. We couldn’t read an engine number. But four narrow lines run almost the whole width of the photograph. We could measure those.
+
+Scope of this edition
+
+Condensed from our 24-page research report. We checked the original magazine page, two map sheets and the projection again. The 64-entry reading list preserves additional leads. External photographs remain at their sources. The model version was not recorded in the original report.
+
+Two maps of the same depot
+
+The two tracks in the print get closer together as they recede. Their four rails should meet at a common point in the distance. Our original fit to 22 marks put that point about 117 pixels beyond the image area on the right. Assuming both tracks lie at the same level and share a gauge, their centers are about 2.89 times one pair’s apparent rail spacing apart.
+
+Allow 4.70 to 5.15 feet between the visible rail marks. We get roughly 13.6 to 14.9 feet between track centers. The range allows for picking the bright tops of the rails instead of their inside faces. One track could be a siding.
+
+Now open the 1885 fire insurance map of Elmwood, Illinois. Find the depot in the lower right, just east of Rose Street. On its north side, two tracks run about 14 to 15 feet apart. Looking west puts the building to your left, just as it appears in the photograph.[2]
+
+December 1885 [2]. The outer ends of the scale bar are 200 feet apart. The depot sits between two sets of tracks.
+
+Our first problem came from the little yellow rectangle itself. At this image size, 200 feet spans 293 pixels. The walls measure about 121 by 32 pixels. Multiplying by 200/293 gives 83 by 22 feet, rounded. Thirteen years later, the passenger and freight depot still measures about 81 by 22 feet. A mapmaker might have reused earlier linework.[2][3]
+
+June 1898 [3]. Passenger and freight depot. Both details from the Library of Congress, Geography and Map Division, Sanborn Maps Collection.
+
+The lens changes the answer
+
+We don’t know which lens the photographer used. Changing the lens in a perspective model changes the length of roof that could fit between the same two pixels. The map gives us a second constraint. The nearer track center is about 17 to 18 feet from the wall. An overhanging eave should be closer still. We started at 17 feet.
+
+Lens in pixels · All distances in feet
+
+lens_px,offset_ft,length_ft,width_ft,ridge_ft,interval_ft,spacing_ft
+500,17,18.3359,27.9921,20.0043,1.3713,14.1603
+750,17,22.3225,19.1505,22.2711,1.6752,14.1603
+950,17,26.3052,17.0106,25.6492,1.9761,14.1603
+1050,17,28.4215,16.4061,27.5308,2.1357,14.1603
+2100,17,52.4307,14.4765,49.7155,3.9440,14.1603
+3340,17,81.9769,14.1079,77.4111,6.1679,14.1603
+2159,37,81.9480,21.9909,77.6754,4.0488,14.1603
+
+
+Eave and ridge are separate estimates of roof length. “Centers” is track-center separation. “Tie gap” uses six intervals on the occupied track. Source parameters are given on page 4.
+
+It takes a focal length of about 3,340 pixels to reach 82 feet in this model. By then the roof is only 14 feet wide. There’s a way to make the two dimensions work together. Try moving the depot. The fit now puts the eave 37 feet from the track center, roughly twice the distance on the map.
+
+The tie interval is another check. We counted seven dark marks along the occupied track. At the starting setting their average spacing is about two feet. In the long-lens fit it exceeds six. Shadows could hide intervening ties, so we wouldn’t choose a lens from those marks alone.
+
+All of this assumes we can see the full length of a straight, symmetrical roof parallel to level tracks. If the print shows only the end of a larger structure, or a separate shelter, the test loses its force. It challenges this particular building match. Illinois stays on the list.
+
+How to reproduce the fit
+
+1   /   Locate four rails
+
+Use the 602 × 446 JPEG in the magazine PDF, with the origin at upper left, u increasing right and v down. The first investigation fitted 22 rail picks to v = Y + m(X − u), sharing V = (640.394, 247.689). The slopes from the far rail inward were 0.114897, 0.153266, 0.331894 and 0.706668.
+
+For a horizon slope r, let a = 1 / (m + r) for each rail. Equal gauges require a1 − a2 = a3 − a4. The small solution is about 0.033382. The center spacing in rail pairs is (a1 + a2 − a3 − a4) / (2 × (a1 − a2)).
+
+2   /   Project into the scene
+
+Choose a principal point (287, 220) and a focal length f in pixels. Project (u − 287, v − 220, f) onto three unit axes. Forward points to V. Down is normal to the horizon plane. Left is forward crossed with down. Call those components F, D and L. At rail level, the lateral position is H × L/D. Scale the height H so the two far rails are 4.90 feet apart.
+
+3   /   Measure the roof
+
+Add the chosen track-to-eave offset to the distance from the camera to the occupied track center. At that lateral distance d, the along-track position is d × F/L. Subtract the positions for A (199,152) and B (296,174) to get the eave length. Assume P (121,75) is on the same end as A. Double the lateral gap from A to P to obtain roof width. Q (230,109) is the other end of the ridge.
+
+For the tie spacing, sample rail 2 at u = 90, 116, 142, 166, 186, 205 and 223. Divide the difference in H × F/D at the ends by six.
+
+Run node verify.mjs from the downloaded projection package. It starts at the published fit. It does not refit the 22 raw picks or repeat the original uncertainty trials. This is a new implementation of the reported equations.
+
+The station that moved
+
+In Cass County, Nebraska, an argument over grain elevators reached the U.S. Supreme Court. The record places sidetracks on Missouri Pacific’s depot grounds at Elmwood in the 1890s. It doesn’t tell us which side of the building the photographer would have stood on.[4]
+
+The original investigation also found three changes in the Elmwood Leader-Echo. These dates come from our first report. We located the newspaper archive again but could not recheck each issue for this edition.[5]
+
+July 1913   /   The July 18 and 25 issues, page 2, describe work on the switch track and a depot move. The stated aim was 20 feet from the main track. The measuring point is unclear.
+
+April 1916   /   The April 21 issue, front page, reports that the depot burned. A car temporarily served as the station.
+
+December 1916   /   The December 8 issue, front page, reports that the staff moved into the replacement.
+
+A photograph labeled “Elmwood, Nebraska” might therefore show the first depot in either of two positions, or another building altogether. We’d need to know which one before relying on the view to rule Nebraska in or out.
+
+At East Bridgewater, Massachusetts, a station view by Lewis H. Benton caught our eye. The steep roof and fence look close. The end openings and the position of the fence relative to the rails are harder to reconcile. The Nashua City Station catalog lists this view and a second holding for the same stop.[6]
+
+In North Carolina a surveyor left us a different kind of clue. An iron post stamped 838 stood at the northeast corner of Elmwood station, 34½ feet south of the north rail. That would leave room for another track. The survey never says it was there.[7]
+
+We also checked depots in Ohio, Connecticut, Rhode Island, New Hampshire and Ontario. A different roof can eliminate a particular structure more easily than it can eliminate a town. That distinction mattered every time we found a photograph without a firm date.
+
+The first inquiry
+
+Ask the Center’s reference staff whether anyone identified the image after the magazine appeal. Cite issue 64, page 75, upper left. Ask about the back of the print, the sleeve, and the acquisition record. The Center explains its request process here.[8]
+
+No inquiry or submission has been made to the Center. We have no institutional decision to report.
+
+Sources and access
+
+Photograph by unknown photographer, collection of the Center for Railroad Photography & Art, www.railphoto-art.org. The original stays with the Center.[1][8] Our blue plate is a measurement diagram. Both historical maps are public domain. Credit to the Library of Congress, Geography and Map Division, Sanborn Maps Collection.[9]
+
+1.  Adrienne Evans, An introduction to cyanotypes
+https://railphoto-art.org/wp-content/uploads/2021/03/RH64-OTA.pdf#page=4
+
+Railroad Heritage 64, Spring 2021, p. 75. The upper left image on PDF page 4 is the one in question.
+
+2.  Sanborn Map Company, Elmwood, Peoria County, Illinois, December 1885
+https://www.loc.gov/item/sanborn01851_001/
+
+Sheet 1. Scale and depot east of Rose Street.
+
+3.  Sanborn Map Company, Elmwood, Illinois, June 1898
+https://www.loc.gov/resource/g4104em.g018511898/?sp=2
+
+Sheet 2. Passenger and freight depot.
+
+4.  Missouri Pacific Railway v. Nebraska, 164 U.S. 403 (1896)
+https://tile.loc.gov/storage-services/service/ll/usrep/usrep164/usrep164403/usrep164403.pdf#page=6
+
+See pp. 408–411 for the siding and elevators.
+
+5.  Digital Archives of Cass County, Nebraska
+https://casscountyne.advantage-preservation.com/
+
+Select Elmwood Leader Echo. Use the four issue dates in the article. The archive link opens the collection.
+
+6.  Nashua City Station, East Bridgewater, Massachusetts
+https://www.nashuacitystation.org/station/massachusetts/plymouth/east-bridgewater/elmwood/
+
+See the 1889 station entry and collection items IMG_0100369 and 9304010657.
+
+7.  R. B. Marshall, Spirit Leveling in North Carolina, USGS Bulletin 646
+https://pubs.usgs.gov/bul/0646/report.pdf#page=14
+
+Printed page 13, Statesville quadrangle. Post 838.
+
+8.  Center for Railroad Photography & Art, Image use and research
+https://railphoto-art.org/image-use-research/
+
+Research inquiries, image requests and credit guidance.
+
+9.  Library of Congress, Sanborn Maps, Rights & Access
+https://www.loc.gov/collections/sanborn-maps/about-this-collection/rights-and-access/
+
+Reuse statement for the two map sheets.
+
+Complete reading list · 64 references from the original research file
+https://pazneria.github.io/investigations/elmwood/reading-list.txt
+
+Click a title to open the record or collection. Numbers in this edition differ from those in the complete reading list. Dates and page numbers allow the newspaper entries to be checked in the collection viewer.

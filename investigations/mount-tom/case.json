@@ -319,5 +319,25 @@
       "evidence.zip",
       "Replication files"
     ]
+  ],
+  "outcome": "resolved",
+  "question": "Where was the observation building in the Detroit Publishing Company photograph?",
+  "actions": [
+    [
+      "Review",
+      "Check for a decision from the Library of Congress before updating the catalog status. Retain the original wording in the research record.[1]"
+    ],
+    [
+      "Scope",
+      "The building identification answers our original question. No further inquiry about the camera platform is planned."
+    ]
+  ],
+  "attempts": [
+    {
+      "date": "2026-12-12",
+      "model": "ChatGPT",
+      "summary": "Named postcards and views from other angles identify the second Summit House on Mount Tom in Holyoke, Massachusetts. Our sightline calculation leaves the precise camera platform uncertain.",
+      "report": "report.pdf"
+    }
   ]
 }

@@ -1,0 +1,293 @@
+{
+  "id": 4,
+  "subject": "Railroads",
+  "period": "Undated",
+  "published": "2026-12-12",
+  "title": "Which Elmwood?",
+  "description": "The name is right there on the roof. In one railway guide alone, we counted seventeen places to start looking.",
+  "tags": [
+    "cyanotype",
+    "Illinois",
+    "Nebraska",
+    "depot",
+    "railroad station",
+    "Massachusetts",
+    "Center for Railroad Photography & Art"
+  ],
+  "lead": "A steam locomotive faces the camera. Some people are waiting by the depot. For once, the photographer caught the station name perfectly. Then we looked up Elmwood in a railway guide.",
+  "question": "Where was the Elmwood station photograph taken?",
+  "outcome": "open",
+  "finding": "Inconclusive",
+  "review": "Not submitted",
+  "institution": "Center for Railroad Photography & Art",
+  "notice": "We have not contacted the Center. The magazine asked readers for help in 2021. We don’t know whether anyone has since identified the photograph privately.",
+  "brief": {
+    "context": "The photograph at the upper left of page 75 in the Spring 2021 issue of Railroad Heritage shows a station marked ELMWOOD. Can you identify the location and railroad? Give a date only if the evidence supports it.",
+    "sources": [
+      [
+        "Railroad Heritage 64 · Spring 2021 · page 75, upper left (PDF page 4)",
+        1
+      ]
+    ]
+  },
+  "cover": "plate.svg",
+  "coverAlt": "Measurement diagram of a station roof and four rails projected toward a common vanishing point.",
+  "original": {
+    "src": "plate.svg",
+    "alt": "Elmwood measurement diagram",
+    "caption": "Our diagram of the print. The gold segments mark the ridge and eave. The dashed rails meet beyond the right edge. The outlines are schematic.",
+    "source": 1,
+    "spots": [
+      [
+        "Ridge",
+        320,
+        185,
+        470,
+        "P and Q mark the ends we used to measure the ridge. A hidden extension would change the result."
+      ],
+      [
+        "Eave",
+        466,
+        316,
+        370,
+        "A and B mark the apparent length of the eave. The lettering here is a label. Check its shape on the original print."
+      ],
+      [
+        "Vanishing point",
+        1253,
+        486,
+        520,
+        "V is where the four fitted lines meet. The vanishing point is outside the photographic area."
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "id": "print",
+      "heading": "Seventeen Elmwoods",
+      "short": "The print",
+      "blocks": [
+        "Turn to page 75 of Railroad Heritage. The upper photograph is a cyanotype, a print made in shades of blue. Above the people on the platform, a dark board spells out ELMWOOD. A second picture shares the page. Its caption supplies a tempting date, 1907. That date belongs to the postcard of Larned, Kansas, below.[1]",
+        "In her 2021 article, archivist Adrienne Evans invited readers to identify the station. She suggested two possibilities, Missouri Pacific in Nebraska and the Chicago, Burlington & Quincy in Illinois. They gave us somewhere to start.[1]",
+        "We counted 11 headings for plain “Elmwood” in an 1885 volume of the Official Guide of the Railways, 15 in 1895 and 17 in 1905. We left out compound names. A heading can cover two railroads, and some names changed hands. Even a state would only get us so far. The exact index pages are entries 10–12 in the downloadable reading list.",
+        "The magazine reproduction gives us 602 by 446 pixels, including the paper margin. The circular detail on the engine front spans about 15 of them. We couldn’t read an engine number. But four narrow lines run almost the whole width of the photograph. We could measure those."
+      ]
+    },
+    {
+      "id": "illinois",
+      "heading": "The tracks look promising",
+      "short": "Illinois maps",
+      "blocks": [
+        "The two tracks in the print get closer together as they recede. Their four rails should meet at a common point in the distance. Our original fit to 22 marks put that point about 117 pixels beyond the image area on the right. Assuming both tracks lie at the same level and share a gauge, their centers are about 2.89 times one pair’s apparent rail spacing apart.",
+        "Allow 4.70 to 5.15 feet between the visible rail marks. We get roughly 13.6 to 14.9 feet between track centers. The range allows for picking the bright tops of the rails instead of their inside faces. One track could be a siding.",
+        "Now open the 1885 fire insurance map of Elmwood, Illinois. Find the depot in the lower right, just east of Rose Street. On its north side, two tracks run about 14 to 15 feet apart. Looking west puts the building to your left, just as it appears in the photograph.[2]",
+        {
+          "type": "photo",
+          "src": "1885.jpg",
+          "alt": "Elmwood, Illinois, Sanborn fire insurance map, December 1885",
+          "caption": "December 1885. Start with the depot, then check the scale above the tracks. Library of Congress, Geography and Map Division, Sanborn Maps Collection.",
+          "spots": [
+            [
+              "Depot",
+              1325,
+              1521,
+              450,
+              "The yellow rectangle is the depot. The two tracks above it are the pair we tested."
+            ],
+            [
+              "Scale",
+              1334,
+              1407,
+              469,
+              "From the leftmost 50 to 150 on the right is 200 feet. Zero lies inside the bar."
+            ],
+            [
+              "Rose Street",
+              1155,
+              1210,
+              720,
+              "The station lies east of Rose Street, below the cross street marked Railroad."
+            ]
+          ]
+        },
+        "Our first problem came from the little yellow rectangle itself. At this image size, 200 feet spans 293 pixels. The walls measure about 121 by 32 pixels. Multiplying by 200/293 gives 83 by 22 feet, rounded. Thirteen years later, the passenger and freight depot still measures about 81 by 22 feet. A mapmaker might have reused earlier linework.[2][3]",
+        {
+          "type": "photo",
+          "src": "1898.jpg",
+          "alt": "Elmwood, Illinois, Sanborn map, June 1898, sheet 2",
+          "caption": "June 1898. The long yellow building sits below the grain elevator. Library of Congress, Geography and Map Division, Sanborn Maps Collection.",
+          "spots": [
+            [
+              "Passenger & freight",
+              800,
+              1430,
+              520,
+              "The tracks curve away south of the depot. We used the north pair."
+            ],
+            [
+              "Grain elevator",
+              1080,
+              1300,
+              680,
+              "The big structure faces Depot Street and helps orient the two maps."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lens",
+      "heading": "How long is that roof?",
+      "short": "Try the lens",
+      "blocks": [
+        "We don’t know which lens the photographer used. Changing the lens in a perspective model changes the length of roof that could fit between the same two pixels. The map gives us a second constraint. The nearer track center is about 17 to 18 feet from the wall. An overhanging eave should be closer still. We started at 17 feet.",
+        "Try matching the length of the Illinois depot. Keep an eye on the width. Even without an overhang, the roof has to cover both walls.",
+        {
+          "type": "instrument",
+          "name": "instrument"
+        },
+        "It takes a focal length of about 3,340 pixels to reach 82 feet in this model. By then the roof is only 14 feet wide. There’s a way to make the two dimensions work together. Try moving the depot. The fit now puts the eave 37 feet from the track center, roughly twice the distance on the map.",
+        "The tie interval is another check. We counted seven dark marks along the occupied track. At the starting setting their average spacing is about two feet. In the long-lens fit it exceeds six. Shadows could hide intervening ties, so we wouldn’t choose a lens from those marks alone.",
+        "All of this assumes we can see the full length of a straight, symmetrical roof parallel to level tracks. If the print shows only the end of a larger structure, or a separate shelter, the test loses its force. It challenges this particular building match. Illinois stays on the list."
+      ]
+    },
+    {
+      "id": "elsewhere",
+      "heading": "A depot can move",
+      "short": "Other Elmwoods",
+      "blocks": [
+        "In Cass County, Nebraska, an argument over grain elevators reached the U.S. Supreme Court. The record places sidetracks on Missouri Pacific’s depot grounds at Elmwood in the 1890s. It doesn’t tell us which side of the building the photographer would have stood on.[4]",
+        "The original investigation also found three changes in the Elmwood Leader-Echo. These dates come from our first report. We located the newspaper archive again but could not recheck each issue for this edition.[5]",
+        {
+          "type": "timeline",
+          "rows": [
+            [
+              "July 1913",
+              "The July 18 and 25 issues, page 2, describe work on the switch track and a depot move. The stated aim was 20 feet from the main track. The measuring point is unclear."
+            ],
+            [
+              "April 1916",
+              "The April 21 issue, front page, reports that the depot burned. A car temporarily served as the station."
+            ],
+            [
+              "December 1916",
+              "The December 8 issue, front page, reports that the staff moved into the replacement."
+            ]
+          ]
+        },
+        "A photograph labeled “Elmwood, Nebraska” might therefore show the first depot in either of two positions, or another building altogether. We’d need to know which one before relying on the view to rule Nebraska in or out.",
+        "At East Bridgewater, Massachusetts, a station view by Lewis H. Benton caught our eye. The steep roof and fence look close. The end openings and the position of the fence relative to the rails are harder to reconcile. The Nashua City Station catalog lists this view and a second holding for the same stop.[6]",
+        "In North Carolina a surveyor left us a different kind of clue. An iron post stamped 838 stood at the northeast corner of Elmwood station, 34½ feet south of the north rail. That would leave room for another track. The survey never says it was there.[7]",
+        "We also checked depots in Ohio, Connecticut, Rhode Island, New Hampshire and Ontario. A different roof can eliminate a particular structure more easily than it can eliminate a town. That distinction mattered every time we found a photograph without a firm date."
+      ]
+    }
+  ],
+  "conclusions": [
+    [
+      "Station name · high confidence",
+      "The board reads ELMWOOD. The train is on the farther of two visible tracks.[1]"
+    ],
+    [
+      "Illinois · conditional mismatch",
+      "The track spacing is compatible. The measured roof does poorly against the mapped walls at the mapped distance. The result depends on which part of the roof we can see."
+    ],
+    [
+      "Location and date · open",
+      "We have no defensible state, railroad, camera coordinates or exposure date. A photograph from the opposite direction could change how we interpret the station, fence and second building."
+    ]
+  ],
+  "attempts": [
+    {
+      "date": "2026-12-12",
+      "model": "ChatGPT",
+      "summary": "We compared railway guides, maps, photographs and survey descriptions and tested the Illinois depot against the geometry of the print. We did not establish a location. The linked report is a public edition of the first attempt.",
+      "report": "attempt-01.pdf"
+    }
+  ],
+  "actions": [
+    [
+      "First inquiry",
+      "Ask the Center’s reference staff whether anyone identified the image after the magazine appeal. Cite issue 64, page 75, upper left. Ask about the back of the print, the sleeve, and the acquisition record. The Center explains its request process here.[8]"
+    ],
+    [
+      "If still open",
+      "Seek a dated view showing the end wall, fence, mast and neighboring building together. The alternate East Bridgewater holding is cataloged as 9304010657.[6]"
+    ],
+    [
+      "Before assigning a place",
+      "Check the date of the building against a track plan. Record points of disagreement as well as the features that match."
+    ]
+  ],
+  "updates": [
+    [
+      "2026-12-12",
+      "Completed the first attempt. Prepared this public edition from the 24-page research report, rechecked the magazine page and Illinois maps, and rebuilt the roof calculation."
+    ]
+  ],
+  "credits": "Photograph by unknown photographer, collection of the Center for Railroad Photography & Art, www.railphoto-art.org. The original stays with the Center.[1][8] Our blue plate is a measurement diagram. Both historical maps are public domain. Credit to the Library of Congress, Geography and Map Division, Sanborn Maps Collection.[9]",
+  "sources": [
+    {
+      "title": "Adrienne Evans, An introduction to cyanotypes",
+      "url": "https://railphoto-art.org/wp-content/uploads/2021/03/RH64-OTA.pdf#page=4",
+      "note": "Railroad Heritage 64, Spring 2021, p. 75. The upper left image on PDF page 4 is the one in question."
+    },
+    {
+      "title": "Sanborn Map Company, Elmwood, Peoria County, Illinois, December 1885",
+      "url": "https://www.loc.gov/item/sanborn01851_001/",
+      "note": "Sheet 1. Scale and depot east of Rose Street."
+    },
+    {
+      "title": "Sanborn Map Company, Elmwood, Illinois, June 1898",
+      "url": "https://www.loc.gov/resource/g4104em.g018511898/?sp=2",
+      "note": "Sheet 2. Passenger and freight depot."
+    },
+    {
+      "title": "Missouri Pacific Railway v. Nebraska, 164 U.S. 403 (1896)",
+      "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep164/usrep164403/usrep164403.pdf#page=6",
+      "note": "See pp. 408–411 for the siding and elevators."
+    },
+    {
+      "title": "Digital Archives of Cass County, Nebraska",
+      "url": "https://casscountyne.advantage-preservation.com/",
+      "note": "Select Elmwood Leader Echo. Use the four issue dates in the article. The archive link opens the collection."
+    },
+    {
+      "title": "Nashua City Station, East Bridgewater, Massachusetts",
+      "url": "https://www.nashuacitystation.org/station/massachusetts/plymouth/east-bridgewater/elmwood/",
+      "note": "See the 1889 station entry and collection items IMG_0100369 and 9304010657."
+    },
+    {
+      "title": "R. B. Marshall, Spirit Leveling in North Carolina, USGS Bulletin 646",
+      "url": "https://pubs.usgs.gov/bul/0646/report.pdf#page=14",
+      "note": "Printed page 13, Statesville quadrangle. Post 838."
+    },
+    {
+      "title": "Center for Railroad Photography & Art, Image use and research",
+      "url": "https://railphoto-art.org/image-use-research/",
+      "note": "Research inquiries, image requests and credit guidance."
+    },
+    {
+      "title": "Library of Congress, Sanborn Maps, Rights & Access",
+      "url": "https://www.loc.gov/collections/sanborn-maps/about-this-collection/rights-and-access/",
+      "note": "Reuse statement for the two map sheets."
+    }
+  ],
+  "downloads": [
+    [
+      "attempt-01.pdf",
+      "Print report"
+    ],
+    [
+      "attempt-01.txt",
+      "Text edition"
+    ],
+    [
+      "reading-list.txt",
+      "64 references"
+    ],
+    [
+      "projection.zip",
+      "Reproduce the fit"
+    ]
+  ]
+}

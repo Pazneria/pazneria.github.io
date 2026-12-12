@@ -113,14 +113,14 @@ function emit(route,page,title,body,meta={}){
 <link rel="icon" href="/assets/images/pazneria.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/discover.css"><link rel="stylesheet" href="${versioned('/assets/css/views.css')}">
-<script type="module" src="/assets/js/discover.js?v=archive"></script>${meta.head||''}
+${meta.independent?'':'<script type="module" src="/assets/js/discover.js?v=archive"></script>'}${meta.head||''}
 ${page==='scenes'?'<script type="module" src="/assets/js/scenes.js"></script>':''}
 <noscript><style>.display,.more,.save,.find,.rail,.saved,#notice{display:none!important}</style></noscript>
-</head><body data-page="${page}">${sprite}${header(page)}
+</head><body data-page="${page}">${sprite}${meta.independent?`<header class="mast"><div class="wrap top">${logo}</div></header>`:header(page)}
 <!-- Hub navigation includes /games/, /worlds/, /experiments/, /reading/, /investigations/, /scenes/ and /saved/. Independent projects retain their original URLs. -->
 <main id="content" tabindex="-1">${body}</main>
 <footer><div class="wrap">${logo}<a href="https://github.com/Pazneria">${icon('github')}GitHub</a></div></footer>
-${dialogs}</body></html>`);
+${meta.independent?'':dialogs}</body></html>`);
 }
 for(const page of pages) emit(page==='scenes'?'/scenes/':url(page),page,page==='scenes'?'Walkable Worlds':label(page),page==='scenes'?scenes():page==='reading'?shelf():(page==='home'?showcase():'')+directory(page));
 for(const b of books)emit('/reading/'+b.id+'/','reading',b.title,reader(b));

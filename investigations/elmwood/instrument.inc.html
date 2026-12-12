@@ -1,0 +1,19 @@
+<figure class="lens">
+ <div class="bench">
+ <h3>Could the roof cover the walls?</h3>
+ <p>Plan view · Align one corner to compare sizes.</p>
+ <svg viewBox="0 0 400 156" role="img" aria-label="Dashed Illinois walls and modeled roof, at the same scale">
+ <defs><pattern id="rulings" width="28" height="28" patternUnits="userSpaceOnUse" x="12" y="12"><path d="M0 28V0H28" fill="none" stroke="#ffffff28"/></pattern></defs>
+ <rect x="12" y="12" width="376" height="112" fill="url(#rulings)"/>
+ <rect data-roof x="12" y="12" width="73.66" height="47.63" fill="#ff9f6966" stroke="#ff9f69" stroke-width="2"/>
+ <rect x="12" y="12" width="229.6" height="61.6" stroke="#d4eff0" stroke-width="1.6" fill="none" stroke-dasharray="6 3"/>
+ <path d="M12 128v6h56v-6" stroke="white" fill="none"/><text x="12" y="150" fill="white" font-size="12">20 ft</text>
+ </svg>
+ <div class="readings"><span>Illinois walls <strong>82 × 22 ft</strong></span><span>Roof <strong data-dim>26.3 × 17.0 ft</strong></span><span>Tie interval <strong data-gap>1.98 ft</strong></span></div>
+ <div data-controls hidden>
+ <label>Focal length <input type="range" min="500" max="3340" value="950" step="1"><output>950 px</output></label>
+ <label>Track center to eave <input type="range" min="12" max="37" value="17" step=".5"><output>17 ft</output></label>
+ <div class="presets"><button aria-pressed="true" data-f="950" data-d="17">Starting fit</button><button data-f="3340" data-d="17">Match length</button><button data-f="2159" data-d="37">Move the depot</button></div>
+ <p role="status"></p></div></div>
+ <figcaption>Our projection uses the near end of the roof to estimate width. The Illinois rectangle rounds the two early map measurements. The scale stays fixed as the lens and distance change.</figcaption>
+ </figure>

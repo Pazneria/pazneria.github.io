@@ -283,5 +283,25 @@
       "evidence.zip",
       "Replication files"
     ]
+  ],
+  "outcome": "resolved",
+  "question": "Which town appears in the Stewart Brothers’ Rampart Range panorama?",
+  "actions": [
+    [
+      "Review",
+      "Wait for the Library of Congress to review the town identification. If it revises the record, link to the change and date it here.[1]"
+    ],
+    [
+      "Scope",
+      "The exact camera position and the copyright number remain separate questions. Neither changes our identification of the town."
+    ]
+  ],
+  "attempts": [
+    {
+      "date": "2026-12-12",
+      "model": "ChatGPT",
+      "summary": "The named USGS plate and matching foreground details identify Colorado Springs with very high confidence. We could only narrow the camera location to a neighborhood.",
+      "report": "report.pdf"
+    }
   ]
 }
