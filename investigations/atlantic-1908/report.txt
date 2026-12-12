@@ -143,8 +143,8 @@ Chart crops on the site come from the U.S. Weather Bureau’s *Historical Weathe
 
 ## Sources
 
-1. [J. Fernández-Partagás and H. F. Diaz, Year 1908, August 5 case, PDF p. 23](https://www.aoml.noaa.gov/hrd/Landsea/Partagas/1905-1908/1908.pdf#page=23). Historical interpretation of the ship report and possible eastward-moving disturbance.
-2. [NOAA Hurricane Research Division, 1908 additional notes, item 3](https://www.aoml.noaa.gov/hrd/hurdat/metadata_1906-10.htm). One gale was insufficient to establish intensity.
+1. [J. Fernández-Partagás and H. F. Diaz, Year 1908, August 5 case, PDF p. 23](https://www.aoml.noaa.gov/hrd/Landsea/Partagas/1905-1908/1908.pdf#page=23). The authors questioned the reliability of the ship report and chose “to keep this case as a possible one.” We checked the indexed PDF. The original NOAA link returned an error on December 12, 2026.
+2. [NOAA Hurricane Research Division, 1908 additional notes, item 3](https://www.aoml.noaa.gov/hrd/hurdat/metadata_1906-10.htm). The August 5 entry reads “One gale force report, insufficient to determine if system was of tropical storm intensity.” We checked an indexed copy. The original NOAA link returned an error on December 12, 2026.
 3. [NOAA Central Library, Daily Synoptic Weather Maps](https://library.noaa.gov/weather-climate/synoptic-map). The retrospective Northern Hemisphere series. Select 1908, August 3–7.
 4. [U.S. Weather Bureau, 5 August 1908, 13 GMT](https://library.oarcloud.noaa.gov/swm.docs.lib/1908/19080805.pdf). Full sea-level map, around 42 MB. Archive images are rotated crops.
 5. [Historical Weather Maps, Source and Analysis, pp. 1–3](https://library.oarcloud.noaa.gov/swm.docs.lib/1899/1899-1910%20Source%20and%20Analysis.pdf). Ship times, Beaufort feathers and the use of winds in drawing isobars. Large scan.
