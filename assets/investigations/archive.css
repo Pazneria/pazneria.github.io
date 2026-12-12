@@ -174,7 +174,7 @@ a:hover .ar{transform:translateX(4px)}
 .glass-bottom output{min-width:4rem;text-align:center;font:.96rem var(--mono)}
 .glass-bottom button:is([data-op=in],[data-op=out]){font-size:1.52rem}
 @media(min-width:1800px){
- .summit{width:1600px;right:-10vw;mask-image:linear-gradient(90deg,black 88%,transparent)}
+ .summit{width:1600px;right:-10vw;mask-image:linear-gradient(90deg,transparent,black 4% 88%,transparent)}
  .plate-label{right:10vw}
 }
 @media(max-width:1140px){
@@ -223,7 +223,7 @@ a:hover .ar{transform:translateX(4px)}
  .plate-label{right:5%;top:1rem;bottom:auto;font-size:.65rem;background:#151619bd;padding:.22rem .55rem}
  .plate-label svg{width:1rem}
  .foreword{padding:35vw 5% 2.35rem}
- .foreword h1{font-size:clamp(4.2rem,14.85vw,6.5rem)}
+ .foreword h1{font-size:clamp(3.65rem,17.4vw,6.5rem)}
  .foreword p{max-width:29em;font-size:1.02rem}
  .authors{margin-top:1rem}
  .rubric{font-size:.68rem;gap:.6rem}
@@ -321,6 +321,9 @@ a:hover .ar{transform:translateX(4px)}
  .sm-profile input{order:3;flex-basis:100%}
  .sm-profile output{margin-left:auto}
  .sm-profile text{font-size:3.95px}
+}
+@media(min-width:761px) and (max-width:1799.98px){
+ .summit{mask-image:linear-gradient(90deg,transparent,black 4%)}
 }
 @media(min-width:761px){
  .summit img{position:absolute;top:23.35%;left:62.09%;transform:translate(-62.09%,-23.35%);width:100%;height:100%;object-fit:cover;object-position:62.09% 23.35%}
