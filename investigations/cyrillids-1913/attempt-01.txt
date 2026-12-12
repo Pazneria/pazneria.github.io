@@ -36,12 +36,12 @@ The last kilometre only indicates how the arithmetic rounds. [1] [2] [3] [4]
 A clock in Alberta
 ------------------
 
-The searchable text of the Didsbury Pioneer places the display at about 7:15 on Sunday
-night. Mountain Standard Time would put that at 02:15 Universal Time on 10 February, ten
-minutes after the reported onset near Brampton, Ontario. A group moving southeast should
-have reached Alberta first. The text has a broken opening and we could not verify the
-printed clock against a scan. Approximate timing, another group or an unrelated display
-are all possible. [1] [2]
+We checked page 1 of the Didsbury Pioneer. L. A. Loveland and others reported ten to
+fifteen shooting stars and many smaller lights moving west to east about 7:15 on Sunday
+night. The item gives no exact site or time standard. Mountain Standard Time would put
+it at 02:15 Universal Time on 10 February, ten minutes after the onset near Brampton,
+Ontario. A southeastbound group should reach Alberta first. Clock error, a later group
+or an unrelated event could explain the timing. [1] [2]
 
 The observers at Pense describe lights overhead. Starting there shortens the comparison
 by about 656 km. The observers at either end could have seen different fragments, some
@@ -217,10 +217,10 @@ Society of Canada 7 (1913), pp. 145–215. See pp. 151, 194 and 198 for Pense an
 Ontario clock. Reprint, CIHM 88431, OCR.
 https://archive.org/details/cihm_88431
 
-[2] Didsbury Pioneer, Alberta, 12 February 1913, issue 7. University of Alberta,
-DBP_1913021201. Search the OCR for “ten to fifteen shooting”. Printed page and opening
-words unverified.
-https://archive.org/details/DBP_1913021201
+[2] Didsbury Pioneer, 12 February 1913, issue 7, p. 1, middle column, Around the Town.
+University of Alberta, DBP_1913021201. Page image checked for the names and printed
+time.
+https://archive.org/details/DBP_1913021201/mode/1up?q=shooting
 
 [3] D. W. Olson and S. Hutcheon, “The Great Meteor Procession of 1913,” Sky & Telescope
 125(2), February 2013, pp. 32–34. Access copy with interleaved columns. See p. 34 for J.

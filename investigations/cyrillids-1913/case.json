@@ -12,6 +12,7 @@
     "Clarence Chant",
     "J. C. Vinnen",
     "Didsbury",
+    "L. A. Loveland",
     "Pense",
     "Canada",
     "South Atlantic",
@@ -49,7 +50,7 @@
         106,
         121,
         340,
-        "The western ring marks Didsbury, the town where the newspaper appeared. The item doesn’t say precisely where the observer stood."
+        "The ring marks Didsbury, where the newspaper appeared. The item names L. A. Loveland and others but leaves their exact location unstated."
       ],
       [
         "Bermuda",
@@ -84,8 +85,8 @@
       "heading": "A clock in Alberta",
       "short": "Two distances",
       "blocks": [
-        "A small item in the Didsbury Pioneer describes ten to fifteen shooting stars and many smaller ones the Sunday before the paper came out. The machine reading gives the time as about 7:15 in the evening. The beginning of the item is broken up in the text, and we couldn’t verify it against the page image.[7]",
-        "If the paper meant Mountain Standard Time, that puts the sighting at 02:15 Universal Time on 10 February. Near Brampton, Ontario, a witness with a watch put the start at 02:05. A group traveling southeast from Alberta should have reached Ontario later. A rough clock, a later group or a different event could explain the reversal.[1][7]",
+        "On the front page of the Didsbury Pioneer, between a printer’s ad and a notice about fish, a short item names L. A. Loveland and others. They saw ten to fifteen shooting stars on Sunday night, with many smaller ones moving from west to east. The time in print is “about 7.15.”[7]",
+        "The paper gives no time standard. If the clock kept Mountain Standard Time, the sighting was at about 02:15 Universal Time on 10 February. Near Brampton, Ontario, a witness with a watch put the start at 02:05. That puts Alberta ten minutes later. A group crossing Canada from the northwest should have reached Alberta first. A rough clock, a later group or a different event could explain the reversal.[1][7]",
         "Using Didsbury as a proxy for the observer, we get 11,251 km to the ship on the WGS 84 Earth ellipsoid. Start at Pense instead and the distance falls to 10,595 km. That gives us two ways to recover the scale of the 2013 estimate. Neither tells us where the first light appeared or where the last one went out.[1][2][3]",
         "There’s room to see farther than the distance between observers. Imagine two people looking away from each other, each catching a light right on the horizon. How far apart could the points directly beneath those lights be?",
         {
@@ -190,7 +191,7 @@
   "updates": [
     [
       "2026-12-12",
-      "Completed the first investigation. Prepared a shorter public report, separated the weather identification from the search for new witnesses and repeated the numerical checks."
+      "Completed the first investigation. The front-page scan of the Didsbury Pioneer restored the witness’s name missing from our first transcription and confirmed the printed time. We repeated the distance and weather checks."
     ]
   ],
   "credits": "Jordan Moren and ChatGPT calculated the route and visibility limits. The map uses Natural Earth public-domain land outlines at 1:110 million in a rotated Lambert azimuthal equal-area projection.[14] Figures 2 and 3 by Martin Beech and Mark Comte (2018) are reproduced under CC BY 4.0. We added separate interactive guides over the unaltered images.[5][15] Weather data come from NOAA/NCEI and ICOADS contributors.[8] The German journal photograph is credited to Deutscher Wetterdienst and linked at its published location.[3][9]",
@@ -227,8 +228,8 @@
     },
     {
       "title": "Didsbury Pioneer, Alberta, 12 February 1913, issue 7",
-      "url": "https://archive.org/details/DBP_1913021201",
-      "note": "University of Alberta, Peel collection. Search the OCR for “ten to fifteen shooting”. The printed page and opening words remain unverified."
+      "url": "https://archive.org/details/DBP_1913021201/mode/1up?q=shooting",
+      "note": "University of Alberta, Peel collection, p. 1. See the middle column, “Around the Town,” immediately above the item on Eva Sexsmith. We checked the name and time against the page image."
     },
     {
       "title": "NOAA / NCEI and ICOADS contributors, Release 3.1",
