@@ -34,7 +34,7 @@
 .lunar-story .chapter a,.note-files>a{text-decoration:underline;text-underline-offset:.19em;text-decoration-thickness:1px;color:var(--rust)}
 .lunar-story .chapter a:hover,.note-files>a:hover{color:#201f1e}
 .lunar-story .chapter>p{max-width:100%}
-.duration{background:#17272d;color:#f8f3e6;padding:clamp(1.12rem,3vw,2rem);border-radius:3px;font-variant-numeric:tabular-nums}
+.duration{margin-inline:0;background:#17272d;color:#f8f3e6;padding:clamp(1.12rem,3vw,2rem);border-radius:3px;font-variant-numeric:tabular-nums}
 .duration figcaption{color:#ffc69e}
 .times,.span-line{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem}
 .times{margin-block:1.35rem 1.6rem;border-bottom:1px solid #fff4;padding-bottom:1.3rem;color:#ccd4d3}
@@ -101,6 +101,7 @@
   .lunar-table table{font-size:.9rem}
   .lunar-table td,.lunar-table th{padding:.75rem .4rem}
   .times,.span-line,.span-line strong{font-size:.9rem}
+  .times strong{font-size:clamp(1.18rem,6vw,1.5rem)}
   .duration figcaption,.lunar-table caption{font-size:.72rem;letter-spacing:.045em}
 }
 @media print{
