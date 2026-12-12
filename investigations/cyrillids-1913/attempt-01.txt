@@ -1,0 +1,267 @@
+PAZNERIA    /    INVESTIGATIONS    /    CASE 006
+Jordan Moren & ChatGPT    /    12 December 2026    /    Attempt 01
+
+The Great Meteor Procession of 1913
+===================================
+
+How far can we follow the fireballs? The reports span roughly 11,000 km. We found no
+verified sighting beyond the known limits. The question remains open.
+
+At 00:40 on 10 February, the crew of J. C. Vinnen saw a bright object grow and break up.
+More than a hundred lights followed. The crew traced their path from Orion to the
+Southern Cross. The ship was south of the equator, thousands of kilometres from the
+Canadian towns where people had watched groups of lights cross the evening sky. The
+account leaves open how much farther the lights went. [1] [3] [4]
+
+The last ship and the first town
+--------------------------------
+
+Olson and Hutcheon reported seven additional vessels in 2013 and gave a ground track of
+roughly 11,000 km. We can reproduce that scale by measuring the shortest distance over
+Earth’s surface between two reported observing sites. Each bar below joins a Canadian
+locality to a ship. The dashed line marks a different quantity proposed in a later
+study. [3] [7]
+
+Observer separation on WGS 84
+Didsbury to Newlands         9,721 km
+Pense to J. C. Vinnen       10,595 km
+Didsbury to J. C. Vinnen    11,251 km
+2018 ground track claim     ≥15,000 km
+
+We used the WGS 84 ellipsoid. We placed Didsbury at 51.66° N, 114.14° W. Chant places
+Pense at 50°25′ N, 104°59′ W. Newlands was reported at 3°20′ S, 32°30′ W. The estimate
+for J. C. Vinnen, 14°41′ S, 24°29′ W, comes from interpolating between noon positions.
+The last kilometre only indicates how the arithmetic rounds. [1] [2] [3] [4]
+
+A clock in Alberta
+------------------
+
+We checked page 1 of the Didsbury Pioneer. L. A. Loveland and others reported ten to
+fifteen shooting stars and many smaller lights moving west to east about 7:15 on Sunday
+night. The item gives no exact site or time standard. Mountain Standard Time would put
+it at 02:15 Universal Time on 10 February, ten minutes after the onset near Brampton,
+Ontario. A southeastbound group should reach Alberta first. Clock error, a later group
+or an unrelated event could explain the timing. [1] [2]
+
+The observers at Pense describe lights overhead. Starting there shortens the comparison
+by about 656 km. The observers at either end could have seen different fragments, some
+far from the point directly above them. [1]
+
+The 2013 article also says the track exceeded 7,000 miles. That is 11,265 km in statute
+miles, about 14 km longer than the Didsbury comparison. The two locations reproduce the
+rounded scale. A strict lower bound on the track would require information about the
+sight lines. [3]
+
+Twenty positions in a ship’s log
+================================
+
+A weather record without a ship name may preserve the journey of J. C. Vinnen. Can we
+tell if the ship appears twice in the evidence?
+
+The published photograph of the German register shows four days of observations. Between
+the finer noon entries, blue figures give whole degrees of latitude and longitude. Two
+AI readings agreed on the following values. One reading was made without seeing the
+weather data. [4] [5]
+
+The blue latitude figures, in degrees south
+-------------------------------------------
+
+February 1913   04:00   08:00   Noon   16:00   20:00   Midnight
+8               19      18      —      17      17      16
+9               16      16      —      15      15      14
+10              14      13      —      13      12      12
+11              12      11      —      11      10      10
+
+All twenty blue longitudes read 24° W. Dashes mark untested noon positions. Midnight
+ends the date shown. South and west follow the published location. The source photograph
+is linked on page 5. [4]
+
+A four-day comparison
+---------------------
+
+For the weather comparison we rounded the local-to-Greenwich correction at 24° W to two
+hours. We searched deck 156 in the International Comprehensive Ocean-Atmosphere Data Set
+(ICOADS), using the local date, hour and degree pair. Each of the 20 cells contained
+exactly one report. Shifting the series four hours either way left 12 matches. Shifting
+it eight hours left five. Successive positions are correlated and the initial near match
+suggested this test. We cannot assign a chance probability. [5] [6]
+
+Across all 24 rows, the separate reading of sea temperatures agreed to a tenth of a
+degree Celsius in 17 of 18 unflagged readings and four of six uncertain ones. At 04:00
+on 11 February the reader saw 25.8 °C where the weather series gives 24.8 °C. The
+comparison preserves that discrepancy.
+
+One likely source for both records
+----------------------------------
+
+The midnight row ending 9 February points to 0ACW0H at 02:00 UT, 14° S, 24° W. Its
+coarse location is about 92 km from the interpolated ship position. We propose a link to
+J. C. Vinnen. A shared original would explain the agreement. The weather row adds no
+independent meteor witness. [3] [4] [5]
+
+For the meteor itself, we added four minutes per degree west at the estimated ship
+longitude. The reported 00:40–00:50 local mean time becomes about 02:18–02:28 UT. The
+ship’s clock, interpolation and the published translation all add uncertainty. We could
+not fully read the handwritten remarks. [3] [4]
+
+Two crews worth looking for
+===========================
+
+We screened 3,129 weather reports across the Atlantic region on 9–10 February. Two
+possible observing sites stand out. Neither has a confirmed sighting. [5]
+
+A route to guide the search
+---------------------------
+
+Assume the lights passed directly above Pense and the reported position of Julia Park at
+4°41′ S, 32°44′ W. Both choices simplify witness descriptions. Put a reference point 60
+km high and move it at an angular rate of 8 km/s divided by 6,431 km. Rotate the second
+position east during transit, solve again for travel time and trace the shorter arc in
+space. Rotate back to find where the point would appear above the moving Earth. These
+assumptions give a search corridor. [1] [3]
+
+Set closest approach to Toronto’s High Park at 02:05 UT, using an onset near Brampton as
+an approximate local clock. For each observer, project the nearest point onto the local
+sky. The results use ideal horizons and a 10 m eye height at sea. Clocks, refraction,
+cloud and haze could change the comparison. The last two rows assume the lights kept
+going.
+
+Location         Status         Closest pass, UT   Elevation
+J. C. Vinnen     Known report   02:24              43°
+0ACW0F           Weather only   02:24              7.9°
+Charles Gounod   Weather only   02:34              9.5°
+
+A clear sky at 19° S, 26° W
+---------------------------
+
+At 02:00 UT on the 10th, report 0ACW0F gives cloud code 0. The name is blank. The flag
+DUPS = 1 marks the record chosen from a duplicate group. A different copy could carry
+the ship’s name or a log number. We could not inspect that group. The model places the
+pass about 24 minutes later, towards the northeast. The ship and J. C. Vinnen could see
+some of the same sky. A log describing bearings or identifiable stars would help
+establish how far the lights continued. [5] [6] [9]
+
+A French name south of Africa
+-----------------------------
+
+Deck 706 lists Charles Gounod as FR000912. Linear interpolation between noon UT records
+0ACUNM and 0ACX5Y puts it near 41.56° S, 12.08° E. We also withheld twelve noon
+positions in turn and interpolated each from the days on either side. The median error
+over these two-day intervals was 45 km. The nominal pass would occur about 15,866 km
+along the route from the point nearest Didsbury. This requires another 4,600 km of
+activity beyond J. C. Vinnen. [5]
+
+We varied height from 40 to 100 km, speed from 7.5 to 12 km/s and the anchors by up to
+50 km north or south and 60 km east or west respectively. The 144 trials put the lights
+4.1°–23.6° up at Charles Gounod. Adding a ±1° grid in each coordinate at 0ACW0F gave
+1.25°–34.67° in 1,296 trials. These are scenario ranges, without statistical weights.
+
+What the published curves say
+=============================
+
+The 2018 paper raises two separate questions. Where does the longer distance come from?
+Which speed belongs to the purple curve as it climbs out of the atmosphere? [7]
+
+The difference between a chain and a track
+------------------------------------------
+
+Beech and Comte give a ground track of at least 15,000 km. They also discuss a long
+chain of fragments before atmospheric entry. Its length in space does not tell us the
+distance over which observers saw light. We found no additional endpoint or calculation
+in the paper that bridges the gap. Koten and colleagues repeat the 15,000 km scale in
+2026. Their introduction adds no new terminal witness. [7] [8]
+
+Even a generous visibility check illustrates the difficulty. On a sphere of radius R =
+6,371 km, the horizon distance along Earth’s surface from height h is R × arccos(R / (R
++ h)), with angles in radians. Add the horizon arcs of both observers at 1.03 km and
+0.01 km and two lights at 120 km to the spherical site separation of 11,259 km. The
+result is about 13,839 km. This bounds the shorter arc between two points beneath
+visible lights for straight rays. A curved path or an unseen continuation could be
+longer.
+
+Match the same ground range on both plots
+-----------------------------------------
+
+Take the 1,000 kg example entering at 12 km/s, 12.33° below horizontal at 300 km. Follow
+the fifth curve in Figure 2 back up to 100 km. The rightmost rising branch reaches that
+height near 4,743 km of ground range. Figure 2 begins at 1,000 km. Figure 3 begins at
+zero. Find that same ground range on Figure 3 and read the speed there. [7]
+
+Reading for the 12.33° curve    Ground range   Height            Speed
+Figure 2 caption                Unspecified    Return to space   8.6 km/s
+Figures 2 and 3, ascending      ≈ 4,743 km     100 km            ≈ 8.03 km/s
+Where Figure 3 gives 8.6 km/s   ≈ 2,856 km     42–43 km          8.6 km/s
+
+Two AI analyses used colour and brightness separately to read the same images. They both
+yielded about 8.03 km/s. Shifting the trace by three vertical pixels and each axis
+endpoint by one gives 7.96–8.09 km/s. This tests reading precision only. At a later,
+higher exit, gravity and drag would further slow the rising body under the stated model.
+
+What would settle it
+--------------------
+
+The caption refers to a return to space without specifying a height. Our 100 km
+comparison uses the top of the height plot. The authors’ output table and definition of
+exit could distinguish a caption issue from a difference in the curves or labels. We
+lack their fitted density profile. The plots alone cannot settle the actual speed in
+1913, identify the parent object or determine whether any fragment survived. [7]
+
+How to check the evidence
+=========================
+
+Sources consulted 12 December 2026. The links below point to the record, an access copy
+or the data catalogue. OCR denotes machine-read text.
+
+[1] C. A. Chant, “An Extraordinary Meteoric Display,” Journal of the Royal Astronomical
+Society of Canada 7 (1913), pp. 145–215. See pp. 151, 194 and 198 for Pense and the
+Ontario clock. Reprint, CIHM 88431, OCR.
+https://archive.org/details/cihm_88431
+
+[2] Didsbury Pioneer, 12 February 1913, issue 7, p. 1, middle column, Around the Town.
+University of Alberta, DBP_1913021201. Page image checked for the names and printed
+time.
+https://archive.org/details/DBP_1913021201/mode/1up?q=shooting
+
+[3] D. W. Olson and S. Hutcheon, “The Great Meteor Procession of 1913,” Sky & Telescope
+125(2), February 2013, pp. 32–34. Access copy with interleaved columns. See p. 34 for J.
+C. Vinnen.
+https://www.scribd.com/document/544658904/Sky-Telescope-201302
+
+[4] Deutscher Wetterdienst, J. C. Vinnen meteorological register, 8–11 February 1913.
+Published photograph and position caption in Space.com, “Astronomer Sleuths Chase
+100-Year-Old Meteor Mystery (Photos)”.
+https://www.space.com/19410-100-year-meteor-mystery-photos.html
+
+[5] NOAA / NCEI and ICOADS contributors, Release 3.1, final untrimmed
+IMMA1_R3.1.0_1913-02.gz. Deck 156, source 4, 0ACW0H and 0ACW0F. Deck 706, FR000912.
+Region 55° S–48° N, 85° W–25° E.
+https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/
+
+[6] S. R. Smith et al., The International Maritime Meteorological Archive (IMMA) Format,
+abbreviated edition, Table D8, pp. 74–75. Code 1 identifies the preferred member of a
+duplicate group.
+https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/doc/R3.0-imma1_short.pdf#page=74
+
+[7] M. Beech and M. Comte, “The Chant Meteor Procession of 1913 – Towards a Descriptive
+Model,” American Journal of Astronomy and Astrophysics 6 (2018), pp. 31–38. See p. 31,
+Figs. 2–3 on pp. 35–36 and p. 37.
+https://doi.org/10.11648/j.ajaa.20180602.11
+
+[8] P. Koten et al., “Meteor clusters: tracing meteoroid fragmentation in near-Earth
+space,” 2026, arXiv:2604.07887, p. 1, introduction. Used here to trace the later
+distance claim.
+https://arxiv.org/abs/2604.07887
+
+[9] NOAA National Centers for Environmental Information, ICOADS product page. The public
+research contact can advise on source records. The priority is to establish whether
+0ACW0F can be connected to another copy or an original register.
+https://www.ncei.noaa.gov/products/international-comprehensive-ocean-atmosphere-data-set
+
+Scope and review
+----------------
+
+A search of machine-readable text from 26 selected Brazilian and Cuban issues and
+additional multilingual newspaper indexes yielded no further verified witness. Many
+dates, manuscripts and scans remain unchecked. The tables and scale diagram are our
+calculations and transcriptions. No archive imagery is reproduced. This assessment has
+not been submitted for institutional review or externally peer reviewed.

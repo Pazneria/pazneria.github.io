@@ -1,0 +1,30 @@
+.cy-plots .cy-paper{padding:clamp(.9rem,2.2vw,1.65rem);background:#102b3c;color:#fff}
+.cy-plots h3{font-size:clamp(1.35rem,2vw,1.7rem);letter-spacing:-.02em}
+.cy-plots p{color:#d9e6eb;line-height:1.55;margin-top:.65rem}
+.cy-plots .cy-switch:not([hidden]){display:flex;gap:.65rem;flex-wrap:wrap;margin-top:1.1rem}
+.cy-plots button,.cy-plots .cy-pair a{padding:.7rem .85rem;color:#fff;border:1px solid #84a5b4;font-size:.94rem;border-radius:3px;min-height:44px}
+.cy-plots [aria-pressed=true]{background:#ffbf85;color:#112230;border-color:#ffbf85}
+.cy-plots button:hover,.cy-plots .cy-pair a:hover{border-color:#ffbf85}
+.cy-plots :is(a,button):focus-visible{outline:3px solid #ffe4a0;outline-offset:4px}
+.cy-plots .cy-reading{display:grid;grid-template-columns:1.23fr 1fr 1fr;gap:.5rem;padding-block:.95rem;margin-block:1.15rem;border-block:1px solid #ffffff40;color:#cadce5;font-size:clamp(.82rem,1.3vw,.98rem)}
+.cy-plots strong{display:block;font-size:clamp(.99rem,2.3vw,1.48rem);color:#ffcd98;font-variant-numeric:tabular-nums}
+.cy-plots .cy-pair{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.cy-plots .cy-graph{position:relative}
+.cy-plots .cy-graph img,.cy-plots .cy-graph svg{display:block;width:100%;height:auto}
+.cy-plots .cy-graph svg{position:absolute;inset:0;pointer-events:none;fill:none;stroke:#a23e00}
+.cy-plots path{stroke-width:1.55;stroke-dasharray:5 4}
+.cy-plots circle{stroke-width:3}
+.cy-plots .cy-pair a{display:block;text-align:center;margin-top:.7rem;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:560px){
+ .cy-plots .cy-pair{grid-template-columns:1fr;gap:1.4rem}
+ .cy-plots button{padding-inline:.68rem;font-size:.87rem}
+ .cy-plots .cy-reading{font-size:.8rem;gap:.3rem}
+ .cy-plots strong{font-size:.96rem}
+ .cy-plots .cy-switch:not([hidden]){gap:.45rem}
+}
+@media print{
+ .cy-plots .cy-paper{background:white;border:1px solid #999}
+ .cy-plots .cy-paper *{color:black}
+ .cy-plots .cy-pair{grid-template-columns:1fr 1fr}
+ .cy-plots .cy-switch:not([hidden]),.cy-plots .cy-pair a{display:none}
+}
