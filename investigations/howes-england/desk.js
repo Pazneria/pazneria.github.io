@@ -1,8 +1,8 @@
 // Let the site's image viewer handle the same three points from the key and the photo.
 const desk = document.querySelector('[data-howe-desk]');
-const links = [...desk.querySelectorAll('nav a')];
+const links = [...desk.querySelectorAll('.hd-strip a')];
 const entries = links.map(a => document.getElementById(a.hash.slice(1)));
-const nav = desk.querySelector('nav');
+const nav = desk.querySelector('.hd-strip');
 const statusLine = document.createElement('p');
 statusLine.className = 'hd-live';
 statusLine.setAttribute('role', 'status');
