@@ -1,10 +1,10 @@
 .hd{container-type:inline-size;margin:2rem 0;scroll-margin-top:20px;color:#142525;font:1rem/1.45 DM,sans-serif}
 .hd a{text-decoration:underline;text-underline-offset:.2em}
-.hd nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:10px;gap:6px;background:#1b2525;border-radius:6px 6px 0 0}
-.hd nav a{display:block;padding:4px 4px 6px;background:#283434;color:#f7f4ee;font-weight:500;font-size:.85rem;text-decoration:none;text-align:center;border-radius:3px}
-.hd nav a[aria-current],.hd nav a:hover{background:#ffc398;color:#141e1e}
-.hd nav img{display:block;width:100%;aspect-ratio:1.8;object-fit:cover;margin-bottom:6px}
-.hd nav a:not(:hover):not([aria-current]) img{filter:saturate(.4);opacity:.78}
+.hd .hd-strip{display:grid;align-items:stretch;grid-template-columns:repeat(6,minmax(0,1fr));padding:10px;gap:6px;background:#1b2525;border-radius:6px 6px 0 0}
+.hd .hd-strip a{display:block;cursor:pointer;padding:4px 4px 6px;background:#283434;color:#f7f4ee;font-weight:500;font-size:.85rem;text-decoration:none;text-align:center;border-radius:3px}
+.hd .hd-strip a[aria-current],.hd .hd-strip a:hover{background:#ffc398;color:#141e1e}
+.hd .hd-strip img{display:block;width:100%;aspect-ratio:1.8;object-fit:cover;margin-bottom:6px}
+.hd .hd-strip a:not(:hover):not([aria-current]) img{filter:saturate(.4);opacity:.78}
 .hd .hd-entry{padding:clamp(14px,2.5cqw,26px);background:#eee9dd;border:1px solid #cfc8b8;border-top:none;scroll-margin-top:18px}
 .hd [hidden]{display:none!important}
 .hd-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.35rem}
@@ -33,7 +33,7 @@
 .hd figcaption a{color:var(--rust);display:inline-block}
 .hd-enlarge{float:right;margin-left:.8rem}
 .hd :focus-visible{outline:3px solid #897127;outline-offset:3px}
-.hd nav :focus-visible{outline:2px solid white;outline-offset:1px}
+.hd .hd-strip :focus-visible{outline:2px solid white;outline-offset:1px}
 .hd-live{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 @container(max-width:690px){
   .hd-pair{grid-template-columns:1fr}
@@ -41,11 +41,15 @@
   .hd-head>a{padding:10px 12px}
   .hd-frame{min-height:0}
   #view-island .hd-mat{max-width:248px}
-  .hd nav{grid-template-columns:repeat(3,1fr);gap:5px;padding:7px}
-  .hd nav img{aspect-ratio:2.4;margin-bottom:3px}
-  .hd nav a{font-size:.78rem;padding-bottom:4px}
+  .hd .hd-strip{grid-template-columns:repeat(3,1fr);gap:5px;padding:7px}
+  .hd .hd-strip img{aspect-ratio:2.4;margin-bottom:3px}
+  .hd .hd-strip a{font-size:.78rem;padding-bottom:4px}
   .hd .hd-pin{width:24px;height:24px}
   .hd .hd-enlarge{float:none;margin:0;display:block}
 }
 @media(prefers-reduced-motion:reduce){.hd .hd-pin{transition:none}}
-@media print{.hd nav,.hd-enlarge{display:none}.hd .hd-entry[hidden]{display:block!important}.hd-entry{break-inside:avoid}}
+@media print{.hd .hd-strip,.hd-enlarge{display:none}.hd .hd-entry[hidden]{display:block!important}.hd-entry{break-inside:avoid}}
+
+/* Offset the two markers on the same gable without moving their inspection targets. */
+#view-court .hd-pin[data-spot="0"]{margin-left:-10px;margin-top:6px}
+#view-court .hd-pin[data-spot="1"]{margin-left:6px;margin-top:-6px}

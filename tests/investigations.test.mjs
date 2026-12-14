@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
 import {readFileSync,existsSync} from 'node:fs';
 import {categories} from '../projects.js';
@@ -75,5 +76,18 @@ test('Mount Tom ray intersects terrain at eye height and clears it at 366 m',()=
  for(const [idx,want] of [[2,1],[3,-7.9]]){
    const closest=Math.min(...rows.map(row=>row[idx]-row[1]));
    assert.ok(Math.abs(closest-want)<.1);
+ }
+});
+
+test('global search loads the current investigation index on every hub page',()=>{
+ const module='/assets/js/investigations.js';
+ const hash=createHash('sha256').update(read(module).replaceAll('\r\n','\n')).digest('hex').slice(0,10);
+ const hubs=[...Object.values(categories).map(c=>c[1]),...books.map(b=>b.href),'/scenes/',home,home+'open/',home+'resolved/',...cases.map(c=>c.href)];
+ for(const p of hubs){
+   const page=html(p);
+   if(!page.includes('/assets/js/discover.js'))continue;
+   const map=page.match(/<script type="importmap">(.*?)<\/script>/);
+   assert.ok(map && map.index<page.indexOf('/assets/js/discover.js'),p);
+   assert.equal(JSON.parse(map[1]).imports[module],module+'?v='+hash,p);
  }
 });

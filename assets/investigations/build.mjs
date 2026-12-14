@@ -167,6 +167,7 @@ function article(c,next){
 }
 export function buildInvestigations(emit, versioned){
  const cases = entries();
+ writeFileSync('assets/js/investigations.js','export default '+JSON.stringify(cases.map(({title,href,image,descriptionIndex:description})=>({title,href,image,description,kind:'Investigation'})))+';\n');
  const head = modules => `<link rel="preload" href="/assets/fonts/instrument-serif-regular.woff2" as="font" type="font/woff2" crossorigin>`+
    ['archive',...modules].map(m=>`<link rel="stylesheet" href="${versioned(assets+m+'.css')}"><script type="module" src="${versioned(assets+m+'.js')}"></script>`).join('')+
    '<noscript><style>.pair>div:first-child{display:none}.pair>div+div{clip-path:none!important}</style></noscript>';
@@ -184,5 +185,4 @@ export function buildInvestigations(emit, versioned){
    const links=c.notes.length?'<link rel="stylesheet" href="'+versioned(assets+'notes.css')+'">':'';
    emit(c.href,'investigations',c.title,article(c,cases.length>1?cases[(i+1)%cases.length]:null),{description:c.description,image:c.image,head:head(modules)+extra+links});
  });
- writeFileSync('assets/js/investigations.js','export default '+JSON.stringify(cases.map(({title,href,image,descriptionIndex:description})=>({title,href,image,description,kind:'Investigation'})))+';\n');
 }

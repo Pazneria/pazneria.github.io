@@ -113,7 +113,8 @@ function emit(route,page,title,body,meta={}){
 <link rel="icon" href="/assets/images/pazneria.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/discover.css"><link rel="stylesheet" href="${versioned('/assets/css/views.css')}">
-${meta.independent?'':'<script type="module" src="/assets/js/discover.js?v=archive"></script>'}${meta.head||''}
+${meta.independent?'':`<script type="importmap">{"imports":{"/assets/js/investigations.js":"${versioned('/assets/js/investigations.js')}"}}</script>
+<script type="module" src="/assets/js/discover.js?v=archive"></script>`}${meta.head||''}
 ${page==='scenes'?'<script type="module" src="/assets/js/scenes.js"></script>':''}
 <noscript><style>.display,.more,.save,.find,.rail,.saved,#notice{display:none!important}</style></noscript>
 </head><body data-page="${page}">${sprite}${meta.independent?`<header class="mast"><div class="wrap top">${logo}</div></header>`:header(page)}
@@ -122,9 +123,10 @@ ${page==='scenes'?'<script type="module" src="/assets/js/scenes.js"></script>':'
 <footer><div class="wrap">${logo}<a href="https://github.com/Pazneria">${icon('github')}GitHub</a></div></footer>
 ${meta.independent?'':dialogs}</body></html>`);
 }
+// Write the search index before versioning its module URL on any page.
+buildInvestigations(emit,versioned);
 for(const page of pages) emit(page==='scenes'?'/scenes/':url(page),page,page==='scenes'?'Walkable Worlds':label(page),page==='scenes'?scenes():page==='reading'?shelf():(page==='home'?showcase():'')+directory(page));
 for(const b of books)emit('/reading/'+b.id+'/','reading',b.title,reader(b));
-buildInvestigations(emit,versioned);
 writeFileSync('assets/js/books.js','export default '+JSON.stringify(books.map(b=>({id:b.id,title:b.title,description:b.subtitle,href:'/reading/'+b.id+'/'})))+';\n');
 
 
