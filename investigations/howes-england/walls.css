@@ -1,0 +1,12 @@
+.hw-test{margin:2rem 0;background:#1b2525;color:#f8f4ec;padding:clamp(16px,3vw,30px);font:1rem/1.55 DM,sans-serif;border-radius:6px}
+.hw-test p{margin:0 0 1rem}
+.hw-test .hw-question{font:400 clamp(1.9rem,3.3vw,2.6rem)/1.12 var(--display);margin-bottom:.6rem}
+.hw-test a{color:#ffc49f;text-decoration:underline;text-underline-offset:3px}
+.hw-options{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hw-options img{width:100%;height:auto;display:block}
+.hw-test .hw-options figcaption{font-size:.78rem;color:#d0d5ce;margin-top:6px}
+.hw-options button{background:#334342;border:1px solid #768682;width:100%;min-height:44px;color:#fff;font:600 1rem DM,sans-serif}
+.hw-options button[aria-pressed=true],.hw-options button:hover{color:#172122;background:#ffc398}
+.hw-test .hw-response{margin:1rem 0 0;padding-top:1rem;border-top:1px solid #627171}
+.hw-test :focus-visible{outline:3px solid #ffc398;outline-offset:3px}
+@media(max-width:540px){.hw-options{grid-template-columns:1fr}.hw-options figure{position:relative}.hw-options button{position:absolute;top:.4rem;left:.4rem;width:5rem;background:#1c2424eb;min-height:38px;font-size:.88rem}}
