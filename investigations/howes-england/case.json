@@ -1,0 +1,412 @@
+{
+  "id": 8,
+  "title": "A tennis court in the ruins",
+  "subject": "Photography",
+  "period": "Undated",
+  "published": "2026-12-14",
+  "description": "An architect’s English photographs lead from a ruined palace to a restaurant that opened at least twenty years too late. Six proposed locations and two still to find.",
+  "tags": [
+    "Lois Lilley Howe",
+    "Historic New England",
+    "England",
+    "Wolvesey Castle",
+    "Winchester",
+    "Cheyney Court",
+    "Bradford-on-Avon",
+    "Three Gables",
+    "Plymouth",
+    "Island House",
+    "Clovelly",
+    "Boscastle",
+    "Kenilworth",
+    "architecture",
+    "PC102.080"
+  ],
+  "lead": "A woman walks across a lawn. To her left, a tennis net. Behind her, the ruins of what the catalog calls a church. Where in England did Lois Lilley Howe take this photograph?",
+  "finding": "Proposed identification",
+  "review": "Submitted for review",
+  "institution": "Historic New England",
+  "notice": "On 14 December 2026 we sent Historic New England six proposed locations and asked the archive to review the date of the restaurant photograph, 28240-A. The archive has yet to confirm the identifications.",
+  "cover": "cover.svg",
+  "coverAlt": "An illustrated tennis net and a solitary figure below a ruined stone wall at sunset.",
+  "original": {
+    "src": "cover.svg",
+    "alt": "Illustration of a lawn and net in front of five pointed arches and a single round-headed opening.",
+    "caption": "Our reconstruction, adapted from Peter Trimming’s 2009 photograph under CC BY-SA 2.0. The visitor, net, lawn and light are imagined. See Howe’s negative 28237-A at Historic New England.",
+    "source": 3
+  },
+  "chapters": [
+    {
+      "id": "howe",
+      "heading": "An architect’s eye",
+      "short": "Lois Lilley Howe",
+      "blocks": [
+        "Lois Lilley Howe, an architect in Cambridge, Massachusetts, kept scrapbooks of windows, fireplaces, stables and barns. At South Wraxall Manor in Wiltshire, she photographed the approach to the house. She also gave the drawing-room mantel a whole photograph of its own.[2][34][35]",
+        "Historic New England holds thirteen negatives in her England series. Five have secure place names. For the other eight we had clues as good as a restaurant sign and as faint as a bend in a road.[1]",
+        "One odd detail was already in the catalog. Whoever described the ruined church had spotted what looked like a tennis court. We started with the wall.[3]"
+      ]
+    },
+    {
+      "id": "walls",
+      "heading": "We picked the wrong castle",
+      "short": "Two walls",
+      "blocks": [
+        {
+          "type": "instrument",
+          "name": "walls"
+        },
+        "Wall A is the Great Hall at Kenilworth Castle. The scale looked right, and so did the two tall openings on the right. Then we noticed the daylight. At Kenilworth you can see sky through the windows. In Howe’s picture the arches frame solid stone.[3][5]",
+        "Another negative gave us a reason to try Winchester. In 28241-A a long stable block meets a timber-framed house at the end of a lawn. The buildings fit the Old Stables and Cheyney Court in Cathedral Close. A short walk away are the ruins of the medieval bishops’ palace.[10][11][12][13]",
+        "That’s Wall B, the north wall of the East Hall at Wolvesey Castle. The five pointed arches are shallow recesses. One survives on the left, two have lost their tops in the middle and the pair on the right sit under a single high opening. Even the broken parts match.[4][6]",
+        "That left the tennis net. Lady Laura Ridding recalled that her husband George made a tennis ground among the palace ruins in 1878. A photograph by H. W. Salmon, published in 1906, shows the nets in front of the same wall. Ivy covers much of the stonework. Neither year dates Howe’s visit.[7][8]"
+      ]
+    },
+    {
+      "id": "matches",
+      "heading": "Six places to compare",
+      "short": "Six comparisons",
+      "blocks": [
+        "Choose a photograph, then select a number to enlarge the detail. Each link to Howe’s scan opens the archive record in a new tab. The color photographs here are later views of the places we propose.",
+        {
+          "type": "instrument",
+          "name": "desk"
+        },
+        "Look at the tops of the chimneys on Island House in Plymouth. They don’t match. Historic England records bomb damage in 1941 and restoration in 1948. The street fork, the attic window and the stonework beneath the nearer chimney still match. The records don’t say when the chimney tops changed.[19][20][21][22]",
+        "At Clovelly you can follow the village street under a house, then look down to two very different balconies on the shore. At Boscastle the waterwheel settles which side of the mill Howe saw. The listed building record puts it at the back.[23][24][25][26][27][28]"
+      ]
+    },
+    {
+      "id": "restaurant",
+      "heading": "The sign that rules out 1911",
+      "short": "The date problem",
+      "blocks": [
+        "Historic New England places the restaurant in Burford and dates the negative to 1893–1911. The catalog even supplies the name on the sign, Three Gables. The building with those three doors and the unusually narrow window beside the chimney stands at 1–2 St Margaret’s Street in Bradford-on-Avon.[14][15][16]",
+        "The Bradford on Avon Museum says the former Queen’s Head became the Three Gables restaurant in 1931. Ravello, which occupies the building today, puts the sale in 1931 and the reopening in 1932.[17][18]",
+        "Take the earlier year. A photograph showing the restaurant under that name would still fall at least twenty years after the catalog’s latest date. The sign gives us an earliest plausible year for one negative. We don’t know how long it hung there."
+      ]
+    },
+    {
+      "id": "itinerary",
+      "heading": "Did these pictures come from one trip?",
+      "short": "The itinerary",
+      "blocks": [
+        "Howe had a memorable reason to go to Europe in 1892. She won $500 for placing second in the competition to design the Woman’s Building at the Chicago World’s Fair. The money helped pay for a fifteen-month tour with her mother and sisters. They returned in 1893.[2][9]",
+        "The restaurant rules out that tour for the complete set. There’s a quieter clue in a photograph the archive already names. At Compton Wynyates the clipped yews surround a pool. Warwickshire’s historic environment record dates the topiary garden to 1895. Some formal garden features appear on an 1886 map, so the precise layout matters.[38][39][40]",
+        "The negatives carry consecutive numbers, from 28232-A to 28244-A. Read them in order and Winchester turns up twice. The palace comes just after Stonehenge. The stables come four numbers later, with a street, a garden and the restaurant in between.[1][3][10][14][30][36][37][38]",
+        {
+          "type": "instrument",
+          "name": "sequence"
+        },
+        "If all six proposals hold, eleven photographs show nine distinct sites, two of them in Winchester. To put those sites in travel order we’d need a dated record of the journey. The negative numbers alone can’t do it."
+      ]
+    },
+    {
+      "id": "unknown",
+      "heading": "Two we couldn’t place",
+      "short": "Two still open",
+      "blocks": [
+        {
+          "type": "instrument",
+          "name": "openviews"
+        },
+        "Two nearby negative numbers led us to try Wiltshire for the cottage. The Thatched Cottage at Nettleton has much the same pale walls and a chimney at either end. Its roof rises over two windows, though, and the wall meets the house differently. Alterations complicate the comparison. We have too little to give Howe’s cottage an address.[29][31][32]",
+        "Broadway in Worcestershire has promising grass verges. In the views we checked there, in Burford and in Chipping Campden, we couldn’t line up the verge, the bend, the long wall and the tall blank gable across the road. That’s where we stopped.[30][33]"
+      ]
+    }
+  ],
+  "conclusions": [
+    [
+      "Six proposed locations",
+      "Two views in Winchester and one each in Bradford-on-Avon, Plymouth, Clovelly and Boscastle. The proposals rest on features that line up across the frame. A photograph of another site with the same arrangement would be grounds to revisit a match."
+    ],
+    [
+      "One date to review",
+      "The Three Gables name points to the early 1930s or later for 28240-A. A dated earlier use of the name at that address would change that conclusion.[14][17][18]"
+    ],
+    [
+      "Two places still open",
+      "The cottage and the curving street remain unidentified. We also lack dates for a journey linking the photographs."
+    ]
+  ],
+  "updates": [
+    [
+      "2026-12-14",
+      "Published the comparisons, the two open questions and the evidence for reviewing the date of 28240-A."
+    ]
+  ],
+  "credits": "Howe’s negatives are linked at Historic New England.[1][42] Cover drawing adapted from Peter Trimming’s photograph, with an imagined foreground and sky, CC BY-SA 2.0.[4][43] Peter Trimming, Marathon, Rose and Trev Clough, Richard Sutcliffe and Chris Downer supplied the Geograph views under CC BY-SA 2.0.[4][11][15][24][27][43] Kenilworth by DeFacto, CC BY-SA 4.0.[5][44] Island House by Reading Tom, CC BY 2.0.[20][45] Comparison photographs were converted to WebP, with resizing where needed. The thumbnails are cropped. We drew the two schematic sketches to illustrate the features of the unidentified scenes. They omit details and are not to scale. The numbered markers are overlays.",
+  "sources": [
+    {
+      "title": "Historic New England · England, PC102.080",
+      "url": "https://www.historicnewengland.org/explore/collections-access/gusn/395121",
+      "note": "Thirteen negatives credited to Lois Lilley Howe. The catalog groups them under the dates 1893–1911."
+    },
+    {
+      "title": "Elizabeth W. Reinhardt · Lois Lilley Howe, History Cambridge",
+      "url": "https://historycambridge.org/articles/lois-lilley-howe-by-elizabeth-w-reinhardt/",
+      "note": "Howe’s training, practice and scrapbooks of architectural details."
+    },
+    {
+      "title": "Historic New England · 28237-A, unidentified church",
+      "url": "https://www.historicnewengland.org/explore/collections-access/gusn/396104",
+      "note": "The description mentions a woman and a possible tennis court. Open the image to see the wall."
+    },
+    {
+      "title": "Peter Trimming · Wolvesey Castle, East Hall, 2009",
+      "url": "https://www.geograph.org.uk/photo/1316527",
+      "note": "Geograph 1316527. View looking north. CC BY-SA 2.0."
+    },
+    {
+      "title": "DeFacto · Kenilworth Castle Great Hall from the east, 2016",
+      "url": "https://commons.wikimedia.org/wiki/File:Kenilworth_Castle_Great_Hall_from_the_east_2016.jpg",
+      "note": "Wikimedia Commons. Compare the open windows. CC BY-SA 4.0."
+    },
+    {
+      "title": "Historic England · Wolvesey Palace, 1005535",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1005535",
+      "note": "Describes the row of blind arches on the inside of the hall’s north wall."
+    },
+    {
+      "title": "Lady Laura Ridding · George Ridding, Schoolmaster and Bishop, 1908, p. 149",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/George_Ridding%2C_schoolmaster_and_bishop%2C_forty-third_head_master_of_Winchester%2C_1866-1884%2C_first_bishop_of_Southwell%2C_1884-1904_%28IA_georgeriddingsch00riddiala%29.pdf#page=175",
+      "note": "Her account of making a tennis ground in the palace ruins in 1878. PDF page 175."
+    },
+    {
+      "title": "H. W. Salmon · Wolvesey Castle, published in 1906",
+      "url": "https://www.fromoldbooks.org/JeansHampshire/pages/212-WolveseyCastle/",
+      "note": "Plate opposite p. 212 in Memorials of Old Hampshire, edited by G. E. Jeans. Digitized by FromOldBooks.org. Look along the lower edge for the nets."
+    },
+    {
+      "title": "History Cambridge · Lois Lilley Howe, Pioneer Career Woman, Architect, Cambridge Citizen",
+      "url": "https://historycambridge.org/articles/lois-lilley-howe-pioneer-career-woman-architect-cambridge-citizen/page/2/",
+      "note": "The competition prize and the family’s 1892–93 tour of Europe."
+    },
+    {
+      "title": "Historic New England · 28241-A, street in unidentified town",
+      "url": "https://www.historicnewengland.org/explore/collections-access/gusn/396131",
+      "note": "The long building on the left meets a row of timber gables."
+    },
+    {
+      "title": "Marathon · Dome Alley, Winchester, 2024",
+      "url": "https://www.geograph.org.uk/photo/7715390",
+      "note": "Geograph 7715390. CC BY-SA 2.0."
+    },
+    {
+      "title": "Historic England · Cheyney Court, 1095517",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1095517",
+      "note": "The gabled building in Winchester Cathedral Close."
+    },
+    {
+      "title": "Historic England · The Old Stables, 1350656",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1350656",
+      "note": "The long range at the side of the courtyard."
+    },
+    {
+      "title": "Historic New England · 28240-A, unidentified restaurant, Burford",
+      "url": "https://www.historicnewengland.org/explore/collections-access/gusn/396130",
+      "note": "The description names Three Gables. Check the sign, the cataloged location and the date range."
+    },
+    {
+      "title": "Rose and Trev Clough · The Three Gables Restaurant",
+      "url": "https://www.geograph.org.uk/photo/2723494",
+      "note": "Geograph 2723494. The building seen from farther right. CC BY-SA 2.0."
+    },
+    {
+      "title": "Historic England · Three Gables Restaurant, 1300158",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1300158",
+      "note": "The building on St Margaret’s Street in Bradford-on-Avon."
+    },
+    {
+      "title": "Bradford on Avon Museum · The Queen’s Head",
+      "url": "https://www.bradfordonavonmuseum.co.uk/queens-head",
+      "note": "Dates the change to the Three Gables restaurant to 1931."
+    },
+    {
+      "title": "Ravello · The history of 1–2 St Margaret’s Street",
+      "url": "https://ravellos.co.uk/story.html",
+      "note": "Dates the sale to 1931 and the reopening as Three Gables to 1932."
+    },
+    {
+      "title": "Historic New England · 28242-A, street in unidentified town",
+      "url": "https://www.historicnewengland.org/explore/collections-access/gusn/396132",
+      "note": "A tall stone house at a fork, with two chimneys."
+    },
+    {
+      "title": "Reading Tom · Island House, 23 June 2012",
+      "url": "https://www.flickr.com/photos/16801915@N06/7481489084/",
+      "note": "New Street, Plymouth. Flickr 7481489084. CC BY 2.0."
+    },
+    {
+      "title": "Historic England · Island House, 1386438",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1386438",
+      "note": "The listed building at 9 The Barbican, Plymouth."
+    },
+    {
+      "title": "Historic England Archive · Island House, OWS01/17/194",
+      "url": "https://historicengland.org.uk/images-books/photos/item/OWS01/17/194",
+      "note": "Wartime damage in 1941 and restoration in 1948. The record does not date every alteration."
+    },
+    {
+      "title": "Historic New England · 28243-A, unidentified harbor",
+      "url": "https://www.historicnewengland.org/explore/collections-access/gusn/396133",
+      "note": "A vertical view from the water toward a hillside village."
+    },
+    {
+      "title": "Richard Sutcliffe · Clovelly, 1989",
+      "url": "https://www.geograph.org.uk/photo/5630205",
+      "note": "Geograph 5630205. The harbour from the pier. CC BY-SA 2.0."
+    },
+    {
+      "title": "Clovelly village guide · no. 17, Temple Bar Cottage",
+      "url": "https://www.clovelly.co.uk/wp-content/uploads/2024/04/79163-English-2024_Web-Ready.pdf#page=2",
+      "note": "The village guide describes the street passing beneath a house. See PDF page 2."
+    },
+    {
+      "title": "Historic New England · 28244-A, street in unidentified town",
+      "url": "https://www.historicnewengland.org/explore/collections-access/gusn/396134",
+      "note": "A wheel partly concealed by the stone boundary wall."
+    },
+    {
+      "title": "Chris Downer · Boscastle, the old mill, 2009",
+      "url": "https://www.geograph.org.uk/photo/1466260",
+      "note": "Geograph 1466260. CC BY-SA 2.0."
+    },
+    {
+      "title": "Historic England · The Old Mill, 1239395",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1239395",
+      "note": "Places the waterwheel at the rear of the mill."
+    },
+    {
+      "title": "Historic New England · 28234-A, unidentified house",
+      "url": "https://www.historicnewengland.org/explore/collections-access/gusn/396128",
+      "note": "A thatched house, a gate and a stepped roadside wall."
+    },
+    {
+      "title": "Historic New England · 28238-A, street in unidentified town",
+      "url": "https://www.historicnewengland.org/explore/collections-access/gusn/396116",
+      "note": "A road bending left past a parked car."
+    },
+    {
+      "title": "Ray Bird · Thatched Cottage, Nettleton, Wiltshire",
+      "url": "https://www.geograph.org.uk/photo/5781402",
+      "note": "Geograph 5781402. A candidate we could not substantiate."
+    },
+    {
+      "title": "Historic England · The Thatched Cottage, 1200717",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1200717",
+      "note": "The building at Nettleton has undergone alterations."
+    },
+    {
+      "title": "Wychavon District Council · Broadway Conservation Area Appraisal",
+      "url": "https://www.wychavon.gov.uk/component/fileman/file/Documents/Planning/Conservation%20Area%20Appraisals/Broadway%20Conservation%20Area%20Appraisal.pdf?container=fileman-files&routed=1#page=25",
+      "note": "See PDF page 25 for a comparison with the grass verges and stone buildings."
+    },
+    {
+      "title": "Historic New England · 28232-A, South Wraxall Manor",
+      "url": "https://www.historicnewengland.org/explore/collections-access/gusn/396138",
+      "note": "The approach to the house."
+    },
+    {
+      "title": "Historic New England · 28233-A, South Wraxall Manor",
+      "url": "https://www.historicnewengland.org/explore/collections-access/gusn/396037",
+      "note": "The drawing-room mantel."
+    },
+    {
+      "title": "Historic New England · 28235-A, Stonehenge",
+      "url": "https://www.historicnewengland.org/explore/collections-access/gusn/396126",
+      "note": "One of two photographs of Stonehenge."
+    },
+    {
+      "title": "Historic New England · 28236-A, Stonehenge",
+      "url": "https://www.historicnewengland.org/explore/collections-access/gusn/396135",
+      "note": "The wider view."
+    },
+    {
+      "title": "Historic New England · 28239-A, Compton Wynyates",
+      "url": "https://www.historicnewengland.org/explore/collections-access/gusn/396129",
+      "note": "The clipped yews around the pool."
+    },
+    {
+      "title": "Warwickshire Historic Environment Record · Topiary garden at Compton Wynyates",
+      "url": "https://www.ourwarwickshire.org.uk/content/catalogue_her/topiary-garden-at-compton-wynyates",
+      "note": "Dates the garden layout to 1895."
+    },
+    {
+      "title": "Warwickshire Historic Environment Record · Compton Wynyates Park",
+      "url": "https://www.ourwarwickshire.org.uk/content/catalogue_her/compton-wynyates-park",
+      "note": "An 1886 map shows earlier formal garden features."
+    },
+    {
+      "title": "Historic New England · Library and Archives",
+      "url": "https://www.historicnewengland.org/explore/library-archives/",
+      "note": "Public research and collections inquiries."
+    },
+    {
+      "title": "Historic New England · Reproductions",
+      "url": "https://www.historicnewengland.org/explore/reproductions/",
+      "note": "Publication and permission information for material in the collection."
+    },
+    {
+      "title": "Creative Commons · Attribution-ShareAlike 2.0",
+      "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "note": "License for the cover drawing and five of the comparison photographs."
+    },
+    {
+      "title": "Creative Commons · Attribution-ShareAlike 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "License for the Kenilworth photograph."
+    },
+    {
+      "title": "Creative Commons · Attribution 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "License for the Island House photograph."
+    }
+  ],
+  "downloads": [
+    [
+      "field-guide.pdf",
+      "Illustrated field guide"
+    ],
+    [
+      "attempt-01.txt",
+      "Text report and sources"
+    ],
+    [
+      "verification.zip",
+      "All 13 records and verification notes"
+    ]
+  ],
+  "question": "Where did Lois Lilley Howe take photographs 28234-A and 28238-A in England?",
+  "outcome": "open",
+  "brief": {
+    "context": "Historic New England holds two photographic negatives attributed to Lois Lilley Howe. One shows a thatched house beside a road. The other shows a street with a parked car.",
+    "sources": [
+      [
+        "Historic New England · 28234-A",
+        29
+      ],
+      [
+        "Historic New England · 28238-A",
+        30
+      ]
+    ]
+  },
+  "attempts": [
+    {
+      "date": "2026-12-14",
+      "model": "ChatGPT",
+      "summary": "We compared the thirteen English negatives with later photographs, building records and local histories. Six locations look convincing. The candidate streets and cottages failed to account for enough of the surroundings to identify 28234-A or 28238-A.",
+      "report": "attempt-01.txt"
+    }
+  ],
+  "actions": [
+    [
+      "For a fresh attempt",
+      "A second photograph showing where the gate meets the cottage wall, or a street view that includes both sides of the bend, would be useful.[29][30]"
+    ],
+    [
+      "Archive review",
+      "We’re waiting for Historic New England’s assessment of the six locations and the restaurant date. Its Library and Archives handles collection inquiries.[41]"
+    ]
+  ]
+}
