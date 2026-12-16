@@ -128,5 +128,10 @@
     "title": "NOAA, guidance for using its images",
     "url": "https://www.noaa.gov/noaa-collections/photo-library",
     "note": "Credit and non-endorsement guidance. We reproduce the U.S. government weather chart in rotated crops."
+  },
+  {
+    "title": "ICOADS Release 3.1.0, July 1907",
+    "url": "https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_1907-07.gz",
+    "note": "Original final untrimmed IMMA1 file, gzip. The first 37 reports from cast 10044328 in file order supply the Arctic half of the comparison."
   }
 ]

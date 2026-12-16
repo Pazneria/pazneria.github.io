@@ -16,6 +16,11 @@ export function checkHistory(c,slug,file,sources){
    if(!valid(a.date)||last>a.date||![a.model,a.summary,a.report].every(required)||seen.has(a.report))error('Each attempt needs a date, model, summary and distinct report, oldest first');
    last=a.date;seen.add(file(a.report));
  }
+ last='';
+ for(const e of c.reviewEvents||[]){
+   if(!valid(e.date)||last>e.date||!required(e.summary))error('Each review event needs a date and public summary, oldest first');
+   last=e.date;
+ }
  if(!c.actions.every(a=>Array.isArray(a)&&a.length===2&&a.every(required)))error('Each action needs a label and a description');
  if(c.outcome==='open'&&!c.brief)error('An open question needs an independent brief');
  if(c.brief){
@@ -48,9 +53,15 @@ export function openCard(c){
  </article>`;
 }
 export function history(c,cites){
+ // Interleave institutional updates without changing attempt numbers or reports.
+ const entries=c.attempts.map((a,i)=>({date:a.date,html:`<li><div><b>Attempt ${String(i+1).padStart(2,'0')}</b> · <time datetime="${a.date}">${stamp(a.date)}</time> · ${esc(a.model)}</div><p>${cites(a.summary)}</p><a href="./${a.report}">Read this attempt (${esc(a.report.split('.').pop().toUpperCase())}) ↗</a></li>`}));
+ for(const e of c.reviewEvents||[]){
+   entries.push({date:e.date,html:`<li><div><b>${esc(c.institution)}</b> · <time datetime="${e.date}">${stamp(e.date)}</time></div><p>${cites(e.summary)}</p></li>`});
+ }
+ entries.sort((a,b)=>a.date.localeCompare(b.date));
  return `<section class="chapter" id="attempts"><h2>Research history</h2>
  <div class="question-note"><b>${c.outcome==='resolved'?'Resolved':c.outcome==='open'?'Open question':'Original question'}</b>${esc(c.question)}</div>
- <ol class="attempt-list">${c.attempts.map((a,i)=>`<li><div><b>Attempt ${String(i+1).padStart(2,'0')}</b> · <time datetime="${a.date}">${stamp(a.date)}</time> · ${esc(a.model)}</div><p>${cites(a.summary)}</p><a href="./${a.report}">Read this attempt (${esc(a.report.split('.').pop().toUpperCase())}) ↗</a></li>`).join('')}</ol>
+ <ol class="attempt-list">${entries.map(e=>e.html).join('')}</ol>
  ${c.brief?`<a class="brief-link" href="./start/">Open the original question without our analysis ↗</a>`:''}</section>`;
 }
 // Only these author-selected fields may enter the starter page or plain-text export.

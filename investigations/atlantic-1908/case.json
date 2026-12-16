@@ -16,9 +16,9 @@
   ],
   "lead": "A single wind report reached tropical storm strength. The ship sits inside a loop of ink on the weather map, and that loop may owe its shape to the report itself.",
   "finding": "Inconclusive",
-  "review": "Submitted for review",
+  "review": "Response received",
   "institution": "NOAA · pressure data",
-  "notice": "We sent NOAA’s ICOADS team the evidence for repeated pressures on December 12, 2026. We have no reply to report as of that date. We made no request to change the Atlantic storm count.",
+  "notice": "On December 15, NOAA’s ICOADS team told us it had located all 37 pairs of reports we sent on December 12. The team has yet to validate our wider comparison of 5,438 reports. The cause of the repetition remains unknown. The exchange concerned the pressure data alone. Our finding on the storm remains inconclusive.",
   "coverAlt": "The concentric pressure contours drawn around the ship on the August 5 weather chart.",
   "original": {
     "src": "chart-05.webp",
@@ -102,7 +102,8 @@
         },
         "We matched 5,438 reports from 1908 to their source samples by cast, day, location and, where needed, time. We kept pressure out of the matching procedure. All 4,765 pressures that were present agreed with the Arctic series. All 673 blanks fell on a missing row or beyond the end of that series.",
         "Only 220 rows of the original series contain pressures. Many later voyages appear to reuse them. That explains why thousands of matches can arise from a short run of observations. Shift the reference by one row and only 112 of 4,729 comparable pairs still agree.",
-        "The single pressure we had found in the smaller search area, 1016.3 hPa on August 3, matches row 11 of the same series. We set it aside too."
+        "The single pressure we had found in the smaller search area, 1016.3 hPa on August 3, matches row 11 of the same series. We set it aside too.",
+        "We sent NOAA a smaller comparison that anyone can check in two monthly files. Take the first 37 July 1907 reports from Belgica’s cast (10044328) and the 37 August 1908 reports from cast 10477307. Line them up in file order. The sea surface temperatures differ in every pair. The sea level pressures match in all 37.[27][10]"
       ]
     },
     {
@@ -132,6 +133,10 @@
   ],
   "updates": [
     [
+      "2026-12-15",
+      "Recorded the ICOADS response and added the standalone verification script we sent that evening. The December 12 reports and replication files are unchanged."
+    ],
+    [
       "2026-12-12",
       "Sent NOAA the pressure comparison. Rechecked the annual match against the source files and clarified the whaler’s missing position and the distance to the closest pressure. Published the first edition. Added excerpts from the two historical assessments after their original links failed."
     ]
@@ -152,8 +157,13 @@
     [
       "evidence.zip",
       "Replication files"
+    ],
+    [
+      "wod13_icoads.py",
+      "WOD13 verification script"
     ]
   ],
+  "downloadNote": "The standalone script contains the code we sent as plain text on December 15, saved here with a .py extension. To check the 37 pairs, run the third example at the top of the file with Python 3.10 or later. Use the full World Ocean Database 2013 surface file (SURF_ALL.gz) and the original ICOADS files for July 1907 and August 1908.[13][27][10] The smaller extracts in the replication package are for its own verify.py.",
   "outcome": "open",
   "question": "Was there a tropical storm in the North Atlantic on August 5, 1908?",
   "brief": {
@@ -178,8 +188,14 @@
     ],
     [
       "Data quality",
-      "Wait for the ICOADS team’s assessment. Record any response separately from the question of whether the storm occurred."
+      "If NOAA identifies the cause, check whether it explains both the repeated values and the gaps. If the archive changes, compare the same report IDs in both versions."
     ]
+  ],
+  "reviewEvents": [
+    {
+      "date": "2026-12-15",
+      "summary": "NOAA’s ICOADS team independently located the 37 pairs and asked for the code we used to process the WOD13 files. The team explained that the colleagues who carried out the original conversion years ago have since retired. That evening we sent a standalone Python script and pointed out where the pressure readings go blank. The gaps in the 1908 reports line up with samples 77 and 155 in the Arctic series and with every sample past its end at 222."
+    }
   ],
   "attempts": [
     {
