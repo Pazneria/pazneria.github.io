@@ -64,7 +64,7 @@ function card(c,i){
  <span class="number">Nº ${num(c.id)}</span></div>
  <div class="topic">${esc(c.subject)} <span>/</span> ${esc(c.period)}</div>
  <h2>${esc(c.title)} ${arrow}</h2><p>${esc(c.description)}</p>
- <div class="card-end"><span class="state" data-tone="${esc(c.finding)}">${esc(c.finding)}</span><time datetime="${c.published}">${date(c.published)}</time></div></a>
+ <div class="card-end"><span class="state" data-tone="${esc(c.finding)}">${esc(c.finding)}</span><time datetime="${c.published}">${date(c.published)}</time>${c.reviewEvents?.length?`<span style="flex-basis:100%">${esc(c.institution)} · ${esc(c.review)}</span>`:''}</div></a>
  </article>`;
 }
 function archive(all,{key,cases}){
@@ -134,7 +134,7 @@ function article(c,next){
  <div class="opener"><a href="${root}" class="breadcrumbs">${icon('left')} All investigations</a>
  <div class="rubric">Nº ${num(c.id)} &nbsp; / &nbsp; ${esc(c.subject)} &nbsp; / &nbsp; ${esc(c.period)}</div>
  <h1>${esc(c.title)}</h1><p>${esc(c.lead)}</p>
- <div class="authors">By ${esc(by)} <time datetime="${c.published}">${date(c.published)}</time></div>${noteLinks(c)}</div>
+ <div class="authors">By ${esc(by)} <time datetime="${c.published}">${date(c.published)}</time></div>${c.reviewEvents?.length?`<div class="linked-note"><a href="#attempts"><small>${esc(c.institution)} · ${date(c.reviewEvents.at(-1).date)}</small>${esc(c.review)} ↓</a></div>`:''}${noteLinks(c)}</div>
  ${photo(c,c.original,true)}</div>
  <div class="paper"><div class="iv-wrap reading-room"><aside><div class="contents">
  <strong>In this case</strong>
@@ -149,8 +149,9 @@ function article(c,next){
  <p>${esc(c.notice)}</p>
  <div class="downloads">${(c.downloads||[]).map(([f,label])=>{
    const bytes=statSync('.'+c.href+c.file(f)).size;
-   return `<a download="${c.slug}-${f}" href="./${f}"><span>${esc(label)}<small>${f.split('.').at(-1).toUpperCase()} &nbsp; / &nbsp; ${Math.ceil(bytes/1024).toLocaleString('en-US')} KB</small></span>${arrow}</a>`;
- }).join('')}</div>
+   const filename=f.endsWith('.py')?f:c.slug+'-'+f;
+   return `<a download="${filename}" href="./${f}"><span>${esc(label)}<small>${f.split('.').at(-1).toUpperCase()} &nbsp; / &nbsp; ${Math.ceil(bytes/1024).toLocaleString('en-US')} KB</small></span>${arrow}</a>`;
+ }).join('')}</div>${c.downloadNote?`<p class="credits">${cites(c.downloadNote)}</p>`:''}
  <h3>What to do next</h3>${render({type:'timeline',rows:c.actions})}
  <h3>Update history</h3>${render({type:'timeline',rows:c.updates.map(([d,t])=>[date(d),t])})}</section>
  <section id="sources" class="chapter"><h2>Sources</h2>
@@ -182,7 +183,7 @@ export function buildInvestigations(emit, versioned){
    }).join('');
    for(const n of c.notes)emit(n.url,'investigations',n.title,noteArticle(c,n,by,arrow),{
      description:n.description,image:n.image,head:head([])+'<link rel="stylesheet" href="'+versioned(n.css)+'">'});
-   const links=c.notes.length?'<link rel="stylesheet" href="'+versioned(assets+'notes.css')+'">':'';
+   const links=c.notes.length||c.reviewEvents?.length?'<link rel="stylesheet" href="'+versioned(assets+'notes.css')+'">':'';
    emit(c.href,'investigations',c.title,article(c,cases.length>1?cases[(i+1)%cases.length]:null),{description:c.description,image:c.image,head:head(modules)+extra+links});
  });
 }
