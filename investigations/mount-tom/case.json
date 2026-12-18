@@ -16,9 +16,9 @@
   "description": "An unnamed building sits high on a ridge. A postcard gives it a name, and the braces on a wooden railing put the identification to the test.",
   "lead": "The catalog calls it an observation building on a mountain. We think it’s the second Summit House on Mount Tom in Holyoke, Massachusetts. Start with the walkway in the lower left.",
   "finding": "Proposed identification",
-  "review": "Submitted for review",
+  "review": "Response received",
   "institution": "Library of Congress",
-  "notice": "Jordan submitted the proposed Mount Tom identification to the Library of Congress on December 12, 2026. The Library’s automated system acknowledged receipt. We have no decision to report. The catalog title and copy date are the Library’s. The identification and camera reconstruction are ours.",
+  "notice": "On December 12, 2026, Jordan asked the Library of Congress to identify the building as the second Mount Tom Summit House in Holyoke, Massachusetts. On December 14, a reference librarian said she would forward the report to the cataloging staff. The reply gave no decision on the identification.",
   "coverAlt": "A tinted Detroit Publishing postcard showing the domed Summit House at the top of Mount Tom.",
   "original": {
     "src": "copy.jpg",
@@ -298,6 +298,10 @@
   ],
   "updates": [
     [
+      "2026-12-14",
+      "Added the Library’s reply to the research history. The original report and replication files are unchanged."
+    ],
+    [
       "2026-12-12",
       "Submitted the identification and received an automated acknowledgment. Repeated the three image alignments and terrain calculation. Corrected the reading of the NYPL date before publication."
     ]
@@ -325,12 +329,18 @@
   "actions": [
     [
       "Review",
-      "Check for a decision from the Library of Congress before updating the catalog status. Retain the original wording in the research record.[1]"
+      "Check the full record for the building name and location. The Library could add those details in a note while keeping the title [Observation building on mountain].[1]"
     ],
     [
       "Scope",
-      "The building identification answers our original question. No further inquiry about the camera platform is planned."
+      "The catalog title and copy date are the Library’s. The building identification and camera reconstruction are ours. The camera platform remains uncertain."
     ]
+  ],
+  "reviewEvents": [
+    {
+      "date": "2026-12-14",
+      "summary": "A reference librarian in the Prints & Photographs Division said she would pass our report on to cataloging staff. We had cited Detroit Publishing postcard 9868 and the Library’s closer view of the cupola and five arches on plate 062086.[2][5] The librarian explained that checking the evidence and publishing any changes online can take time."
+    }
   ],
   "attempts": [
     {

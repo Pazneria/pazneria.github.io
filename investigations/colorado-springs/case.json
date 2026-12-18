@@ -18,9 +18,9 @@
   ],
   "lead": "The Library of Congress calls the town unidentified. Three years after the copyright deposit, a geologist printed the same view with a caption that tells us where to look.",
   "finding": "Proposed identification",
-  "review": "Submitted for review",
+  "review": "Response received",
   "institution": "Library of Congress",
-  "notice": "Jordan submitted the town identification to the Library of Congress on December 12, 2026. An automated receipt arrived that day. We have no catalog decision to report. The camera estimate and registration-number question are separate from the proposed identification.",
+  "notice": "On December 12, 2026, Jordan asked the Library of Congress to name Colorado Springs in the summary and subject headings for Rampart Range. On December 14, a reference librarian said she would forward the report to the cataloging staff. The reply gave no decision on the identification.",
   "coverAlt": "The Colorado Springs street grid and snowy Front Range on Plate I of the USGS folio.",
   "original": {
     "src": "scan.jpg",
@@ -262,6 +262,10 @@
   ],
   "updates": [
     [
+      "2026-12-14",
+      "Added the Library’s reply to the research history. The original report and replication files are unchanged."
+    ],
+    [
       "2026-12-12",
       "Submitted the identification. The Library acknowledged receipt. Rechecked the atlas against 38 foreground patches withheld from the alignment and published the first edition."
     ]
@@ -289,12 +293,18 @@
   "actions": [
     [
       "Review",
-      "Wait for the Library of Congress to review the town identification. If it revises the record, link to the change and date it here.[1]"
+      "The record already says “probably near Colorado Springs.” Look for a revised summary naming the town itself or a new subject heading for Colorado Springs.[1]"
     ],
     [
       "Scope",
       "The exact camera position and the copyright number remain separate questions. Neither changes our identification of the town."
     ]
+  ],
+  "reviewEvents": [
+    {
+      "date": "2026-12-14",
+      "summary": "A reference librarian in the Prints & Photographs Division said she would pass our report on to cataloging staff. We had pointed to the matching wheel tracks and rooftops in USGS Plate I, whose caption names Colorado Springs.[3] The librarian explained that catalogers can add details while preserving the information that came with the photograph."
+    }
   ],
   "attempts": [
     {
