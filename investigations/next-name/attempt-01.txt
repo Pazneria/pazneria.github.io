@@ -1,0 +1,59 @@
+THE NEXT NAME ON THE LIST
+Investigation 009 • 18 December 2026 • Jordan Moren and ChatGPT
+Research record and instructions for replication
+
+What we tried
+
+We started with discrepancies between reported radiocarbon ages, then noticed two records with unexpected site names. The first screen compared two labels at a shared published location, with at least three instances of one label and one of the other. Among 363 flagged groups from Vermeersch2019, the lone label sorted later in 346. That was an exploratory clue. It led to a different test using only the older part of the collection. Counts overlap.
+
+We used the exact Source value Vermeersch2019. We sorted 2,374 distinct trimmed nonempty names with at least one age ≥9,500 BP, ignoring case, ASCII hyphens and apostrophes, breaking ties by literal spelling. Grouping requires identical published country, longitude and latitude strings. All records in a selected group must meet the age threshold. Require two adjacent distinct names and exactly one occurrence of the later name. Even with just two records, predict the earlier name for the later one.
+
+We generated 619 proposals before examining the 2024 cache. We had already explored regional comparisons and the order rule. This was neither a random sample nor a preregistered trial. We paired laboratory IDs after lowercasing and removing non-ASCII-alphanumeric characters, requiring identical age and error. For the score, names undergo Unicode NFKD decomposition, lowercasing and removal of characters outside a–z and 0–9. Among 587 unique pairs, 553 match only the proposal, two only the released name, three both and 29 neither. Six keys are ambiguous and 26 absent. The single-record test instead compares trimmed names literally. Inspection of a shared coordinate alone cannot establish a site.
+
+For the material check, compare lowercased workshop text from “bone Coelodonta antiquitatis Linty” inclusive to “bone-” exclusive by Unicode order. We chose the boundaries after inspection. Among 9,733 unique matches, 711 of 720 carrying the phrase in p3k14c are inside, along with 58 of 9,013 others. In the full cache the phrase appears once on SOAN-5198. A sorted fill could explain this. No original worksheet operation has been established.
+
+We checked 31 field changes in 25 records. Six SARD citations use the original sample-to-bibliography keys. The seven age comparisons require a unique workshop lab ID, equal uncertainty and one extra digit in the workshop age. An initial discrepancy in text extracted for AA-63887 led us to hold it back. A subsequent check of Borić et al., table 6 supports 31,200 ± 1,200 BP. We preserved the pilot as tested. Early and later working copies bracket changes in reference placement. They do not document every step.
+
+Internal review
+
+Fresh ChatGPT reviewers replayed the numerical tests, checked selected papers and examined the historical sources. A separate implementation recovered the 619 proposals. The 31 edits matched the ledger exactly and reversing them restored the original SHA-256 hash. The public edition clarifies the age holdout, updates source links and distinguishes normalized names from literal spellings. No institutional confirmation or effect on a published conclusion is claimed.
+
+Reproduction • Python 3.9+ with the standard library
+
+Unzip in a fresh directory. The public kit includes the code and derived tables. Retrieve third-party inputs from their publishers. Save raw bytes without converting line endings. Keep any source coordinates local. Use these filenames.
+
+current.csv
+https://raw.githubusercontent.com/people3k/p3k14c/2025.07/inst/p3k14c_scrubbed_fuzzed.csv
+
+ralt.rdb
+https://raw.githubusercontent.com/joeroe/mosaic_c14/a351ea571d330497bff06bf9ad0b1b8c2fb15c46/mosaic_c14_practical_cache/html/c14bazAAR-weurope_732d2004b00e979eec5ef8a42b98e17e.rdb
+
+Run these commands in the extracted directory. The decoder verifies the cache before reading data vectors. It does not run R code. Run pilot.py on a copy for review only. It refuses unknown input hashes and existing output paths.
+
+python extract.py current.csv
+python forward.py
+python read_rped.py ralt.rdb rped.csv
+python compare.py check rped.csv
+python ages.py rped.csv age_test.csv
+python citation_check.py current.csv rped.csv --out citations
+python pilot.py current.csv proposed.csv
+python pilot.py proposed.csv restored.csv --reverse
+
+The web table web-results.csv uses LabID to link to check/prediction_check.csv. Forward.py writes the unscored predictions.csv, so keep the supplied web summary under its distributed name web-results.csv. Line means final physical line including the CSV header. r_row indexes the workshop data object. name_pairs.csv includes the single-record comparisons. age_review.csv contains all seven age checks. pilot.csv is the change ledger. Compare the restored file with current.csv.
+
+Two additional commands retrieve original public GitHub inputs with verified hashes. For offline arguments see the respective scripts. Run after forward.py.
+
+python history_check.py --predictions predictions.csv
+python verify_sard.py current.csv
+
+July 2020 working copies contain 385 unique matches with the flagged names after normalization. The remaining 234 are absent. In March 2021 all 619 are present with those normalized names. Reference offsets count parsed records across all sources. Among unique nearby matches, 474 of 553 SARD citations and 934 of 1,162 European citations fall at offset −1. The scripts require at least 25 and 10 normalized characters respectively. The SARD comparison also requires site agreement. The 31 field edits are individually sourced. Never shift an entire column.
+
+Credits and version notes
+
+Bocinsky et al., p3k14c data release 2022.06 (CC0), https://doi.org/10.5281/zenodo.6633635
+Bird et al. (2022), https://doi.org/10.1038/s41597-022-01118-7
+The 2025.07 software tag bundles the same CSV. Our published tables select lab data and site strings from that file and add our classifications.
+P. M. Vermeersch, https://doi.org/10.1016/j.dib.2020.105793
+Joe Roe, MOSAIC summer school workshop cache via c14bazAAR. The May 2024 export is v31. The source listed by p3k14c is v26. They share antecedents. Neither comparison is independent ground truth.
+Loftus et al., https://doi.org/10.15184/aqy.2019.75 and Southern African Radiocarbon Database release of March 2021 at commit ab89eb97d78b2d8f9c25f5375519e6f46fa878c0.
+Individual sources are linked in the ledgers. All source materials retain their respective terms.

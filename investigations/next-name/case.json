@@ -1,0 +1,296 @@
+{
+  "id": 9,
+  "title": "The Next Name on the List",
+  "subject": "Archaeology",
+  "period": "Radiocarbon dates",
+  "published": "2026-12-18",
+  "description": "Two samples of one thigh bone, filed under two different sites. Could the alphabet tell us which name belonged there?",
+  "tags": [
+    "p3k14c",
+    "Vermeersch",
+    "radiocarbon",
+    "archaeology",
+    "Ust-Ishim",
+    "Ust-Izhul",
+    "Zlatý kůň",
+    "Siberia",
+    "woolly rhinoceros",
+    "data quality",
+    "SARD"
+  ],
+  "lead": "Researchers dated the same human thigh bone twice. Both measurements came back at 41,400 radiocarbon years. In a public catalogue, the bone appears to come from two different places.",
+  "finding": "Under investigation",
+  "review": "Not submitted",
+  "institution": "p3k14c",
+  "notice": "We have not submitted these findings to the database maintainers. We tested the proposed edits on a local copy. The published database is unchanged by this investigation.",
+  "cover": "labels.svg",
+  "coverAlt": "Two illustrated catalogue slips show Ust-Ishim and Ust-Izhul, both at 41,400 radiocarbon years.",
+  "original": {
+    "src": "labels.svg",
+    "alt": "OxA-25516, Ust-Ishim, 41,400 ± 1,300 BP. OxA-30190, Ust-Izhul, 41,400 ± 1,400 BP.",
+    "caption": "Two records in p3k14c, redrawn as catalogue slips. The names are 1,125 lines apart in the public file.",
+    "source": 1
+  },
+  "question": "How reliably does p3k14c associate published radiocarbon measurements with their archaeological context, and how can discrepancies be traced to their origin?",
+  "outcome": "open",
+  "brief": {
+    "context": "p3k14c combines archaeological radiocarbon dates from many collections. Records include laboratory identifiers, ages, uncertainties and descriptive information. The following public files document the compilation.",
+    "sources": [
+      [
+        "Public data file distributed with software tag 2025.07",
+        1
+      ],
+      [
+        "Bird and colleagues, Scientific Data (2022)",
+        2
+      ],
+      [
+        "Catalogue of contributing sources",
+        3
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "id": "bone",
+      "heading": "One bone, two names",
+      "short": "The bone",
+      "blocks": [
+        "In 2008 an ivory carver collecting fossils along the Irtysh River in western Siberia found part of a human femur. Scientists took samples from it on two occasions. The paper gives both laboratory numbers, OxA-25516 and OxA-30190. Both belong to the man from Ust’-Ishim.[4]",
+        "We looked up those numbers in p3k14c, a collection of archaeological radiocarbon dates. The first entry says Ust-Ishim. The second says Ust-Izhul. The ages and even the different margins of error agree with the paper. Where did that second name come from?[1][2]",
+        "We made an alphabetical list of site names in the older dates from one source. Right after Ust-Ishim came Ust-Izhul."
+      ]
+    },
+    {
+      "id": "alphabet",
+      "heading": "Could we predict the name?",
+      "short": "The prediction",
+      "blocks": [
+        "At one location in France, 110 records say Abri Pataud. One says Abri Ragout. Again, the names sit next to each other in our list. The published table puts that lone measurement, W-151, at Abri Pataud.[5]",
+        "With 110 votes against one, we hardly needed the alphabet. The Siberian bone gave us a harder test. When there’s one vote each, can we still tell which name belongs?",
+        "We tried a simple rule. When two consecutive names share one recorded location and the later name occurs just once, propose the earlier name for that record. We wrote down 619 predictions before checking a copy of the European Palaeolithic database recovered from a 2024 workshop.[6][7]",
+        {
+          "type": "instrument",
+          "name": "ledger"
+        },
+        "The two counterexamples matter. At Valdavara, our rule would have dropped the “1” from Valdavara 1. At Milheeze it would have replaced Hogeloop with a different designation. The comparison supports keeping both original labels.",
+        "The workshop copy is version 31. The compilers used version 26. These sources share a history, and sites can acquire new names. The score measures agreement with a later catalogue. Only the excavation reports and laboratory records can settle individual disputes.[3][8]"
+      ]
+    },
+    {
+      "id": "alone",
+      "heading": "What if there’s only one record?",
+      "short": "A harder test",
+      "blocks": [
+        "A site with one measurement can’t trigger our two-name rule. But if a name slipped forward, the source label might still be hiding one place back in the alphabet.",
+        "We found 584 such measurements with a unique match in the workshop copy. Its name matched the preceding name exactly 219 times. It matched the following name once. Another 124 kept the listed name and 240 matched none of those three spellings.",
+        "For comparison, at locations with several measurements and a single shared label, only four of 1,427 matches pointed one name back. Something about the order of the names matters. The exact operation that produced the pattern remains open."
+      ]
+    },
+    {
+      "id": "material",
+      "heading": "The skull and the rhinoceros",
+      "short": "Material labels",
+      "blocks": [
+        "Laboratory number GrA-13696 led us to a different puzzle. The catalogue lists the site as Kongo and the material as “bone Coelodonta antiquitatis Linty”. Coelodonta antiquitatis is the woolly rhinoceros.",
+        "The published table says human bone from Koněprusy. Later research links the measurement to the Zlatý kůň skull and explains why the radiocarbon age is unreliable. We kept the historical measurement of 12,870 ± 70 years and proposed changing the site and material.[9][10]",
+        "We found that exact material description once in the workshop copy and 755 times in the public compilation. When we sorted the workshop descriptions alphabetically, a striking block appeared. Of 720 flagged records we could pair uniquely, 711 fell in a range starting at that phrase. Only 58 of 9,013 other paired records fell there.[6][11]",
+        "A value copied down a sorted column could produce that pattern. We chose the range after looking at the descriptions. It cannot tell us what each specimen was. A bone from the El Mirón burial, for instance, required a separate check of the published table. Its code means human bone collagen.[12]"
+      ]
+    },
+    {
+      "id": "digits",
+      "heading": "Thirteen thousand years in one digit",
+      "short": "Missing digits",
+      "blocks": [
+        "Our comparison had a blind spot. We required the ages to match. What would we miss if the age itself had changed?",
+        "We looked for a laboratory identifier with just one entry in the workshop copy, the same uncertainty and an age that would match if we removed a single digit. Seven records fit. One was GrA-30322 from Las Aguas in Spain.[13]",
+        {
+          "type": "instrument",
+          "name": "digits"
+        },
+        "We located all seven longer ages in publications. We included six in the pilot. For the seventh, AA-63887, one text extraction gave a different uncertainty. A later check of Table 6 in Borić and colleagues supports 31,200 ± 1,200. We left the original pilot intact so the holdout and the reason to revisit it remain visible.[14]"
+      ]
+    },
+    {
+      "id": "history",
+      "heading": "When did the references move?",
+      "short": "The paper trail",
+      "blocks": [
+        "In the project’s public Git history we found working copies from July 2020 and March 2021. We could trace more than the site names. The bibliography itself had moved.[15][16]",
+        {
+          "type": "instrument",
+          "name": "citations"
+        },
+        "In July the southern African records carried citation keys. We decoded them against the source catalogue. By March the same records had full references, but Pitsaneng cited the paper for Good Hope Shelter, which cited the paper for Elands Bay Cave.[17]",
+        "We searched the released file for the expected reference within three records of its sample, including the sample itself. Among 2,335 comparable southern African records, 553 had exactly one match in that window. In 474 of those cases the citation appeared one row early. The remaining records had multiple matches or none.",
+        "The name problem was already visible in July. All 385 of our 619 candidates we could match uniquely then carried the names we later flagged, allowing for formatting. The other 234 were absent. By March all 619 had those names. The snapshots narrow the timing of the citation changes, but they do not show the original editing steps."
+      ]
+    },
+    {
+      "id": "fix",
+      "heading": "How to put a record back together",
+      "short": "The repair",
+      "blocks": [
+        "Moving a whole column down one row would damage records that are still correct. Some rows have even changed neighbors. Instead, we took each proposed edit back to a paper or source catalogue.",
+        "Our pilot changes 31 fields in 25 records. It checks the original value before writing a new file. A separate replay verified that only those 31 cells changed and that reversing the edits restored all 173,946 records byte for byte.",
+        "The first place to look is the change ledger below. Each line gives the old value, the proposed replacement and where to check it. None of the 619 predictions enters the pilot on alphabetical evidence alone."
+      ]
+    }
+  ],
+  "conclusions": [
+    [
+      "Documented discrepancies",
+      "The Ust’-Ishim measurements belong to the same bone. The Koněprusy measurement was made on human remains. The cited sources establish both independently of our sorting rule.[4][9]"
+    ],
+    [
+      "Likely mechanism",
+      "The patterns fit names advancing at site boundaries and a material description spreading through a sorted block. We cannot identify the exact software step or where the first error entered."
+    ],
+    [
+      "Still open",
+      "We have not established a database-wide error rate or a change to any published scientific conclusion."
+    ]
+  ],
+  "actions": [
+    [
+      "For replication",
+      "Check the two cases where the existing name won. Compare source identifiers, excavation layers and individual samples before proposing an edit."
+    ],
+    [
+      "For the maintainers",
+      "Compare the version 26 input with the intermediate files before sorting and merging. The project repository lists the public issue tracker.[18]"
+    ]
+  ],
+  "updates": [
+    [
+      "2026-12-18",
+      "Published the first investigation, including the comparison, counterexamples, repair pilot and its internal review."
+    ]
+  ],
+  "attempts": [
+    {
+      "date": "2026-12-18",
+      "model": "ChatGPT",
+      "summary": "Jordan Moren and ChatGPT compared the public release with source tables and historical snapshots. Fresh ChatGPT reviewers reproduced the counts, checked publications and replayed the pilot. The exact assembly steps remain unknown.",
+      "report": "attempt-01.txt"
+    }
+  ],
+  "credits": "Original diagrams and analysis by Jordan Moren and ChatGPT. The catalogue slips are illustrations. The data come from the p3k14c team, P. M. Vermeersch, the Southern African Radiocarbon Database and the publications cited below. The downloadable methods give source versions and attribution.[1][2][6][17][19]",
+  "downloads": [
+    [
+      "changes.csv",
+      "31 proposed edits with sources"
+    ],
+    [
+      "predictions.csv",
+      "All 619 predictions and outcomes"
+    ],
+    [
+      "verification.zip",
+      "Reproduce the checks and pilot"
+    ],
+    [
+      "attempt-01.txt",
+      "Research note and review record"
+    ]
+  ],
+  "downloadNote": "The verification kit contains Python scripts and instructions. It needs the original public data files for a full replay. The two CSVs can be read on their own.",
+  "sources": [
+    {
+      "title": "p3k14c · public CSV, software tag 2025.07",
+      "url": "https://github.com/people3k/p3k14c/blob/2025.07/inst/p3k14c_scrubbed_fuzzed.csv",
+      "note": "Search for OXA-25516 and OXA-30190 at lines 120222 and 121347. The file also appears in data release 2022.06."
+    },
+    {
+      "title": "Bird et al. · p3k14c, Scientific Data (2022)",
+      "url": "https://doi.org/10.1038/s41597-022-01118-7",
+      "note": "How the global compilation was assembled and why published coordinates may be imprecise."
+    },
+    {
+      "title": "p3k14c · contributing databases",
+      "url": "https://www.p3k14c.org/sources/",
+      "note": "Vermeersch2019 is listed as version 26."
+    },
+    {
+      "title": "Fu et al. · The genome sequence of a 45,000-year-old modern human from western Siberia (2014)",
+      "url": "https://doi.org/10.1038/nature13810",
+      "note": "The two radiocarbon determinations and their relationship to the same femur. The title uses calendar years."
+    },
+    {
+      "title": "Higham et al. · Abri Pataud, table 1 (2011)",
+      "url": "https://barbarawohlfarth.wordpress.com/wp-content/uploads/2012/05/abri-pataud-new-dates.pdf#page=4",
+      "note": "W-151, 23,600 ± 800 BP."
+    },
+    {
+      "title": "Joe Roe · MOSAIC summer school workshop, 2024",
+      "url": "https://github.com/joeroe/mosaic_c14/tree/a351ea571d330497bff06bf9ad0b1b8c2fb15c46/mosaic_c14_practical_cache/html",
+      "note": "The archived R data contain 15,796 rows from the European Palaeolithic database."
+    },
+    {
+      "title": "c14bazAAR · database version table",
+      "url": "https://github.com/ropensci/c14bazAAR/blob/ae98b502869f364fc80e03c6ac7cacf64c64d6be/data-raw/db_info_table.csv",
+      "note": "Links the 15 May 2024 export to version 31."
+    },
+    {
+      "title": "Vermeersch · Radiocarbon Palaeolithic Europe Database",
+      "url": "https://doi.org/10.1016/j.dib.2020.105793",
+      "note": "Scope and organization of the European database."
+    },
+    {
+      "title": "Svoboda et al. · Human fossils from Moravia and Bohemia (2002)",
+      "url": "https://doi.org/10.1017/S0003598X00091754",
+      "note": "Koněprusy, GrA-13696, human bone, 12,870 ± 70 BP."
+    },
+    {
+      "title": "Prüfer et al. · The Zlatý kůň skull (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8175239/",
+      "note": "Later dating attempts and the evidence for contamination."
+    },
+    {
+      "title": "c14bazAAR · material vocabulary, January 2020",
+      "url": "https://github.com/ropensci/c14bazAAR/blob/914cb4351542cfb543baec8d938dd30f6209bd4d/data-raw/material_thesaurus.csv#L2276",
+      "note": "The wording existed before p3k14c. The vocabulary supplies no frequency or laboratory ID."
+    },
+    {
+      "title": "Straus et al. · El Mirón Cave date list IV",
+      "url": "https://www.researchgate.net/publication/274609090_Radiocarbon_Dating_the_Late_Upper_Paleolithic_of_Cantabrian_Spain_El_Miron_Cave_Date_List_IV",
+      "note": "MAMS-14585, level 504. The table defines hBc as human bone collagen."
+    },
+    {
+      "title": "Museo de Altamira · Los tiempos de Altamira, p. 138",
+      "url": "https://www.cultura.gob.es/mnaltamira/dam/jcr%3A641b43fb-40d5-4fe1-b838-9734f2ab1b01/proyectodeinvestigacion-lostiemposdealtamira.pdf#page=138",
+      "note": "Las Aguas, table 4, GrA-30322. Use the uncalibrated value."
+    },
+    {
+      "title": "Borić et al. · Danube Gorges chronology, table 6",
+      "url": "https://doi.org/10.1002/jqs.3354",
+      "note": "AA-63887 at Tabula Traiana, 31,200 ± 1,200 BP."
+    },
+    {
+      "title": "p3k14c · 27 July 2020 working snapshot",
+      "url": "https://github.com/people3k/p3k14c/tree/92aa8543756862a27795c45eda5085ee25d228c3",
+      "note": "RC object in .RData, rows 126849–126851."
+    },
+    {
+      "title": "p3k14c · 8 March 2021 working snapshot",
+      "url": "https://github.com/people3k/p3k14c/tree/02a4b2ca9a69a31ac2456abe61f5ec9e2b41550b",
+      "note": "RC rows 28258, 27962 and 177880. These rows are no longer neighbors."
+    },
+    {
+      "title": "Loftus et al. · Southern African Radiocarbon Database",
+      "url": "https://github.com/emmaloftus/Southern-African-Radiocarbon-Database/tree/ab89eb97d78b2d8f9c25f5375519e6f46fa878c0",
+      "note": "March 2021 sample and bibliography tables. Match each refcode to its full entry."
+    },
+    {
+      "title": "p3k14c · project repository",
+      "url": "https://github.com/people3k/p3k14c",
+      "note": "Software, data releases, issue tracker and citation instructions."
+    },
+    {
+      "title": "Bocinsky et al. · p3k14c release 2022.06",
+      "url": "https://doi.org/10.5281/zenodo.6633635",
+      "note": "Archived release of the global dataset."
+    }
+  ]
+}

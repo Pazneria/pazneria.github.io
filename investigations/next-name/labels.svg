@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 704" width="1080" height="704">
+<title>One femur, two catalogue entries</title>
+<defs>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M0 44V0H44" fill="none" stroke="#b6d0ca" opacity=".15" stroke-width="2"/></pattern>
+<pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0" stroke="#b65c34" opacity=".32"/></pattern>
+<radialGradient id="light" cx=".3" cy=".3" r=".9"><stop stop-color="#385550"/><stop offset="1" stop-color="#102926"/></radialGradient>
+<linearGradient id="paper" x2="1" y2=".4"><stop stop-color="#fff8e6"/><stop offset="1" stop-color="#e6d8bc"/></linearGradient>
+<g id="card"><path d="M0 0H744L785 43V224H0Z" fill="#081c19" opacity=".54" transform="translate(7 16)"/><path d="M0 0H744L785 43V224H0Z" fill="url(#paper)"/>
+<path d="M29 71H752M29 165H752M492 71V165" stroke="#857662" stroke-width="2" fill="none"/><path d="M22 0V224" stroke="#ac5634" opacity=".45"/><circle fill="#26413c" stroke="#c2ad84" stroke-width="6" cx="724" cy="36" r="13"/>
+<text x="42" y="49" font-family="monospace" font-size="24" letter-spacing="3">RADIOCARBON  /  ¹⁴C</text>
+<text x="43" y="202" font-size="20" letter-spacing="4" font-family="monospace">SITE NAME</text><text x="518" y="202" font-size="20" letter-spacing="4" font-family="monospace">YEARS BP</text></g></defs>
+<rect width="1080" height="704" fill="url(#light)"/><rect width="1080" height="704" fill="url(#grid)"/>
+<path d="M50 84V50H84M996 654H1030V620M50 620V654H84M1030 84V50H996" stroke="#ddc69e" stroke-width="2" fill="none"/>
+<g transform="translate(101 120) rotate(-4 392 112)" fill="#22332f"><use href="#card"/><text x="517" y="49" font-family="monospace" font-size="31">OxA-25516</text><rect x="211" y="80" width="133" height="78" fill="url(#lines)"/><text x="42" y="143" font-size="73" font-family="Georgia,serif">Ust-Ishim</text><text x="513" y="133" font-size="33" font-family="Georgia,serif">41,400 ± 1,300</text><path d="M201 151Q261 143 356 150" fill="none" stroke="#b84824" stroke-width="5"/></g><g transform="translate(177 358) rotate(3 392 112)" fill="#22332f"><use href="#card"/><text x="517" y="49" font-family="monospace" font-size="31">OxA-30190</text><rect x="211" y="80" width="133" height="78" fill="url(#lines)"/><text x="42" y="143" font-size="73" font-family="Georgia,serif">Ust-Izhul</text><text x="513" y="133" font-size="33" font-family="Georgia,serif">41,400 ± 1,400</text><path d="M201 151Q261 143 356 150" fill="none" stroke="#b84824" stroke-width="5"/></g>
+</svg>
