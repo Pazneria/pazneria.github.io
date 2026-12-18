@@ -1,0 +1,14 @@
+How reliably does p3k14c associate published radiocarbon measurements with their archaeological context, and how can discrepancies be traced to their origin?
+
+p3k14c combines archaeological radiocarbon dates from many collections. Records include laboratory identifiers, ages, uncertainties and descriptive information. The following public files document the compilation.
+
+Public data file distributed with software tag 2025.07
+https://github.com/people3k/p3k14c/blob/2025.07/inst/p3k14c_scrubbed_fuzzed.csv
+
+Bird and colleagues, Scientific Data (2022)
+https://doi.org/10.1038/s41597-022-01118-7
+
+Catalogue of contributing sources
+https://www.p3k14c.org/sources/
+
+Make your own assessment. Cite the records you use and distinguish what you observed from what you inferred. Leave the question open if you cannot establish an answer. Do not contact anyone or send messages.

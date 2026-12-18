@@ -1,0 +1,1 @@
+.rc-cites>div{display:grid;grid-template-columns:1.35fr 1fr 1fr;align-items:center;border-bottom:1px solid #ccc7bc;padding:14px 0;gap:7px}.rc-cites>div:first-child{border-top:2px solid #175b52}.rc-cites b{color:#963e19}.rc-cites span small{color:#65635f}.rc-cites>div small{font-size:clamp(.7rem,1.5vw,.82rem)}@media(max-width:460px){.rc-cites>div{font-size:.87rem}}
