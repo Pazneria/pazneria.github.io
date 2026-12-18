@@ -5,6 +5,7 @@ import {icon} from '../../icons.js';
 import {weather} from './weather.mjs';
 import {map} from './map.mjs';
 import {readNotes,noteLinks,noteArticle} from './notes.mjs';
+import {marine,makeChart} from './marine.mjs';
 
 const root = '/investigations/';
 const assets = '/assets/investigations/';
@@ -35,6 +36,7 @@ function entries(){
    if(!findings.includes(c.finding)||!reviews.includes(c.review))throw Error('Check status for '+slug);
    const sources = Array.isArray(c.sources) ? c.sources : load(c.sources);
    for(const s of sources)if(!s.title||new URL(s.url).protocol!=='https:')throw Error('Invalid source '+slug);
+   if(c.chapters.some(s=>s.blocks.some(b=>b.type==='marine')))makeChart('.'+href);
    file(c.original.src);
    if(c.original.source&&!sources[c.original.source-1])throw Error('Check the original source number for '+slug);
    checkHistory(c,slug,file,sources);
@@ -106,6 +108,14 @@ function compare(c,b){
  <div class="targets" hidden>${controls.map(([name,x,y,width,height,detail],i)=>`<button aria-pressed="${!i}" data-detail="${esc(detail)}" data-crop="${x},${y},${width},${height}">${esc(name)}</button>`).join('')}</div>
  <figcaption><strong>${esc(b.hint)}</strong> ${esc(b.caption)}</figcaption></figure>`;
 }
+function reviewLinks(c){
+ const event=c.reviewEvents?.at(-1);
+ const other=c.companion;
+ if(!event&&!other)return '';
+ const update=event?`<a href="#attempts"><small>${esc(c.institution)} · ${date(event.date)}</small>${esc(c.review)} ↓</a>`:'';
+ const link=other?`<a class="note-replay" href="${other.href}"><small>Companion · Nº ${num(other.id)}</small>${esc(other.title)} →</a>`:'';
+ return `<div class="linked-note">${update}${link}</div>`;
+}
 function article(c,next){
  const cites = t => esc(t).replace(/\[(\d+)\]/g,(_,n)=>{
     const s=c.sources[n-1]; if(!s)throw Error('Missing source '+c.slug+' '+n);
@@ -113,6 +123,8 @@ function article(c,next){
  });
  function render(b){
     if(typeof b==='string')return '<p>'+cites(b)+'</p>';
+    if(b.type==='marine')return marine('.'+c.href,b.name);
+    if(b.type==='companion'&&c.companion)return `<div class="linked-note"><a href="${c.companion.href}"><small>Companion · Nº ${num(c.companion.id)}</small>${esc(c.companion.title)} →</a></div>`;
     if(b.type==='instrument'){
        // Repository-authored fragments only. Review with the same care as the site's JS.
        if(!/^[a-z][a-z0-9-]*$/.test(b.name))throw Error('Invalid instrument');
@@ -134,7 +146,7 @@ function article(c,next){
  <div class="opener"><a href="${root}" class="breadcrumbs">${icon('left')} All investigations</a>
  <div class="rubric">Nº ${num(c.id)} &nbsp; / &nbsp; ${esc(c.subject)} &nbsp; / &nbsp; ${esc(c.period)}</div>
  <h1>${esc(c.title)}</h1><p>${esc(c.lead)}</p>
- <div class="authors">By ${esc(by)} <time datetime="${c.published}">${date(c.published)}</time></div>${c.reviewEvents?.length?`<div class="linked-note"><a href="#attempts"><small>${esc(c.institution)} · ${date(c.reviewEvents.at(-1).date)}</small>${esc(c.review)} ↓</a></div>`:''}${noteLinks(c)}</div>
+ <div class="authors">By ${esc(by)} <time datetime="${c.published}">${date(c.published)}</time></div>${reviewLinks(c)}${noteLinks(c)}</div>
  ${photo(c,c.original,true)}</div>
  <div class="paper"><div class="iv-wrap reading-room"><aside><div class="contents">
  <strong>In this case</strong>
@@ -149,7 +161,7 @@ function article(c,next){
  <p>${esc(c.notice)}</p>
  <div class="downloads">${(c.downloads||[]).map(([f,label])=>{
    const bytes=statSync('.'+c.href+c.file(f)).size;
-   const filename=f.endsWith('.py')?f:c.slug+'-'+f;
+   const filename=f.endsWith('.py')||c.keepNames?.includes(f)?f:c.slug+'-'+f;
    return `<a download="${filename}" href="./${f}"><span>${esc(label)}<small>${f.split('.').at(-1).toUpperCase()} &nbsp; / &nbsp; ${Math.ceil(bytes/1024).toLocaleString('en-US')} KB</small></span>${arrow}</a>`;
  }).join('')}</div>${c.downloadNote?`<p class="credits">${cites(c.downloadNote)}</p>`:''}
  <h3>What to do next</h3>${render({type:'timeline',rows:c.actions})}
@@ -168,6 +180,11 @@ function article(c,next){
 }
 export function buildInvestigations(emit, versioned){
  const cases = entries();
+ for(const c of cases)if(c.companionId){
+   const other=cases.find(x=>x.id===c.companionId);
+   if(!other||other===c||other.companionId!==c.id)throw Error('Check reciprocal companion for '+c.slug);
+   c.companion={id:other.id,href:other.href,title:other.title};
+ }
  writeFileSync('assets/js/investigations.js','export default '+JSON.stringify(cases.map(({title,href,image,descriptionIndex:description})=>({title,href,image,description,kind:'Investigation'})))+';\n');
  const head = modules => `<link rel="preload" href="/assets/fonts/instrument-serif-regular.woff2" as="font" type="font/woff2" crossorigin>`+
    ['archive',...modules].map(m=>`<link rel="stylesheet" href="${versioned(assets+m+'.css')}"><script type="module" src="${versioned(assets+m+'.js')}"></script>`).join('')+
@@ -175,7 +192,7 @@ export function buildInvestigations(emit, versioned){
  for(const view of collections(cases))emit(view.route,'investigations',view.key==='all'?'Investigations':view.title+' · Investigations',archive(cases,view),{description:'Historical investigations by Jordan Moren and ChatGPT. Inspect the original records, compare maps and reproduce the findings.',image:assets+'skyline.webp',head:head([])});
  cases.forEach((c,i)=>{
    const blocks=c.chapters.flatMap(s=>s.blocks);
-   const modules=['weather','map'].filter(m=>blocks.some(b=>b.type===m));
+   const modules=['weather','map','marine'].filter(m=>blocks.some(b=>b.type===m));
    if(c.brief)starter(c,emit,head([]));
    const extra=[...new Set(blocks.filter(b=>b.type==='instrument').map(b=>b.name))].map(name=>{
       const resource=ext=>versioned(c.href+c.file(name+ext));
@@ -183,7 +200,7 @@ export function buildInvestigations(emit, versioned){
    }).join('');
    for(const n of c.notes)emit(n.url,'investigations',n.title,noteArticle(c,n,by,arrow),{
      description:n.description,image:n.image,head:head([])+'<link rel="stylesheet" href="'+versioned(n.css)+'">'});
-   const links=c.notes.length||c.reviewEvents?.length?'<link rel="stylesheet" href="'+versioned(assets+'notes.css')+'">':'';
+   const links=c.notes.length||c.reviewEvents?.length||c.companion?'<link rel="stylesheet" href="'+versioned(assets+'notes.css')+'">':'';
    emit(c.href,'investigations',c.title,article(c,cases.length>1?cases[(i+1)%cases.length]:null),{description:c.description,image:c.image,head:head(modules)+extra+links});
  });
 }

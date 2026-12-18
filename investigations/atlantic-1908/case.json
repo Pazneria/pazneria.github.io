@@ -16,9 +16,10 @@
   ],
   "lead": "A single wind report reached tropical storm strength. The ship sits inside a loop of ink on the weather map, and that loop may owe its shape to the report itself.",
   "finding": "Inconclusive",
-  "review": "Response received",
-  "institution": "NOAA · pressure data",
-  "notice": "On December 15, NOAA’s ICOADS team told us it had located all 37 pairs of reports we sent on December 12. The team has yet to validate our wider comparison of 5,438 reports. The cause of the repetition remains unknown. The exchange concerned the pressure data alone. Our finding on the storm remains inconclusive.",
+  "review": "Independently confirmed",
+  "institution": "NOAA · 37 pressure pairs",
+  "companionId": 10,
+  "notice": "On December 17, 2026, NOAA’s ICOADS team confirmed the pressure discrepancy in the 37 pairs we sent. The team compared them with the original WOD13 records. Our broader comparison of 5,438 reports remains our own result. The cause remains unknown. NOAA reported no archive correction, and the storm finding remains inconclusive.",
   "coverAlt": "The concentric pressure contours drawn around the ship on the August 5 weather chart.",
   "original": {
     "src": "chart-05.webp",
@@ -103,7 +104,10 @@
         "We matched 5,438 reports from 1908 to their source samples by cast, day, location and, where needed, time. We kept pressure out of the matching procedure. All 4,765 pressures that were present agreed with the Arctic series. All 673 blanks fell on a missing row or beyond the end of that series.",
         "Only 220 rows of the original series contain pressures. Many later voyages appear to reuse them. That explains why thousands of matches can arise from a short run of observations. Shift the reference by one row and only 112 of 4,729 comparable pairs still agree.",
         "The single pressure we had found in the smaller search area, 1016.3 hPa on August 3, matches row 11 of the same series. We set it aside too.",
-        "We sent NOAA a smaller comparison that anyone can check in two monthly files. Take the first 37 July 1907 reports from Belgica’s cast (10044328) and the 37 August 1908 reports from cast 10477307. Line them up in file order. The sea surface temperatures differ in every pair. The sea level pressures match in all 37.[27][10]"
+        "We sent NOAA a smaller comparison that anyone can check in two monthly files. Take the first 37 July 1907 reports from Belgica’s cast (10044328) and the 37 August 1908 reports from cast 10477307. Line them up in file order. The sea surface temperatures differ in every pair. The sea level pressures match in all 37.[27][10]",
+        "On December 17, NOAA’s ICOADS team confirmed what had happened to those 37 pressures. The July 1907 observations agreed with the World Ocean Database. In the August 1908 source records the pressures were missing. In ICOADS the July values appeared in their place. How they got there is still unknown.[13]",
+        "Following another clue in the ship positions took us from pressure readings to the way observations were dated. We sent NOAA two apparent dating patterns on December 18. They involve 355,209 candidate reports across three collections. That investigation has its own evidence and review history.",
+        { "type": "companion" }
       ]
     },
     {
@@ -128,10 +132,18 @@
     ],
     [
       "Repeated pressure data · high confidence",
-      "The 1908 values in the tested block are unsuitable as independent pressure observations. The cause, full extent and effect on later climate products remain open."
+      "NOAA confirmed the discrepancy for 37 pairs. Our larger test gives us high confidence that the repeated values are unsuitable as independent pressure observations. The cause, full extent and effect on later climate products remain open."
     ]
   ],
   "updates": [
+    [
+      "2026-12-18",
+      "Linked case 010 and its separate submission on the dates of marine reports. The December 12 reports, replication ZIP and December 15 script remain unchanged."
+    ],
+    [
+      "2026-12-17",
+      "NOAA independently confirmed the substitution in the 37 pressure pairs by comparing them with WOD13. The earlier reply had established that the pairs could be located."
+    ],
     [
       "2026-12-15",
       "Recorded the ICOADS response and added the standalone verification script we sent that evening. The December 12 reports and replication files are unchanged."
@@ -195,6 +207,10 @@
     {
       "date": "2026-12-15",
       "summary": "NOAA’s ICOADS team independently located the 37 pairs and asked for the code we used to process the WOD13 files. The team explained that the colleagues who carried out the original conversion years ago have since retired. That evening we sent a standalone Python script and pointed out where the pressure readings go blank. The gaps in the 1908 reports line up with samples 77 and 155 in the Arctic series and with every sample past its end at 222."
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "NOAA compared both months with WOD13 and confirmed that July 1907 pressures had filled the missing August 1908 fields in the reported pairs. The team could not explain the substitution. It invited additional issues for possible future reprocessing."
     }
   ],
   "attempts": [

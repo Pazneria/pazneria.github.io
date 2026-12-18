@@ -1,0 +1,269 @@
+"""Test apparent UTC date rollovers in Decks 203 and 204 / SID 91.
+Python 3.10+, standard library. Source files are read only.
+
+    python rollovers.txt data --out rollovers
+    python rollovers.txt IMMA1_R3.1.0_1936-05.gz --out may
+
+Use a new output directory. Supply original final-untrim monthly files
+IMMA1_R3.1.0_YYYY-MM.gz or a directory containing them. This diagnostic
+covers January 1929 through December 1940 only. Months outside this
+window are ignored. Use adjacent months together for position checks.
+
+Each deck gets a separate folder. summary.json and counts.csv give totals.
+Filter reports.csv for status published_early (try adding one UTC day)
+or published_late (try subtracting one). Compare published_utc with
+trial_utc. No timestamp should be changed solely on this test.
+
+Deck 203: closer compares distances to the track interpolated between
+unchanged same-ID reports on both dates at matching time offsets.
+IDs can be reused. The controls shift aligned observations one day in
+each direction. Blank scores indicate no test. Preserve IDs as text.
+Deck 204: timing screen only. Missing IDs prevent the same track test.
+Rows with other layouts, unresolved fields or ID mismatches are kept
+separately. Candidate counts exclude those rows.
+
+Default: truncate longitude toward zero to whole degrees before assigning
+the nearest 15-degree meridian. To run the earlier check using full
+longitude instead, add --zone exact and use another output directory.
+Both are inferred conventions. Neither establishes the original software.
+
+The two May examples are 0JJ1F2 and 0JKS6P. Find them in reports.csv.
+After the core and attachment checks, apparent card positions (1-based
+IMMA columns) are 207-211 for the repeated ID (Deck 203), 212-215 for YY and MM,
+220-221 for day, and 222 for an hour code from 1 to 6. We infer the
+hours as 4, 8, 12, 16, 20 and 24 after the start of the written date.
+The test predicts UTC by subtracting the longitude-based time zone
+once. published_early and published_late require a second, extra day
+in the same direction as that rollover, with the UTC hour unchanged.
+The script never edits or recommends auto-correcting timestamps.
+
+Source files:
+https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/
+IMMA1 core, C1, C98, C99 and Table D6b:
+https://www.ncei.noaa.gov/pub/data/vosclim/R3.0-imma1_short.pdf
+"""
+from pathlib import Path
+from dataclasses import dataclass
+from datetime import datetime,date,timedelta
+from collections import Counter,defaultdict
+import math, csv, gzip, argparse, re, json
+
+filepat = re.compile(r'(IMMA1_R3\.1\.0_|mdb)(\d{4}-\d\d)\.gz')
+DAY = 24
+STEPS = (4,8,12,16)
+
+def get_files(paths):
+    files={}
+    for p in paths:
+        for f in sorted(p.glob('*.gz')) if p.is_dir() else [p]:
+            m=filepat.fullmatch(f.name)
+            if not m:
+                if p.is_dir():continue
+                raise ValueError(f'Unrecognized filename {f.name}')
+            ym=m[2]
+            datetime.strptime(ym,'%Y-%m')
+            if ym in files:raise ValueError(f'Two inputs for {ym}')
+            files[ym]=f
+    if not files:raise ValueError('No monthly input files')
+    return dict(sorted(files.items()))
+
+def stamp(t):
+    if t is None:return ''
+    return date.fromordinal(t//24).isoformat()+'T%02d:00Z'%(t%24)
+
+def angle(x):
+    return math.radians(x/100)
+
+@dataclass(slots=True)
+class Obs:
+    uid:str
+    line:int
+    ident:str
+    code:str
+    printed:str
+    status:str='unresolved'
+    written:str=''
+    hour:int=0
+    zone:object=None
+    carry:object=None
+    pub:object=None
+    trial:object=None
+    lat:object=None
+    lon:object=None
+    pressure:object=None
+
+def parse(n,s,deck,zone):
+    # Zero-based slices. In these records C99 is at offset 188. The
+    # apparent sheet number repeats the nonblank core ID. Table D6b
+    # identifies deck 203 as Selected Ships (1930 code).
+    r=Obs(s[177:183],n,s[34:43].strip(),s[221:222],s[211:215]+' '+s[219:221])
+    if (s[108:112]!=' 165' or s[173:177]!='9815' or s[188:192]!='99 0'
+        or s[205:206]!=deck[-1] or (deck=='204' and s[197:199]!=' g') or not re.fullmatch('[A-Za-z0-9]{6}',r.uid)):
+        r.status='layout'
+        return r
+    try:
+        hr=int(s[8:12])
+        if hr%100 or not 0<=hr<2400:return r
+        pubday=date(int(s[:4]),int(s[4:6]),int(s[6:8]))
+        r.pub=pubday.toordinal()*24+hr//100
+        y,x=int(s[12:17]),int(s[17:23])
+        if abs(y)>9000 or not 0<=x<=36000:return r
+        r.lat=y
+        r.lon=x if x<=18000 else x-36000
+        if s[59:64].strip():r.pressure=int(s[59:64])
+        if deck=='203' and (not r.ident or r.ident!=s[206:211].strip()):
+            r.status='id'
+            return r
+        if r.code not in ('1','2','3','4','5','6'):return r
+        yy=pubday.year+(int(s[211:213])-pubday.year+50)%100-50
+        # Both decimal months and single-character 0/-/& appear.
+        mm={'0':10,'-':11,'&':12}.get(s[213:215].strip())
+        if mm is None:mm=int(s[213:215])
+        source=date(yy,mm,int(s[219:221]))
+    except ValueError:return r
+    r.written=source.isoformat()
+    r.hour=4*int(r.code) # 04,08,12,16,20,24 hours from written midnight
+    # Nearest 15-degree meridian, half-zone ties toward Greenwich.
+    x=abs(r.lon)
+    if zone=='whole':x=x//100*100
+    r.zone=(1 if r.lon>=0 else -1)*((x+749)//1500)
+    u=r.hour-r.zone
+    r.carry=u//24
+    r.trial=source.toordinal()*24+u
+    delta=r.pub-r.trial
+    if delta==0:
+        r.status='aligned' if r.carry==0 else 'single_rollover'
+    elif r.carry!=0 and delta==24*r.carry:
+        r.status='published_late' if delta==24 else 'published_early'
+    else:
+        r.status='other'
+    return r
+
+def load(ym,p,deck,zone):
+    if not p:return []
+    extract=p.name.startswith('mdb')
+    year=ym[:4].encode()
+    target=(deck+' 91').encode()
+    rows=[]
+    with gzip.open(p,'rb') as f:
+        for i,raw in enumerate(f,1):
+            if extract:
+                num,raw=raw.split(b'\t',1)
+                i=int(num)
+            if raw[:4]!=year or raw[118:124]!=target:continue
+            if int(raw[4:6])!=int(ym[-2:]):raise ValueError((p.name,i))
+            rows.append(parse(i,raw.rstrip(b'\r\n').decode('latin1'),deck,zone))
+    return rows
+
+def km(a,b):
+    h=math.sin(angle(a.lat-b.lat)/2)**2
+    h+=math.cos(angle(a.lat))*math.cos(angle(b.lat))*math.sin(angle(a.lon-b.lon)/2)**2
+    return 12742.0176*math.asin(min(1,math.sqrt(h)))
+
+def compare(r,stable,t1,t2):
+    # Same sheet, same sampling offsets at both dates. Use the closest
+    # unique stable observation separately on each side. Both dates must
+    # be bracketed. Offsets come from time only, never from position.
+    if t2 in stable:return ['occupied']+['']*10
+    for a in STEPS:
+        x,y=stable.get(t1-a),stable.get(t2-a)
+        if x and y:break
+    else:return ['unavailable']+['']*10
+    for b in STEPS:
+        z,w=stable.get(t1+b),stable.get(t2+b)
+        if z and w:break
+    else:return ['unavailable']+['']*10
+    def error(u,v):
+        # Linear interpolation in latitude and the shorter longitude arc.
+        y=u.lat+(v.lat-u.lat)*a/(a+b)
+        x=u.lon+((v.lon-u.lon+18000)%36000-18000)*a/(a+b)
+        pred=Obs('',0,'','','',lat=y,lon=x)
+        p=''
+        if None not in (r.pressure,u.pressure,v.pressure):
+            p=round(abs((a+b)*r.pressure-b*u.pressure-a*v.pressure)/(10*(a+b)),4)
+        return round(km(r,pred),3),p
+    d1,p1=error(x,z)
+    d2,p2=error(y,w)
+    choice='trial' if d2<d1 else 'published' if d2>d1 else 'tie'
+    return [choice,a,b,d1,d2,p1,p2,x.uid,z.uid,y.uid,w.uid]
+
+def run(files,out,deck,zone):
+    out.mkdir(exist_ok=False,parents=True)
+    months=list(files)
+    total=Counter()
+    by_status=defaultdict(Counter)
+    seen=set()
+    def read(i):
+        return load(months[i],files[months[i]],deck,zone) if i<len(months) else []
+    with (out/'reports.csv').open('x',encoding='utf8',newline='') as f, \
+         (out/'controls.csv').open('x',encoding='utf8',newline='') as g, \
+         (out/'counts.csv').open('x',encoding='utf8',newline='') as h:
+        wr,ct,cc=map(csv.writer,(f,g,h))
+        scores='closer before_hours after_hours published_error_km trial_error_km published_slp_error_hpa trial_slp_error_hpa pub_before pub_after trial_before trial_after'.split()
+        wr.writerow('month line uid sheet_id status card_raw card_date hour_code local_hours zone_h day_change published_utc trial_utc residual_h latitude longitude'.split()+scores)
+        ct.writerow(['month','uid','shift_h']+scores)
+        cc.writerow(['month','status','measure','n'])
+        left=[];rows=read(0)
+        for i,ym in enumerate(months):
+            right=read(i+1)
+            # Never combine fragments across missing months.
+            prev=i>0 and (date.fromisoformat(ym+'-01')-timedelta(days=1)).isoformat()[:7]==months[i-1]
+            nxt=i+1<len(months) and (date.fromisoformat(months[i+1]+'-01')-timedelta(days=1)).isoformat()[:7]==ym
+            stable=defaultdict(dict)
+            unique=Counter()
+            for r in (left if prev else [])+rows+(right if nxt else []):
+                if r.ident and r.pub is not None:
+                    unique[r.ident,r.pub]+=1
+                if r.status=='aligned':
+                    stable[r.ident][r.pub]=r
+            for ident,group in stable.items():
+                for t in group:
+                    if unique[ident,t]!=1:group[t]=None
+            count=defaultdict(Counter)
+            for r in rows:
+                st=r.status
+                if r.status!='layout' and r.uid in seen:raise ValueError('Repeated UID '+r.uid)
+                seen.add(r.uid)
+                count[st]['rows']+=1
+                trial=['']*11
+                if deck=='203' and st in ('published_late','published_early','aligned'):
+                    shifts=(-24,24) if st=='aligned' else (r.trial-r.pub,)
+                    for shift in shifts:
+                        key=st if st!='aligned' else 'control_%+dh'%shift
+                        if unique[r.ident,r.pub]!=1:
+                            obj=['ambiguous']+['']*10
+                        else:
+                            obj=compare(r,stable[r.ident],r.pub,r.pub+shift)
+                        count[key]['position_'+obj[0]]+=1
+                        p1,p2=obj[5:7]
+                        if p1!='' and p2!='':
+                            count[key]['slp_'+('trial' if p2<p1 else 'published' if p1<p2 else 'tie')]+=1
+                        if st=='aligned':
+                            if obj[0] in ('trial','published','tie'):ct.writerow([ym,r.uid,shift]+obj)
+                        else:trial=obj
+                wr.writerow([ym,r.line,r.uid,r.ident,st,r.printed,r.written,r.code,r.hour or '',r.zone,r.carry,
+                    stamp(r.pub),stamp(r.trial),r.pub-r.trial if r.trial else '',
+                    r.lat/100 if r.lat is not None else '',r.lon/100 if r.lon is not None else '']+trial)
+            for st in sorted(count):
+                for measure,v in sorted(count[st].items()):
+                    cc.writerow([ym,st,measure,v])
+                by_status[st].update(count[st])
+            total['rows']+=len(rows)
+            left,rows=rows,right
+    info={'deck':deck,'zone':zone,'months':months,'records':total['rows'],'by_status':by_status}
+    (out/'summary.json').write_text(json.dumps(info,indent=2,sort_keys=True)+'\n',encoding='utf8')
+    print('Deck',deck,len(months),'months,',total['rows'],'records')
+    for k in sorted(by_status):print(k,dict(by_status[k]))
+
+if __name__=='__main__':
+    ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('files',type=Path,nargs='+')
+    ap.add_argument('--out',type=Path,required=True)
+    ap.add_argument('--zone',choices=['whole','exact'],default='whole')
+    args=ap.parse_args()
+    files={m:p for m,p in get_files(args.files).items() if '1929-01'<=m<='1940-12'}
+    if not files:ap.error('Supply at least one month from January 1929 through December 1940.')
+    if args.out.exists():ap.error('Use a new output directory.')
+    args.out.mkdir(parents=True)
+    for deck in ('203','204'):
+        run(files,args.out/deck,deck,args.zone)
