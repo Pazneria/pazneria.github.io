@@ -1,4 +1,5 @@
 /* Keep the paper, ink, type and copper accents of the case file. */
+.original .print-frame[href="./chart.svg"]>span{inset:8px auto auto 8px}
 .sea{--sea:#10333d;--wave:#1a6964;margin:2rem 0;max-width:52rem;padding:1.35rem;border:1px solid #c6bfae;border-radius:4px;background:#efebe0;font:400 1rem/1.5 DM,Arial,sans-serif;font-variant-numeric:tabular-nums;color:var(--ink)}
 .sea [hidden]{display:none}
 .sea p{font:400 1rem/1.5 DM,Arial,sans-serif;margin:1rem 0 0;max-width:70ch}
@@ -30,6 +31,7 @@
 .steps strong{display:block;font:400 clamp(1.7rem,2.25vw,2.2rem)/1.2 var(--display);margin:.3rem 0 .65rem}
 .sea-id{color:var(--sea)}
 .sea-days{align-items:center;background:var(--sea);color:#e9e4d7;text-align:center;padding:1.1rem .6rem;grid-template-columns:1fr auto 1fr;font:500 .9rem/1.4 var(--mono);gap:.2rem}
+.sea-days>span{align-self:end}
 .sea-days b{color:white;font-size:2.4rem;margin:.4rem 0}
 .sea-days strong{color:#ffaf7b;font-size:1.2rem}
 .sea-pair table{margin-top:.6rem}
