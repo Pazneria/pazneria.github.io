@@ -1,0 +1,190 @@
+"""Compare Deck 215 / SID 91 against Deck 192 in ICOADS R3.1.0.
+Python 3.10+, standard library. No downloads or changes to source records.
+
+    python pairs.txt data --out pairs
+    python pairs.txt IMMA1_R3.1.0_1908-01.gz IMMA1_R3.1.0_1908-02.gz --out example
+
+Supply a directory of original final-untrim IMMA1_R3.1.0_YYYY-MM.gz
+files (Jan 1860-Dec 1940 for full results) or individual files. Keep
+adjacent months together. Only supplied dates can be matched. Use a
+new output directory. No other script or prepared table is needed.
+
+In pairs.csv, filter kind=midnight, shift_hours=-24 and n_215=n_192=1.
+The offset is the Deck 192 time minus the Deck 215 time in hours.
+monthly.csv gives counts by month, code group and shift. Column
+unique_pairs counts one-to-one matches independent of DUPS flags.
+Keep IDs as text. Line numbers include continuation records.
+
+Selection requires matching nonblank sheet IDs (also checked against
+the Deck 215 supplement), position and air and sea temperatures.
+Pressure and wind are descriptive only. Matches suggest possible
+duplicates. They cannot alone determine the correct date.
+Look for 07Q915 and 07Q7LG in the two-month example.
+
+https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/
+https://www.ncei.noaa.gov/pub/data/vosclim/R3.0-imma1_short.pdf
+"""
+import csv,gzip,re,argparse
+from datetime import date,timedelta
+from pathlib import Path
+from collections import Counter,defaultdict
+from dataclasses import dataclass
+
+PAT=re.compile(r'(?:IMMA1_R3\.1\.0_|ger)(\d{4}-\d\d)\.gz')
+DAY=2400 # time unit 0.01 h
+def iso(t):
+    if t is None:return ''
+    return date.fromordinal(t//DAY).isoformat()+'T%02d:%02d:%02dZ'%(t%DAY//100,t%100*36//60,t%100*36%60)
+
+@dataclass(slots=True)
+class Report:
+    s:str
+    n:int
+    ym:str
+    @property
+    def uid(self):return self.s[177:183]
+    @property
+    def sheet(self):return self.s[34:43].strip()
+    @property
+    def fingerprint(self):
+        s=self.s
+        return (self.sheet,s[12:17],s[17:23],s[69:73],s[85:89])
+    @property
+    def time(self):
+        s=self.s
+        try:
+            day=date(int(s[:4]),int(s[4:6]),int(s[6:8]))
+            hr=int(s[8:12])
+            if 0<=hr<2400:return day.toordinal()*DAY+hr
+        except ValueError:pass
+        return None
+    def is_target(self):
+        s=self.s
+        if s[118:124]!='215 91' or s[197:199] not in ('%g','%o','$g','$o'):return False
+        if s[223:225] not in ('50','54','58','62','66','70'):return False
+        return bool(self.sheet and self.sheet==s[210:218].strip())
+
+def uid_start(raw):
+    # Common case: C1 ends at byte 173. Optional attachments such as
+    # C5 can precede C98. Walk them using the declared total length.
+    i=173
+    while i+4<=len(raw):
+        tag=raw[i:i+2]
+        if tag==b'98':
+            if raw[i+2:i+4]==b'15' and len(raw)>=i+15:return i
+            break
+        if tag==b'99':break
+        size=raw[i+2:i+4].strip()
+        if not size.isdigit() or int(size)<4:break
+        i+=int(size)
+    raise ValueError('Missing or unsupported UID attachment')
+
+def load(p,ym):
+    if not p:return []
+    refs=[];active={}
+    indexed=p.name.startswith('ger')
+    yr=ym[:4].encode()
+    with p.open('rb') as f:
+        for line,raw in enumerate(gzip.decompress(f.read()).split(b'\n'),1):
+            if indexed:
+                if not raw:continue
+                num,raw=raw.split(b'\t',1)
+                line=int(num)
+            if raw[:4]==yr:
+                if raw[118:121]!=b'192' and raw[118:124]!=b'215 91':continue
+                if raw[173:177]!=b'9815':
+                    try:i=uid_start(raw)
+                    except ValueError as ex:raise ValueError((ym,line,str(ex))) from ex
+                    # Only normalize the in-memory copy. Preserve the source line number.
+                    raw=raw[:173]+raw[i:]
+                s=raw.rstrip(b'\r\n').decode('latin1')
+                r=Report(s,line,ym)
+                if not r.is_target() and s[118:121]!='192':continue
+                if raw[4:6].strip()!=str(int(ym[5:])).encode() and int(raw[4:6])!=int(ym[5:]):raise ValueError('wrong file month')
+                if raw[177:183] in active:raise ValueError('repeated UID')
+                active[raw[177:183]]=r
+                refs.append(r)
+    return refs
+
+def complete(r):
+    s=r.s
+    if not all(x.strip() for x in r.fingerprint):return False
+    try:
+        return abs(int(s[12:17]))<=9000 and 0<=int(s[17:23])<=36000 and r.time is not None
+    except ValueError:return False
+
+def fields(r):
+    s=r.s
+    return [r.uid,r.ym,r.n,iso(r.time),s[121:124].strip(),s[126:128].strip(),s[46:49].strip(),s[50:53].strip(),s[59:64].strip()]
+NAMES='uid month line utc sid dups direction speed_tenths pressure_tenths'.split()
+
+def scan(files,out):
+    months=sorted(files)
+    if not months:raise ValueError('No files')
+    out.mkdir(parents=True,exist_ok=False)
+    def read(i):
+        return load(files[months[i]],months[i]) if 0<=i<len(months) else []
+    total=Counter()
+    with (out/'pairs.csv').open('x',encoding='utf8',newline='') as f, \
+         (out/'monthly.csv').open('x',encoding='utf8',newline='') as g:
+        wr,ct=map(csv.writer,(f,g))
+        wr.writerow('kind shift_hours n_215 n_192 sheet_id lat lon_e air_C sea_C same_wind same_pressure'.split()+
+                    [k+'_'+d for d in ['215','192']for k in NAMES])
+        ct.writerow(['month','kind','shift_hours','eligible_reports','with_match','unique_pairs'])
+        left=[];now=read(0)
+        for i,m in enumerate(months):
+            right=read(i+1)
+            counts=Counter()
+            # Dictionary keys use reported times and measured quantities only.
+            # The embedded date is never used to find cross-deck matches.
+            ix=defaultdict(list)
+            for r in left+now+right:
+                if r.s[118:121]=='192' and complete(r):
+                    ix[(r.time,r.fingerprint)].append(r)
+            targets=defaultdict(list)
+            for r in now:
+                if not r.is_target():continue
+                if complete(r):targets[(r.time,r.fingerprint)].append(r)
+            for (t,key),lst in targets.items():
+                for r in lst:
+                    kind='midnight' if r.s[223:225]=='50' else 'other'
+                    for offset in (-24,0,24):
+                        when=t+100*offset
+                        if date.fromordinal(when//DAY).isoformat()[:7] not in files:continue
+                        k=kind,offset
+                        counts[k,'eligible']+=1
+                        found=ix.get((when,key),[])
+                        if found:
+                            counts[k,'match']+=1
+                            if len(lst)==len(found)==1:counts[k,'one']+=1
+                        for v in found:
+                            w1,w2=(x.s[46:49].strip() for x in (r,v))
+                            a1,a2=(x.s[50:53].strip() for x in (r,v))
+                            same=bool(w1 and a1 and w1==w2 and a1==a2)
+                            p=r.s[59:64].strip()
+                            pressure=bool(p and p==v.s[59:64].strip())
+                            wr.writerow([kind,offset,len(lst),len(found),*key[:1],*[int(n)/k0 for n,k0 in zip(key[1:],(100,100,10,10))],int(same),int(pressure)]+fields(r)+fields(v))
+            for kind in ('midnight','other'):
+                for offset in (-24,0,24):
+                    k=kind,offset
+                    ct.writerow([m,*k,*[counts[k,label] for label in ('eligible','match','one')]])
+            total.update(counts)
+            left,now=now,right
+    print('Monthly files',len(files))
+    for k in sorted({k for k,x in total}):print(k,{x:total[k,x] for x in ('eligible','match','one')})
+
+if __name__=='__main__':
+    ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('input',type=Path,nargs='+')
+    ap.add_argument('--out',type=Path,required=True)
+    args=ap.parse_args()
+    files={}
+    for p in args.input:
+        for f in sorted(p.glob('*.gz')) if p.is_dir() else [p]:
+            m=PAT.fullmatch(f.name)
+            if not m:
+                if p.is_dir():continue
+                raise ValueError('unexpected input file')
+            if m[1] in files:raise ValueError('duplicate month')
+            files[m[1]]=f
+    scan(files,args.out)

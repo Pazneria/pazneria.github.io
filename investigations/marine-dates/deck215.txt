@@ -1,0 +1,357 @@
+"""Audit apparent local midnights in untrimmed ICOADS R3.1.0 IMMA1.
+Python 3.10+, standard library, no downloads or changes to source reports.
+
+  python deck215.txt IMMA1_R3.1.0_1908-08.gz --out august
+  python deck215.txt data --out midnight
+
+Run the .txt file directly with Python. Use IMMA1_R3.1.0_YYYY-MM.gz
+from final-untrim. For the reported totals supply Jan 1860-Dec 1940.
+summary.json gives counts. In midnight.csv compare published_utc with
+trial_utc. track_favors=earlier supports a 24-hour shift back, published
+supports retaining the time, tie is equal and unavailable means untested.
+
+Use a new output folder. Files from adjacent months are joined automatically.
+Only timestamps in supplied files are tested. See coverage.csv for gaps.
+In midnight.csv, clock_status=plus24 marks a candidate day discrepancy.
+track_favors independently compares dates without using the card date.
+Candidates and trial_utc are for review only. No automated corrections.
+In controls.csv the same four-hour test is applied to codes 58,62,66.
+Exceptions include unsupported inputs and may overlap midnight.csv.
+
+Source: https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/
+IMMA1 C1, C98, C99: https://www.ncei.noaa.gov/pub/data/vosclim/R3.0-imma1_short.pdf
+The embedded card fields below are empirical interpretations, not IMMA fields.
+"""
+import argparse
+import csv
+import gzip
+import json
+import math
+import re
+from bisect import bisect_left
+from collections import Counter, defaultdict
+from dataclasses import dataclass
+from datetime import datetime, timedelta
+from pathlib import Path
+
+FILES = re.compile(r'(IMMA1_R3\.1\.0_|D215_)(\d{4}-\d{2})\.gz')
+LOCAL = {'%g','%o','$g','$o'}
+PLAIN = {' g',' o','!g','!o'}  # apparent unshifted clock, counted separately
+FLANKS = {'50': ('70','54'), '58': ('54','62'),
+          '62': ('58','66'), '66': ('62','70')}
+H = timedelta(hours=1)
+DAY = 24*H
+DIRECTIONS = ('earlier', 'published', 'tie', 'unavailable')
+
+def month_number(ym):
+    y, m = (int(x) for x in ym.split('-'))
+    datetime(y,m,1)
+    return 12*y + m-1
+
+def iso(t):
+    return t.strftime('%Y-%m-%dT%H:%M:%SZ') if t else ''
+
+def files_from(paths):
+    months = {}
+    for path in paths:
+        for f in sorted(path.glob('*.gz')) if path.is_dir() else [path]:
+            m = FILES.fullmatch(f.name)
+            if not m:
+                if path.is_dir():
+                    continue
+                raise ValueError(f'Unrecognized monthly filename: {f.name}')
+            ym = m[2]
+            month_number(ym)
+            if ym in months:
+                raise ValueError(f'Two copies of month {ym}. Use one input set.')
+            months[ym] = f
+    if not months:
+        raise ValueError('Supply IMMA1_R3.1.0_YYYY-MM.gz files or a directory of them.')
+    return dict(sorted(months.items()))
+
+def source_rows(path, ym):
+    # An optional offline D215_ extract stores original line number, TAB,
+    # then the original main line. Ordinary NOAA gzip files need no index.
+    extract = path.name.startswith('D215_')
+    year = ym[:4].encode()
+    last = main = 0
+    with gzip.open(path, 'rb') as fp:
+        for n, raw in enumerate(fp, 1):
+            if extract:
+                prefix, raw = raw.split(b'\t', 1)
+                n = int(prefix)
+                if n <= last or raw[118:121] != b'215' or raw[:4] != year:
+                    raise ValueError(f'Invalid extract in {path.name}, source row {n}')
+                last = n
+            if raw[:4] != year:  # omit UID-led continuation lines
+                continue
+            main += 1
+            if raw[118:121] == b'215':
+                if raw[4:6].strip() != str(int(ym[5:])).encode() and raw[4:6] != ym[5:].encode():
+                    raise ValueError(f'Unexpected month at {path.name}:{n}')
+                yield n, raw.rstrip(b'\r\n').decode('latin1')
+    if not extract and not main:
+        raise ValueError(f'No main lines for {ym} in {path.name}')
+
+@dataclass(slots=True)
+class Report:
+    line: int
+    uid: str
+    source: str
+    ident: str
+    t: object = None
+    xy: object = None
+    tag: str = ''
+    code: str = ''
+    raw_date: str = ''
+    card: str = ''
+    zone: object = None
+    delta: object = None
+    good_id: bool = False
+    reason: str = ''
+
+def parse(n, line):
+    # Fixed layout verified for these files. Never assume an offset for a
+    # different attachment sequence. Write such rows to exceptions.csv.
+    uid = line[177:183] if line[173:177]=='9815' else ''
+    r = Report(n,uid,line[121:124].strip(),line[34:43].strip())
+    if r.source != '91':
+        r.reason = 'other_source'
+        return r
+    if line[108:112]!=' 165':
+        r.reason = 'other_layout'
+        return r
+    if not re.fullmatch('[0-9A-Za-z]{6}',uid) or line[188:192]!='99 0' or len(line)<225:
+        r.reason = 'other_layout'
+        return r
+    r.tag = line[197:199]
+    s = line[199:]
+    r.code, r.raw_date = s[24:26], s[6:11]
+    if r.tag not in LOCAL | PLAIN:
+        r.reason = 'other_prefix'
+        return r
+    r.good_id = bool(r.ident) and r.ident == s[11:19].strip()
+    try:
+        hr100 = int(line[8:12])
+        if 0 <= hr100 < 2400:
+            r.t = datetime(int(line[:4]),int(line[4:6]),int(line[6:8])) + timedelta(seconds=36*hr100)
+    except ValueError:
+        pass
+    try:
+        lat, lon = int(line[12:17]), int(line[17:23])
+        if -9000 <= lat <= 9000 and 0 <= lon <= 36000:
+            if lon > 18000:
+                lon -= 36000
+            r.xy = (lat/100, lon/100)
+            # Nearest 15-degree meridian, half-zone ties toward Greenwich.
+            r.zone = (1 if lon>=0 else -1)*((abs(lon)+749)//1500) if r.tag in LOCAL else 0
+    except ValueError:
+        pass
+    if r.t and r.xy:
+        try:
+            # After the two-character prefix, count from one. 7-11 contain
+            # DD M YY, 12-19 the sheet number, 25-26 a possible hour code.
+            year = r.t.year + (int(s[9:11])-r.t.year+50)%100 - 50
+            month = '1234567890-&'.index(s[8])+1
+            day = datetime(year, month, int(s[6:8]))
+            r.card = day.date().isoformat()
+            hour = int(r.code) - (50 if r.tag in LOCAL else 0)
+            if 0 <= hour < 24:
+                r.delta = round((r.t-day)/H + r.zone - hour, 2)
+        except (ValueError, IndexError):
+            pass
+    if not r.t or not r.xy:
+        r.reason = 'invalid_time_or_position'
+    elif not r.good_id:
+        r.reason = 'id_disagreement'
+    elif r.delta is None:
+        r.reason = 'unreadable_clock'
+    elif r.delta != (24 if r.tag in LOCAL and r.code=='50' else 0):
+        r.reason = 'unexpected_clock'
+    return r
+
+def km(p,q):
+    y,x = map(math.radians,p)
+    v,w = map(math.radians,q)
+    a = math.sin((y-v)/2)**2 + math.cos(y)*math.cos(v)*math.sin((x-w)/2)**2
+    return 12742.0176*math.asin(min(1,math.sqrt(a)))
+
+def compare(early, pub):
+    if early is None or pub is None:
+        return 'unavailable'
+    return 'earlier' if early < pub else 'published' if pub < early else 'tie'
+
+def index_month(rows):
+    groups = defaultdict(dict)
+    for r in rows:
+        if r.tag not in LOCAL or not r.good_id or not r.xy or not r.t:
+            continue
+        g = groups[r.ident]
+        g[r.t] = None if r.t in g else r  # ambiguous slot
+    return groups
+
+def exact(g,r,when):
+    # Mean of the two great-circle distances to reports exactly four hours
+    # before and after. Match on ID, time and codes only, never on position.
+    a,b = g.get(when-4*H), g.get(when+4*H)
+    if not a or not b or (a.code,b.code)!=FLANKS[r.code]:
+        return None,'',''
+    return round((km(r.xy,a.xy)+km(r.xy,b.xy))/2,3),a.uid,b.uid
+
+def estimate(g,times,r,when):
+    # Secondary check. Leave out every code 50. Use the closest bracketing
+    # observations, both within 9 hours. Never extrapolate or fit a speed.
+    j = bisect_left(times,when)
+    if not 0 < j < len(times):
+        return None,'',''
+    a,b = g[times[j-1]], g[times[j]]
+    if b.t==when or max(when-a.t,b.t-when)>9*H:
+        return None,'',''
+    f = (when-a.t)/(b.t-a.t)
+    y,x = a.xy
+    v,w = b.xy
+    loc = (y+f*(v-y), x+f*((w-x+180)%360-180))
+    return round(km(r.xy,loc),3),a.uid,b.uid
+
+def evaluate(g,times,r):
+    empty = None,'',''
+    if not r.t or g.get(r.t) is not r:
+        return 'invalid_or_ambiguous_target',empty,empty
+    if r.code=='50' and r.t-DAY in g:
+        # Yesterday's own +24 h midnight would move too. A different
+        # report in that slot, or a duplicate slot, needs human review.
+        other = g[r.t-DAY]
+        if not other or other.code!='50' or other.delta!=24:
+            return 'earlier_slot_occupied',empty,empty
+    early,pub = (exact(g,r,t) for t in (r.t-DAY,r.t))
+    if early[0] is not None and pub[0] is not None:
+        return 'four_hour',early,pub
+    if r.code=='50':
+        e,p = (estimate(g,times,r,t) for t in (r.t-DAY,r.t))
+        if e[0] is not None and p[0] is not None:
+            return 'interpolation',e,p
+    return 'insufficient_neighbors',empty,empty
+
+BASE = 'file line uid source sheet_id published_utc latitude longitude prefix code date_digits card_date assumed_zone_h residual_h'.split()
+EXTRA = 'trial_utc clock_status method track_favors earlier_km earlier_before earlier_after published_km published_before published_after earlier_slot_uid'.split()
+def fields(ym,r):
+    return [f'IMMA1_R3.1.0_{ym}.gz',r.line,r.uid,r.source,r.ident,iso(r.t),
+            *(r.xy or ('','')),r.tag,r.code,r.raw_date,r.card,r.zone,r.delta]
+
+def analyze(ym, rows, nearby, candidates, exceptions, controls, by_tag):
+    groups=index_month(nearby)
+    anchors={}
+    c=Counter()
+    for r in rows:
+        c['deck215']+=1
+        if r.reason:
+            c['exceptions']+=1
+            exceptions.writerow(fields(ym,r)+[r.reason])
+        if r.source!='91':
+            c['other_source']+=1
+            continue
+        c['source91']+=1
+        if r.tag not in LOCAL:
+            c['plain_clock' if r.tag in PLAIN else 'unknown_layout']+=1
+            continue
+        target=r.code=='50'
+        if not target:
+            c['other_local_hours']+=1
+            if r.delta==0:
+                c['other_hours_aligned']+=1
+            if r.code not in FLANKS:
+                continue
+        g=groups.get(r.ident,{})
+        if target and r.ident not in anchors:
+            anchors[r.ident]=sorted(t for t,other in g.items()
+                                    if other and other.code in ('54','58','62','66','70'))
+        method,early,pub=evaluate(g,anchors.get(r.ident,[]),r)
+        pick=compare(early[0],pub[0])
+        if not target:
+            if method=='four_hour':
+                c['control_'+pick]+=1
+                controls.writerow(fields(ym,r)+[iso(r.t-DAY),pick,*early,*pub])
+            continue
+        c['code50']+=1
+        if r.delta==24:
+            c['raw_plus24']+=1
+        clock=('unresolved' if r.delta is None or not r.good_id else
+               'plus24' if r.delta==24 else 'already_aligned' if r.delta==0 else 'other_offset')
+        c[clock]+=1
+        by_tag[r.tag][clock]+=1
+        trial=r.t-DAY if r.t else None
+        occupant=g.get(trial)
+        slot=(occupant.uid if occupant else 'ambiguous') if trial in g else ''
+        if clock=='plus24':
+            c['track_'+pick]+=1
+            if pick!='unavailable':
+                c[method+'_'+pick]+=1
+                by_tag[r.tag][method+'_'+pick]+=1
+            else:
+                c[method]+=1
+            if trial.strftime('%Y-%m')!=ym:
+                c['cross_month']+=1
+                if trial.year!=r.t.year:
+                    c['cross_year']+=1
+        candidates.writerow(fields(ym,r)+[iso(trial),clock,method,pick,*early,*pub,slot])
+    return c
+
+KEYS = ('deck215 source91 other_source plain_clock unknown_layout other_local_hours '
+        'other_hours_aligned code50 raw_plus24 plus24 already_aligned other_offset unresolved '
+        'track_earlier track_published track_tie track_unavailable '
+        'four_hour_earlier four_hour_published four_hour_tie '
+        'interpolation_earlier interpolation_published interpolation_tie '
+        'insufficient_neighbors earlier_slot_occupied invalid_or_ambiguous_target '
+        'control_earlier control_published control_tie cross_month cross_year exceptions').split()
+
+def run(paths,out):
+    files=files_from(paths)
+    months=list(files)
+    out.mkdir(parents=True, exist_ok=False)
+    total=Counter()
+    tags=defaultdict(Counter)
+    def read(ym):
+        return [parse(n,s) for n,s in source_rows(files[ym],ym)] if ym else []
+    with (out/'midnight.csv').open('x',newline='',encoding='utf8') as a, \
+         (out/'exceptions.csv').open('x',newline='',encoding='utf8') as b, \
+         (out/'coverage.csv').open('x',newline='',encoding='utf8') as c, \
+         (out/'controls.csv').open('x',newline='',encoding='utf8') as d:
+        midnight,exc,coverage,controls=map(csv.writer,(a,b,c,d))
+        midnight.writerow(BASE+EXTRA)
+        exc.writerow(BASE+['reason'])
+        controls.writerow(BASE+['trial_utc']+EXTRA[3:-1])
+        coverage.writerow(['month','has_previous','has_next']+KEYS)
+        last,current=[],read(months[0])
+        for i,ym in enumerate(months):
+            nx=months[i+1] if i+1<len(months) else None
+            following=read(nx)
+            prev=i>0 and month_number(ym)==month_number(months[i-1])+1
+            after=bool(nx) and month_number(nx)==month_number(ym)+1
+            nearby=(last if prev else [])+current+(following if after else [])
+            counts=analyze(ym,current,nearby,midnight,exc,controls,tags)
+            if (counts['deck215'] != counts['source91']+counts['other_source']
+                or counts['source91'] != sum(counts[k] for k in ('code50','other_local_hours','plain_clock','unknown_layout'))
+                or counts['code50'] != sum(counts[k] for k in ('plus24','already_aligned','other_offset','unresolved'))
+                or counts['plus24'] != sum(counts['track_'+k] for k in DIRECTIONS)):
+                raise ValueError(f'Inconsistent accounting for {ym}')
+            total.update(counts)
+            coverage.writerow([ym,int(prev),int(after)]+[counts[k] for k in KEYS])
+            last,current=current,following
+    gaps=month_number(months[-1])-month_number(months[0])+1-len(months)
+    info=dict(months=len(months),first=months[0],last=months[-1],missing_inside=gaps,
+              counts={k:total[k] for k in KEYS},code50_by_prefix=tags)
+    (out/'summary.json').write_text(json.dumps(info,indent=2,sort_keys=True)+'\n',encoding='utf8')
+    print(f"Scanned {len(months)} months ({gaps} gaps in months). Deck 215 / 91: {total['source91']:,}")
+    print(f"Local code 50: {total['code50']:,}. +24 h candidates: {total['plus24']:,}.")
+    print('Track evidence within candidates:',', '.join(f"{k} {total['track_'+k]:,}" for k in DIRECTIONS))
+    print('Check exceptions.csv and coverage.csv. No source timestamp was edited.')
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument('inputs',type=Path,nargs='+')
+    p.add_argument('--out',type=Path,required=True,help='New output directory')
+    args=p.parse_args()
+    try:
+        run(args.inputs,args.out)
+    except (OSError,ValueError,EOFError) as e:
+        p.exit(1,f'Incomplete scan. Disregard partial output. {e}\n')

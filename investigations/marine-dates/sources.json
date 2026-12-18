@@ -1,0 +1,77 @@
+[
+  {
+    "title": "NOAA NCEI · International Comprehensive Ocean–Atmosphere Data Set",
+    "url": "https://www.ncei.noaa.gov/products/international-comprehensive-ocean-atmosphere-data-set",
+    "note": "Marine observations, release history and access."
+  },
+  {
+    "title": "ICOADS Release 3.1.0 · Final untrimmed monthly IMMA1 files",
+    "url": "https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/",
+    "note": "Our source is the final-untrim series. The names, byte counts, physical line counts and SHA-256 digests of the 972 original gzip files are in sources.csv inside the replication package."
+  },
+  {
+    "title": "ICOADS · International Maritime Meteorological Archive, version 1",
+    "url": "https://www.ncei.noaa.gov/pub/data/vosclim/R3.0-imma1_short.pdf#page=3",
+    "note": "Core units and attachment layouts. See tables D6a, D6b and D7 for the deck and source numbers. Source 91 is the UK Met Office Main Marine Data Bank flat file 1A."
+  },
+  {
+    "title": "May 1936 · Selected Ships and British Navy",
+    "url": "https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_1936-05.gz",
+    "note": "Gzip. Start at physical lines 4,737, 16,720, 27,140 and 165,438. Count from one, including the continuation lines."
+  },
+  {
+    "title": "January 1908 · German reports",
+    "url": "https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_1908-01.gz",
+    "note": "Gzip. Sheet 02078003, UID 07Q7LG, lines 92,215–92,216. Also contains the independent track example 07Q4SV."
+  },
+  {
+    "title": "February 1908 · German reports",
+    "url": "https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_1908-02.gz",
+    "note": "Gzip. Sheet 02078003, UID 07Q915, lines 701–702."
+  },
+  {
+    "title": "IMMA1 · German Marine and Deutsche Seewarte sources",
+    "url": "https://www.ncei.noaa.gov/pub/data/vosclim/R3.0-imma1_short.pdf#page=37",
+    "note": "Table D6b, note 1, describes the likely shared origin of the punched cards. See also deck 192 in table D6a."
+  },
+  {
+    "title": "IMMA1 · Reanalysis feedback, attachment 95",
+    "url": "https://www.ncei.noaa.gov/pub/data/vosclim/R3.0-imma1_short.pdf#page=69",
+    "note": "See also the field list on page 12. Read the provider, project, active status and use flag for each variable separately."
+  },
+  {
+    "title": "IMMA1 · Duplicate status",
+    "url": "https://www.ncei.noaa.gov/pub/data/vosclim/R3.0-imma1_short.pdf#page=44",
+    "note": "Table D8 records how the archive classified reports. A status of zero does not independently establish uniqueness."
+  },
+  {
+    "title": "Freeman et al. · ICOADS Release 3.0, 2017",
+    "url": "https://doi.org/10.1002/joc.4775",
+    "note": "International Journal of Climatology 37, 2211–2232. Section 4.2.5 covers linkage of reanalysis feedback."
+  },
+  {
+    "title": "Poli et al. · The ERA-20C data assimilation system, 2013",
+    "url": "https://www.ecmwf.int/sites/default/files/elibrary/2013/11699-data-assimilation-system-and-initial-performance-evaluation-ecmwf-pilot-reanalysis-20th.pdf#page=8",
+    "note": "ECMWF. How historical observations enter the reconstruction. See section 2 for the sources."
+  },
+  {
+    "title": "NCAR Climate Data Guide · ERA-20C and its input data",
+    "url": "https://climatedataguide.ucar.edu/climate-data/era-20c-ecmwfs-atmospheric-reanalysis-20th-century-and-comparisons-noaas-20cr",
+    "note": "Identifies ICOADS version 2.5.1 among the sources for surface pressure and marine wind."
+  },
+  {
+    "title": "Natural Earth · Land at 1:50 million",
+    "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
+    "note": "Public-domain modern land polygons. We clipped the coastline to the chart area and rounded coordinates to 0.001°."
+  },
+  {
+    "title": "Natural Earth · Terms of use",
+    "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "note": "The map uses the public-domain land layer only."
+  },
+  {
+    "title": "Jordan Moren and ChatGPT · The ship inside the circle",
+    "url": "https://pazneria.github.io/investigations/atlantic-1908/#arctic",
+    "note": "Case 001. The 1908 weather chart, source files, pressure test, correspondence chronology and first edition."
+  }
+]

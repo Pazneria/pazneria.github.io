@@ -1,0 +1,313 @@
+{
+  "id": 10,
+  "title": "A day out of place",
+  "subject": "Weather",
+  "period": "1860–1940",
+  "published": "2026-12-18",
+  "companionId": 1,
+  "description": "A ship off China seems to cover 948 km in four hours. A closer look at midnight turns up 355,209 reports worth checking.",
+  "tags": [
+    "NOAA",
+    "ICOADS",
+    "marine observations",
+    "ship tracks",
+    "British",
+    "German Marine",
+    "Selected Ships",
+    "midnight",
+    "ERA-20C",
+    "pressure",
+    "1908",
+    "Deck 215",
+    "Deck 203",
+    "Deck 204",
+    "Deck 192",
+    "0JJ1F2",
+    "07Q915",
+    "07Q7LG"
+  ],
+  "lead": "At 16:00 UTC on May 1, 1936, a weather report put a ship near the coast of China. Four hours later its next reported position was 948 kilometers away. By midnight it was most of the way back.",
+  "finding": "Under investigation",
+  "review": "Submitted for review",
+  "institution": "NOAA · dating tests",
+  "notice": "We sent the dating evidence and three Python scripts to NOAA’s ICOADS team on December 18, 2026. We have no assessment of these date changes from NOAA. The team’s earlier confirmation concerned 37 pressure pairs in case 001. The separate ERA-20C analysis is our own work and was outside the submission.",
+  "cover": "chart.svg",
+  "coverAlt": "The May 1936 track along China’s coast, with two long dashed legs to one outlying report.",
+  "original": {
+    "src": "chart.svg",
+    "alt": "Nine nearby observations trace a course northeast past Taiwan. In published order, one report makes the course double back.",
+    "caption": "Reconstruction from ten ICOADS reports on sheet 19074, May 1–3, 1936. Times are UTC. The dashed line follows the published order through report 0JJ1F2."
+  },
+  "chapters": [
+    {
+      "id": "track",
+      "heading": "Keep the position. Change the day.",
+      "short": "The ship’s track",
+      "blocks": [
+        "In four hours, 948 kilometers works out to 237 kilometers an hour. One way to explain the jump is that somebody copied a coordinate badly. But the very next day the other reports on the sheet bring the ship close to that same spot. What if the position was right all along?[4]",
+        "Try placing the observation a day later. The diamond marks where we would expect the ship to be halfway between the reports four hours before and four hours after. In each view we use the same observation and a different pair of neighbors.",
+        {
+          "type": "marine",
+          "name": "route"
+        },
+        "The report still misses the midpoint by 63 km. Vessels can change course and speed, recorded positions can be rough, and a sheet number need not identify a vessel uniquely. What caught our attention was that a second set of time fields in the record suggested the same change.",
+        "We came to this question by way of a single gale in the North Atlantic. Looking for a second ship to settle the disputed storm of August 5, 1908, we found pressures from a 1907 Arctic voyage in the following year’s data. NOAA checked 37 pairs against the source and confirmed the discrepancy. The storm is still an open question.[15]",
+        "While looking through the marine reports, we noticed that some German positions made more sense a day earlier. NOAA invited us to share further examples. Following that clue led us to two different ways a date can go wrong, including the one illustrated above.",
+        {
+          "type": "companion"
+        }
+      ]
+    },
+    {
+      "id": "british",
+      "heading": "Crossing midnight twice",
+      "short": "The British records",
+      "blocks": [
+        "The International Comprehensive Ocean–Atmosphere Data Set, or ICOADS, brings together weather reports from many collections. Each collection has a number called a deck. The UK Met Office’s Selected Ships collection is Deck 203. A deck number tells us where the data came from. It does not tell us the nationality of every ship.[1][2][3]",
+        "An ICOADS record can preserve two versions of the time. The main entry uses a common clock, UTC. Farther along the line, a supplement preserves what look like fields from an older card. On sheet 19074 we read the date as May 3 and the hour code 1 as four hours after the start of that day.",
+        "At this longitude the ship’s local clock would be eight hours ahead of UTC under the rule we tested. Subtract eight hours from four in the morning and you arrive at eight the previous evening. The published hour is right. The date is another day back.[4]",
+        {
+          "type": "marine",
+          "name": "clock"
+        },
+        "This gives us a prediction we can test without looking at the track. If a single conversion crosses a date boundary, look for a published time exactly one more day in the same direction. The discrepancy should reverse direction when the conversion goes forward. That happens in the data.",
+        "The first calculation used the full longitude to choose the nearest 15-degree time zone. A small change made a striking difference. At 157.7° E, for example, the nearest zone is UTC+11. Drop the fraction first and 157° gives UTC+10. Only the second calculation recovers the published hour of 18 UTC for report 0JJA6O.[4]",
+        "Using whole degrees reduced the number of otherwise readable Deck 203 records that fit none of the timing patterns from 7,075 to 19. It raised the candidate count from 119,667 to 121,613. We chose the rule after examining the data. Its success tells us how to reproduce a pattern. We have yet to see the conversion code.",
+        {
+          "type": "timeline",
+          "rows": [
+            [
+              "Deck 203",
+              "Of 121,613 candidates, 28,810 appear a day early and 92,803 a day late. The scan covers January 1929 through December 1940."
+            ],
+            [
+              "Deck 204",
+              "In British Navy records, the same screen found 3,117 apparently early and 2,662 apparently late. The 5,779 candidates lack the identifiers needed for a comparable track test."
+            ]
+          ]
+        },
+        "We then put positions back into the test. For each date we looked for unchanged observations on the same sheet before and after the target. Both dates had to offer the same time gaps. We tried four, eight, twelve and sixteen hours on each side in that order. The distance from the interpolated position fell from a median of 542.074 km to 12.744 km.",
+        "Of 47,608 testable reports, 46,920 fit the trial date better, 205 fit the published date better and 483 tied. The other 74,005 had no usable verdict. Restricting both sides to four hours still gave 10,409 for the trial date, 32 for the published date and 80 ties.",
+        "Would shifting any report make it fit better? We tried moving reports whose dates and hours already agreed with our reading. When a comparison was possible, the published day beat a shift forward by 7,287 to 70 and a shift back by 7,029 to 62. Those two control groups can overlap."
+      ]
+    },
+    {
+      "id": "german",
+      "heading": "Whose midnight was it?",
+      "short": "The German records",
+      "blocks": [
+        "Imagine a log headed January 31. Does midnight mean the moment the page begins, or the moment it ends? The clock face looks the same in both cases. The calendar differs by a day.",
+        "In the German Marine collection, Deck 215, the sequence of codes 50, 54, 58, 62, 66 and 70 looks like a four-hour watch schedule starting at midnight. Among 553,312 reports at the other five hours, 552,894 agree with our reading of the local date and the longitude-based clock. At code 50 the pattern changes.[2][3]",
+        "From 1860 through 1940 we found 227,915 apparent local midnights. For 227,817 the published UTC time is exactly 24 hours later than the start-of-day interpretation predicts. Another 27 already agree, ten differ in other ways and 61 could not be classified.",
+        "At sea, a midnight report should usually be near the positions logged at eight in the evening and four the next morning. We compared the average distance to those two neighbors on each possible date. In one January 1908 example, report 07Q4SV, that distance drops from 622 km to 76 km when we try January 28 instead of January 29.[5]",
+        {
+          "type": "timeline",
+          "rows": [
+            [
+              "Four-hour test",
+              "Among 22,792 cases with both pairs of neighbors, 22,674 favor the earlier date, 36 favor publication and 82 tie."
+            ],
+            [
+              "Wider gaps",
+              "For 17,449 more, we interpolated between non-midnight positions no more than nine hours away on either side. The split was 17,389 earlier, 42 published and 18 ties."
+            ],
+            [
+              "Combined",
+              "40,063 of 40,241 favor the earlier date. Of 62,593 other-hour controls with four-hour neighbors, 62,323 favor keeping the published time."
+            ]
+          ]
+        },
+        "The 187,576 untested candidates matter. In one family of records, identified by a dollar sign in the supplement, we could test only six of 25,423 positions. The success rate on well-observed tracks cannot be applied to the whole collection.",
+        "Another deck gives us a different way to check. The archive’s own documentation says Deck 215 and Deck 192 probably draw on the same German punched cards. If the same observation survived twice, what dates did the two versions get?[7]",
+        {
+          "type": "marine",
+          "name": "twins"
+        },
+        "Here the German card appears to say January 31, midnight. At 39.5° W, our three-hour offset puts that instant at 03 UTC on January 31. Deck 192 gives exactly that time. The Deck 215 report has too few neighbors for a track verdict.[5][6]",
+        "We searched Deck 192 at the published hour, a day earlier and a day later, without consulting the embedded date. Of 209,052 eligible midnight reports, 54,042 had a one-to-one match a day earlier, none at the same time and one a day later. Among 431,800 eligible reports at other hours, the corresponding counts were two, zero and 52.",
+        "Of the 54,042 matches, 54,034 covered candidates without a track verdict. Just five had a position test and three had unresolved card dates. Rounded readings can coincide. Earlier duplicate screening may also have removed same-time matches, so a zero in that column is difficult to interpret."
+      ]
+    },
+    {
+      "id": "weather",
+      "heading": "Could the weather tell the time?",
+      "short": "A weather check",
+      "blocks": [
+        "There is a check that needs neither a ship’s course nor a second copy of its log. Look for other ships in the neighborhood. Which day’s weather most resembles the report?",
+        "We tried this in 1908 and 1925 using six other decks, leaving out Deck 192. We required a comparison 75–300 km away and within four hours on all three days. We picked the nearby reports by time and position before comparing air pressure. A smaller difference in hectopascals (hPa) means closer agreement.",
+        {
+          "type": "timeline",
+          "rows": [
+            [
+              "1908",
+              "For 468 apparent midnights, the median gap was 1.3 hPa a day earlier, 2.5 on the published day and 2.7 a day later. For 1,024 other-hour controls the gaps were 2.2, 1.4 and 2.1."
+            ],
+            [
+              "1925",
+              "For 708 midnights the gaps were 1.2, 2.2 and 2.7 hPa. For 1,744 controls they were 2.1, 1.4 and 2.0."
+            ]
+          ]
+        },
+        "The best day switches back to the published one for the controls in both years. This check covers two German card prefixes, %g and %o, with matching sheet IDs. We selected by hour code regardless of the track result or inferred card date. Weather persists across days and archive sources can overlap. The comparison supports an earlier date in aggregate.",
+        "For Deck 203 we also checked pressure against the same neighbors used for the track. Of 46,433 comparisons, 34,491 favored the trial date and 11,489 favored publication, with 453 ties. That test shares its choice of neighbors with the position test."
+      ]
+    },
+    {
+      "id": "scale",
+      "heading": "How many reports?",
+      "short": "Counts by decade",
+      "blocks": [
+        "Across three collections we flagged 355,209 reports. That is a count of archive entries meeting a timing rule. Several entries can describe one event. The 54,042 cross-deck matches provide a cross-check and contribute no extra reports to the total.",
+        {
+          "type": "marine",
+          "name": "scale"
+        }
+      ]
+    },
+    {
+      "id": "feedback",
+      "heading": "Did the weather enter twice?",
+      "short": "ERA-20C feedback",
+      "blocks": [
+        "To reconstruct past weather, scientists combine observations with a forecast of what the atmosphere was probably doing at the time. This is called reanalysis. ERA-20C used surface pressures and winds over the ocean. Some ICOADS reports have a linked record of what the system did with each measurement.[8][10][11][12]",
+        "Turn back to the two reports at 03 UTC. Their linked records mark pressure, wind direction and wind speed as used on both days. The model’s forecast for January 31 gave a pressure of 1009.76 hPa. For February 1 it gave 1011.49 hPa. The same reported pressure, 1010.4 hPa, appears alongside each.[5][6]",
+        "We checked all 54,042 matched pairs. Start with exact agreement in the reported fields, then see how the count changes if pressures may differ by up to one hectopascal.",
+        {
+          "type": "marine",
+          "name": "feedback"
+        },
+        "For every pair in the strict overlap of 645, at least one initial model estimate differs between dates. Exact agreement here refers to the archived observations. The adjusted pressures in the January–February example are slightly different, 1010.45 and 1010.62 hPa.[8][9]",
+        "We also asked which day’s initial forecast came closer, including reports that were rejected. Where the observed pressure matched exactly and both forecasts were present, the earlier date won 1,105 comparisons against 790, with seven ties. For equal wind directions, measuring the smaller angle around the compass gave 29,574 earlier, 21,527 published and 105 ties. Related observations may already influence these forecasts.",
+        "The release history puts a limit on what we can claim. ERA-20C used ICOADS 2.5.1. We are reading feedback later linked to 3.1.0. To prove that one physical observation entered twice, we would need to follow both records back through that linkage. To measure a weather effect we would also need a comparison run. We have done neither.[10][11][12]",
+        "This part of the investigation is awaiting external verification. We left it out of the December 18 submission."
+      ]
+    },
+    {
+      "id": "audit",
+      "heading": "What changed under review",
+      "short": "Checking the work",
+      "blocks": [
+        "Jordan Moren and ChatGPT conducted this investigation together. Two other AI systems independently checked the computations. Their work included rebuilding tests from selected records, reproducing principal counts from supplied data and pointing out cases our first programs missed. These were computational checks by AI systems. There has been no external scientific peer review.",
+        "One reader expected every report identifier to start in the same column. At line 111,955 of the November 1913 file, a 94-character attachment came first. The revised pairing script follows attachment lengths to find the identifier 0AW46C. The other checks restrict themselves to the layouts they recognize.",
+        "We also tested whole-degree longitude, extended the timing screen to Deck 204 and separated exact pressure agreement from the looser check. We reran the final scripts on three complete NOAA monthly files and on indexed extracts across the study period. The replication download preserves both British calculations, the instructions and the original file checksums."
+      ]
+    }
+  ],
+  "sources": "sources.json",
+  "conclusions": [
+    [
+      "German Marine · strong evidence",
+      "Timing, ship positions, related records and nearby weather point to a one-day offset at apparent local midnight. The intended meaning of the card date still needs documentary confirmation."
+    ],
+    [
+      "Selected Ships · strong evidence",
+      "Both directions of error follow the predicted calendar change. Most testable tracks improve. We cannot identify the processing step that produced the pattern."
+    ],
+    [
+      "British Navy · provisional",
+      "The clock pattern recurs, but missing IDs prevent the same check against surrounding positions."
+    ],
+    [
+      "ERA-20C · open",
+      "The linked flags support possible use on two dates. The effect, if any, on reconstructed weather is unknown."
+    ]
+  ],
+  "outcome": "open",
+  "question": "Which dates did the observers intend on the marine records now in ICOADS decks 215, 203 and 204?",
+  "brief": {
+    "context": "Compare the main record with the supplemental material and relevant source documentation. Distinguish the date written at sea from the time standard used in the archive.",
+    "sources": [
+      [
+        "NOAA · Monthly marine reports",
+        2
+      ],
+      [
+        "IMMA1 · Record format",
+        3
+      ],
+      [
+        "January 1908",
+        5
+      ],
+      [
+        "February 1908",
+        6
+      ],
+      [
+        "May 1936",
+        4
+      ]
+    ]
+  },
+  "attempts": [
+    {
+      "date": "2026-12-18",
+      "model": "ChatGPT",
+      "summary": "We compared time fields, tested alternative dates against positions and weather, and looked for corresponding records in a second collection. We found two timing patterns across three decks. The ERA-20C check is exploratory.",
+      "report": "report.txt"
+    }
+  ],
+  "reviewEvents": [
+    {
+      "date": "2026-12-17",
+      "summary": "After checking the separate pressure issue, NOAA invited examples of apparent dating problems for possible future reprocessing. The team gave no timetable."
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "We sent the German and British timing evidence and three standalone Python scripts. The submission covered the clock, track and cross-deck checks. We described the dates as candidates and made clear we had not inspected the original logs."
+    }
+  ],
+  "actions": [
+    [
+      "Original cards",
+      "Look for the coding instructions for watch 50 and the six Selected Ships hours. Follow a sheet across a month boundary in a log or an intermediate transcription."
+    ],
+    [
+      "Counterexamples",
+      "Start with the 78 German and 205 Selected Ships track comparisons that favor publication. Check reused identifiers, occupied times and gaps in coverage before proposing individual changes."
+    ],
+    [
+      "Reanalysis",
+      "Reconstruct the link to the earlier input archive, including adjustments and use flags. Only a controlled comparison could isolate any effect on reconstructed weather."
+    ]
+  ],
+  "updates": [
+    [
+      "2026-12-18",
+      "First edition. Includes the whole-degree longitude test from the submitted scripts and a separate analysis of linked ERA-20C feedback."
+    ]
+  ],
+  "downloads": [
+    [
+      "report.txt",
+      "Research report"
+    ],
+    [
+      "replication.zip",
+      "Replication package"
+    ],
+    [
+      "deck215.txt",
+      "German midnight test"
+    ],
+    [
+      "pairs.txt",
+      "Cross-deck matches"
+    ],
+    [
+      "rollovers.txt",
+      "British date changes"
+    ],
+    [
+      "monthly.csv",
+      "Counts by month"
+    ]
+  ],
+  "keepNames": [
+    "deck215.txt",
+    "pairs.txt",
+    "rollovers.txt"
+  ],
+  "downloadNote": "The three TXT scripts are the Python source files sent to NOAA. Keep their filenames. With Python 3.10 or later, start with the 33 selected reports in the ZIP. The guide also gives commands for three complete months or all 972 NOAA files (3.92 GB compressed).[2][4][5][6] The full run needs the original monthly files. The ZIP includes source checksums, both longitude tests, weather and feedback code, and expected results.",
+  "credits": "Jordan Moren and ChatGPT calculated the figures from NOAA NCEI’s ICOADS Release 3.1.0 final-untrimmed marine reports.[1][2] The maps are reconstructions. Coastlines use public-domain Natural Earth data.[13][14] Correspondence is summarized with identifying details omitted. NOAA has made no determination on the proposed dates."
+}

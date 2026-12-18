@@ -14,24 +14,25 @@ test('case 001 separates the pressure reply from the open storm question',()=>{
   assert.equal(c.published,'2026-12-12');
   assert.equal(c.outcome,'open');
   assert.equal(c.finding,'Inconclusive');
-  assert.equal(c.review,'Response received');
-  assert.ok(index.includes('<option>Response received</option>'));
-  assert.match(card,/data-finding="Inconclusive" data-review="Response received"/);
-  assert.match(card,/>Inconclusive<.*NOAA · pressure data · Response received/s);
-  assert.ok(read('../open/index.html').includes('data-review="Response received"'));
-  assert.match(page,/href="#attempts"><small>NOAA · pressure data · 15 Dec 2026/);
+  assert.equal(c.review,'Independently confirmed');
+  assert.ok(index.includes('<option>Independently confirmed</option>'));
+  assert.match(card,/data-finding="Inconclusive" data-review="Independently confirmed"/);
+  assert.match(card,/>Inconclusive<.*NOAA · 37 pressure pairs · Independently confirmed/s);
+  assert.ok(read('../open/index.html').includes('data-review="Independently confirmed"'));
+  assert.match(page,/href="#attempts"><small>NOAA · 37 pressure pairs · 17 Dec 2026/);
   const log=page.split('id="attempts"')[1].split('</section>')[0];
   assert.match(log,/Attempt 01.*15 Dec 2026.*located the 37 pairs/s);
+  assert.match(log,/17 Dec 2026.*NOAA compared both months with WOD13/s);
   assert.doesNotMatch(log,/Attempt 02/);
   assert.match(page,/id="record".*5,438 reports.*remains unknown.*inconclusive/s);
-  assert.doesNotMatch(page,/no reply to report|Wait for the ICOADS/);
+  assert.doesNotMatch(page,/no reply to report|Wait for the ICOADS|has yet to validate/);
   for(const f of ['start/index.html','question.txt'])assert.doesNotMatch(read(f).toString(),/ICOADS|37 pairs|Response received|wod13_icoads/i);
 });
 
 test('review entries are chronological and do not renumber research attempts',()=>{
-  const later={...c.attempts[0],date:'2026-12-17',report:'later.pdf'};
+  const later={...c.attempts[0],date:'2026-12-19',report:'later.pdf'};
   const html=history({...c,attempts:[...c.attempts,later]},s=>s);
-  assert.match(html,/Attempt 01.*15 Dec 2026.*Attempt 02.*17 Dec 2026/s);
+  assert.match(html,/Attempt 01.*15 Dec 2026.*17 Dec 2026.*Attempt 02.*19 Dec 2026/s);
   const check=reviewEvents=>checkHistory({...c,reviewEvents},'001',x=>x,JSON.parse(read(c.sources)));
   assert.throws(()=>check([{date:'2026-12-15',summary:''}]));
   assert.throws(()=>check([...c.reviewEvents,{date:'2026-12-14',summary:'Earlier'}]));

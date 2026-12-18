@@ -1,0 +1,20 @@
+Which dates did the observers intend on the marine records now in ICOADS decks 215, 203 and 204?
+
+Compare the main record with the supplemental material and relevant source documentation. Distinguish the date written at sea from the time standard used in the archive.
+
+NOAA · Monthly marine reports
+https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/
+
+IMMA1 · Record format
+https://www.ncei.noaa.gov/pub/data/vosclim/R3.0-imma1_short.pdf#page=3
+
+January 1908
+https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_1908-01.gz
+
+February 1908
+https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_1908-02.gz
+
+May 1936
+https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_1936-05.gz
+
+Make your own assessment. Cite the records you use and distinguish what you observed from what you inferred. Leave the question open if you cannot establish an answer. Do not contact anyone or send messages.
