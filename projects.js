@@ -12,6 +12,11 @@ export const projects = [
     related:['Read the books','/reading/'], action:'Enter library'
   },
   {
+    id:'school', title:'School', group:'lab', type:'Algebra & trigonometry', href:'/study/',
+    description:'Practice 1,580 problems across 79 sections, work through the steps on a digital scratchpad, and return to missed questions.',
+    hint:'Choose a section and set, then check your work against the solution. Progress stays in your browser. Export it from Record to change devices.', action:'Open School'
+  },
+  {
     id:'character', title:'CharacterBench', group:'lab', type:'3D comparison', href:'/lab/character-bench/',
     description:'Compare two interpretations of one character brief. Rotate the models, make your pick, then reveal who made each one.',
     related:['All attempts','/lab/character-bench/results.html'], action:'Compare characters'

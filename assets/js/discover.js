@@ -1,4 +1,4 @@
-import {projects, categories, features, thumb} from '/projects.js?v=rain-post';
+import {projects, categories, features, thumb} from '/projects.js?v=school';
 import books from './books.js';
 import investigations from './investigations.js';
 import {icon} from '/icons.js';
@@ -177,4 +177,3 @@ if(stage&&['#arcade','#lab','#library'].includes(location.hash)){
  const dest={'#arcade':'arcade','#lab':'studio','#library':'library'}[location.hash];
  $('[data-id="'+dest+'"] .project-link')?.focus();
 }
-
