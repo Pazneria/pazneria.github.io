@@ -13,7 +13,7 @@ export const projects = [
   },
   {
     id:'school', title:'School', group:'lab', type:'Algebra & trigonometry', href:'/study/',
-    description:'Practice 1,580 problems across 79 sections, work through the steps on a digital scratchpad, and return to missed questions.',
+    description:'Study 79 algebra and trigonometry lessons, explore graphs, and practice 1,876 problems with worked solutions and a scratchpad.',
     hint:'Choose a section and set, then check your work against the solution. Progress stays in your browser. Export it from Record to change devices.', action:'Open School'
   },
   {
