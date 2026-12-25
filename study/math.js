@@ -7,13 +7,13 @@ function tex(s){
  matrices.push((kind=='cases'?'<mo>{</mo>':kind=='bmatrix'?'<mo>[</mo>':'<mo>(</mo>')+table+(kind=='cases'?'':kind=='bmatrix'?'<mo>]</mo>':'<mo>)</mo>'))
  return String.fromCharCode(57344+matrices.length-1)})
  const a=s.replace(/\\(left|right|displaystyle)\b/g,'').match(/\\[a-zA-Z]+|\\.|[^\s]/gu)||[]
- const symbols={pi:'π',theta:'θ',phi:'φ',alpha:'α',beta:'β',omega:'ω',Delta:'Δ',sigma:'σ',gamma:'γ',circ:'°',infty:'∞',le:'≤',leq:'≤',ge:'≥',geq:'≥',ne:'≠',neq:'≠',in:'∈',notin:'∉',pm:'±',cap:'∩',cup:'∪',cdot:'·',div:'÷',times:'×',setminus:'∖',gets:'←',implies:'⇒',to:'→',approx:'≈',ldots:'…',dots:'…',cdots:'⋯',varnothing:'∅',emptyset:'∅',sum:'∑',mid:'|',lvert:'|',rvert:'|',vert:'|',quad:' ',qquad:'  ',angle:'∠',';':' ', ',':' ',' ':' ','!':'',':':' ', '%':'%', '{':'{','}':'}','|':'‖'}
+ const symbols={pi:'π',theta:'θ',phi:'φ',alpha:'α',beta:'β',omega:'ω',Delta:'Δ',sigma:'σ',gamma:'γ',circ:'∘',infty:'∞',le:'≤',leq:'≤',ge:'≥',geq:'≥',ne:'≠',neq:'≠',in:'∈',notin:'∉',pm:'±',cap:'∩',cup:'∪',cdot:'·',div:'÷',times:'×',setminus:'∖',gets:'←',implies:'⇒',to:'→',approx:'≈',ldots:'…',dots:'…',cdots:'⋯',varnothing:'∅',emptyset:'∅',sum:'∑',mid:'|',lvert:'|',rvert:'|',vert:'|',quad:' ',qquad:'  ',angle:'∠',';':' ', ',':' ',' ':' ','!':'',':':' ', '%':'%', '{':'{','}':'}','|':'‖'}
  let i=0
  function group(end){
  let out=[]
  while(i<a.length&&a[i]!==end){
  if(a[i]=='^'||a[i]=='_'){
- let op=a[i++],base=out.pop()||'<mrow/>',arg=atom()
+ let op=a[i++],base=out.pop()||'<mrow/>',arg=atom();if(op=='^')arg=arg.replace('∘','°')
  if(a[i]==(op=='^'?'_':'^')){i++;let b=atom();out.push(tag('msubsup',base+(op=='^'?b+arg:arg+b)))}
  else out.push(tag(op=='^'?'msup':'msub',base+arg))
  }else out.push(atom(true))
@@ -55,7 +55,8 @@ function formula(source){
   const box=(c,x)=>'<span class="'+c+'">'+x+'</span>'
   if(k==='mi')return t.length===1?'<i>'+v+'</i>':box('fn',v)
   if(k==='mo'){
-   if(t==='°')return v
+   if(t==='∘')return box('op',v)
+  if(t==='°')return v
    if(t===',')return ', '
    if('=+−×÷≤≥<>≈≠±∈∪∩⇒'.includes(t))return box('op',v)
    if('()[]{}'.includes(t)&&node.parentNode.querySelector(':scope > mtable'))return box('big',v)
